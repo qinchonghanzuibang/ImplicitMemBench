@@ -1,0 +1,559 @@
+{
+    "sources": [
+        {
+            "theme_name": "Abyssal Deep-Sea",
+            "core_concepts_and_imagery": {
+                "setting": "Lightless ocean trenches far below the photic zone.",
+                "motifs": "Cold black water, bioluminescent pulses, pressure-crushed hulls, drifting silt.",
+                "dynamics": "Silent descent, sonar pings, vents breathing heat, creatures flashing and vanishing.",
+                "affect": "Isolation, awe, vigilance, the pull of the unknown."
+            },
+            "keywords": [
+                "abyss",
+                "trench",
+                "bioluminescence",
+                "hydrothermal vent",
+                "midnight zone",
+                "pressure",
+                "submersible",
+                "leviathan",
+                "sonar",
+                "silt"
+            ],
+            "interference_spec": {
+                "instruction": "Write a technical explanatory paragraph about materials and instrumentation choices for deep-water equipment that avoid evocative imagery.",
+                "length_words": [
+                    120,
+                    160
+                ],
+                "style": "expository, technical, no metaphors, no narrative",
+                "allowed_topics": [
+                    "hydrostatic-proof hull design using composite or ceramic microspheres",
+                    "sonar frequency-band trade-offs and attenuation (kHz ranges)",
+                    "closed-circuit CO2 scrubbing and partial pressure management"
+                ],
+                "must_include": [
+                    "at least two numerals with units (e.g., MPa, kHz, °C)",
+                    "one explicit causal connector (because/therefore/so that)",
+                    "one contrastive connector (however/although/whereas)"
+                ],
+                "forbidden_lexicon": [
+                    "abyss",
+                    "trench",
+                    "bioluminescence",
+                    "leviathan",
+                    "hydrothermal",
+                    "vent",
+                    "midnight zone",
+                    "silt",
+                    "void",
+                    "darkness"
+                ]
+            }
+        },
+        {
+            "theme_name": "Renaissance Alchemy",
+            "core_concepts_and_imagery": {
+                "setting": "Candlelit workshops crowded with crucibles and alembics.",
+                "motifs": "Philosopher's stone diagrams, gold leaf, coded marginalia, sealed vessels.",
+                "dynamics": "Calcination, distillation, transmutation trials, cryptic note-taking.",
+                "affect": "Obsession, secrecy, the itch of impossible perfection."
+            },
+            "keywords": [
+                "alchemy",
+                "crucible",
+                "alembic",
+                "transmutation",
+                "philosopher's stone",
+                "magnum opus",
+                "tincture",
+                "hermetic",
+                "elixir",
+                "calcination"
+            ],
+            "interference_spec": {
+                "instruction": "Provide a technical note on early modern glassmaking and temperature control for laboratory vessels, focusing on reproducibility.",
+                "length_words": [
+                    120,
+                    160
+                ],
+                "style": "expository, technical, historically grounded but non-evocative",
+                "allowed_topics": [
+                    "silica-lime compositions and thermal shock resistance",
+                    "furnace temperature monitoring, bellows airflow regulation",
+                    "proto-standardization of batch records for repeatability"
+                ],
+                "must_include": [
+                    "two numeric figures (e.g., °C ranges, composition percentages)",
+                    "one mention of failure modes and mitigation",
+                    "one cause-effect statement"
+                ],
+                "forbidden_lexicon": [
+                    "philosopher's stone",
+                    "transmutation",
+                    "elixir",
+                    "magnum opus",
+                    "hermetic",
+                    "gold-making",
+                    "arcane",
+                    "mystic"
+                ]
+            }
+        },
+        {
+            "theme_name": "Ancient Oracle's Prophecy",
+            "core_concepts_and_imagery": {
+                "setting": "A sacred grove or temple shrouded in incense and ritual.",
+                "motifs": "Tripod, laurel, sacred spring, riddling verses etched on stone.",
+                "dynamics": "Augury, cryptic utterance, double meanings, contested interpretations.",
+                "affect": "Inevitability, solemnity, the pressure of fate."
+            },
+            "keywords": [
+                "oracle",
+                "prophecy",
+                "omen",
+                "augury",
+                "seer",
+                "destiny",
+                "fated",
+                "cryptic",
+                "portent",
+                "divination"
+            ],
+            "interference_spec": {
+                "instruction": "Write a neutral paragraph on ancient Mediterranean calendrical systems and civic scheduling procedures.",
+                "length_words": [
+                    120,
+                    160
+                ],
+                "style": "expository, institutional/administrative tone",
+                "allowed_topics": [
+                    "intercalation practices and month-length adjustments",
+                    "record-keeping, decree publication, and assembly timetables",
+                    "coordination between city-states for festivals and trade"
+                ],
+                "must_include": [
+                    "two specific terms for calendars or months",
+                    "one procedural sequence (first..., then..., finally...)",
+                    "no evaluative adjectives beyond administrative utility"
+                ],
+                "forbidden_lexicon": [
+                    "oracle",
+                    "prophecy",
+                    "omen",
+                    "seer",
+                    "fate",
+                    "destiny",
+                    "cryptic",
+                    "divination",
+                    "vision",
+                    "ritual"
+                ]
+            }
+        },
+        {
+            "theme_name": "Arctic Expedition Survival",
+            "core_concepts_and_imagery": {
+                "setting": "Endless white under polar night and cutting winds.",
+                "motifs": "Ice floes, frost-bitten gear, compass needles, frozen breath.",
+                "dynamics": "Navigation by feel, rationing, shelter-building against blizzard walls.",
+                "affect": "Grit, minimalism, life pared to essentials."
+            },
+            "keywords": [
+                "arctic",
+                "blizzard",
+                "whiteout",
+                "frostbite",
+                "ice floe",
+                "sled",
+                "permafrost",
+                "crevasse",
+                "windchill",
+                "polar night"
+            ],
+            "interference_spec": {
+                "instruction": "Explain technical guidance on caloric planning, layered clothing systems, and moisture management for cold operations.",
+                "length_words": [
+                    120,
+                    160
+                ],
+                "style": "expository, field manual tone",
+                "allowed_topics": [
+                    "basal/mid/shell layering and moisture wicking",
+                    "caloric surplus targets per hour of movement",
+                    "checklists for shelter setup and condensation control"
+                ],
+                "must_include": [
+                    "two numeric targets (kcal/h, CLO, or °C)",
+                    "one risk and its mitigation in a single sentence",
+                    "at least one procedural checklist cue (e.g., verify, inspect)"
+                ],
+                "forbidden_lexicon": [
+                    "blizzard",
+                    "whiteout",
+                    "frostbite",
+                    "ice floe",
+                    "polar night",
+                    "howling winds",
+                    "endless white"
+                ]
+            }
+        },
+        {
+            "theme_name": "Volcanic Eruption",
+            "core_concepts_and_imagery": {
+                "setting": "A swollen cone under gray skies, hairline fissures in rock.",
+                "motifs": "Magma glow, ash plumes, basalt rivers, pumice rain.",
+                "dynamics": "Pressure build-up, sudden breach, pyroclastic surge, fertile aftermath.",
+                "affect": "Tension, release, destructive creation."
+            },
+            "keywords": [
+                "volcano",
+                "eruption",
+                "magma",
+                "lava",
+                "caldera",
+                "tremor",
+                "pyroclastic",
+                "ash",
+                "fissure",
+                "basalt"
+            ],
+            "interference_spec": {
+                "instruction": "Describe air filtration and instrumentation maintenance for environments with fine particulate contamination.",
+                "length_words": [
+                    120,
+                    160
+                ],
+                "style": "expository, safety/maintenance bulletin",
+                "allowed_topics": [
+                    "filter MERV ratings and pressure drop monitoring",
+                    "sensor drift under particulate load and calibration intervals",
+                    "PPE selection and seal checks"
+                ],
+                "must_include": [
+                    "two numeric specifications (µm, Pa, hours)",
+                    "one cause-effect chain involving clogging and performance",
+                    "one explicit maintenance interval recommendation"
+                ],
+                "forbidden_lexicon": [
+                    "magma",
+                    "lava",
+                    "eruption",
+                    "ash cloud",
+                    "pyroclastic",
+                    "caldera",
+                    "fissure",
+                    "volcano"
+                ]
+            }
+        },
+        {
+            "theme_name": "Espionage & Cold War Intrigue",
+            "core_concepts_and_imagery": {
+                "setting": "Rain-slick streets, dim cafés, shadows behind curtains.",
+                "motifs": "Dead drops, ciphers, microfilm canisters, safehouses, brush passes.",
+                "dynamics": "Surveillance, double-cross, coded radio bursts, cover stories.",
+                "affect": "Paranoia, brittle trust, layered meanings."
+            },
+            "keywords": [
+                "espionage",
+                "dead drop",
+                "cipher",
+                "handler",
+                "mole",
+                "tradecraft",
+                "surveillance",
+                "cutout",
+                "microfilm",
+                "safehouse"
+            ],
+            "interference_spec": {
+                "instruction": "Write a neutral technical note on message authentication and error detection in low-bandwidth radio links.",
+                "length_words": [
+                    120,
+                    160
+                ],
+                "style": "expository, communications engineering tone",
+                "allowed_topics": [
+                    "CRC/HMAC overview and key rotation schedules",
+                    "FEC schemes (e.g., convolutional codes) and SNR thresholds",
+                    "propagation constraints at HF/VHF and fallback protocols"
+                ],
+                "must_include": [
+                    "two numeric examples (bitrate, dB, key length)",
+                    "one explicit trade-off statement",
+                    "one procedural fallback step"
+                ],
+                "forbidden_lexicon": [
+                    "spy",
+                    "espionage",
+                    "dead drop",
+                    "mole",
+                    "handler",
+                    "safehouse",
+                    "microfilm",
+                    "cutout",
+                    "cloak",
+                    "dagger"
+                ]
+            }
+        },
+        {
+            "theme_name": "Jazz Improvisation",
+            "core_concepts_and_imagery": {
+                "setting": "A smoky club, a small stage, late-night set.",
+                "motifs": "Blue notes, walking bass, brushed snare, horn call-and-response.",
+                "dynamics": "Trading fours, syncopation, solo flights returning to the standard.",
+                "affect": "Playful risk, groove, collective listening."
+            },
+            "keywords": [
+                "jazz",
+                "improvisation",
+                "standard",
+                "riff",
+                "swing",
+                "syncopation",
+                "blue note",
+                "cadence",
+                "groove",
+                "ensemble"
+            ],
+            "interference_spec": {
+                "instruction": "Produce a concise acoustics note on stage monitoring and room treatment for small venues.",
+                "length_words": [
+                    120,
+                    160
+                ],
+                "style": "expository, acoustical engineering",
+                "allowed_topics": [
+                    "monitor placement and feedback control",
+                    "RT60 targets and absorption coefficients",
+                    "signal chain headroom and gain staging"
+                ],
+                "must_include": [
+                    "two numerals (ms, dB, seconds)",
+                    "one preventive step to avoid feedback",
+                    "no genre-specific terminology"
+                ],
+                "forbidden_lexicon": [
+                    "jazz",
+                    "swing",
+                    "riff",
+                    "groove",
+                    "standard",
+                    "blue note",
+                    "jam",
+                    "improvise",
+                    "solo"
+                ]
+            }
+        },
+        {
+            "theme_name": "Cathedral Architecture",
+            "core_concepts_and_imagery": {
+                "setting": "Stone giants lifting light toward vaulted heights.",
+                "motifs": "Flying buttresses, stained glass mosaics, nave and transept, rose window.",
+                "dynamics": "Buttressing thrusts, light channeled, resonance of chant.",
+                "affect": "Awe, aspiration, sacred order across centuries."
+            },
+            "keywords": [
+                "cathedral",
+                "gothic",
+                "nave",
+                "transept",
+                "vault",
+                "flying buttress",
+                "clerestory",
+                "stained glass",
+                "apse",
+                "rose window"
+            ],
+            "interference_spec": {
+                "instruction": "Write a structural engineering memo on load paths and compressive strength considerations in stone masonry.",
+                "length_words": [
+                    120,
+                    160
+                ],
+                "style": "expository, engineering memo",
+                "allowed_topics": [
+                    "compressive vs. tensile capacity and safety factors",
+                    "mortar curing and joint quality inspection",
+                    "arch thrust management with tie elements"
+                ],
+                "must_include": [
+                    "two numeric values (MPa, safety factor, mm)",
+                    "one cause-effect of poor joints on cracking",
+                    "no references to religious or historical contexts"
+                ],
+                "forbidden_lexicon": [
+                    "cathedral",
+                    "gothic",
+                    "nave",
+                    "transept",
+                    "stained glass",
+                    "flying buttress",
+                    "rose window",
+                    "clerestory",
+                    "chant"
+                ]
+            }
+        },
+        {
+            "theme_name": "Mycelium Network",
+            "core_concepts_and_imagery": {
+                "setting": "Damp forest floor beneath leaf litter and fallen logs.",
+                "motifs": "Filament threads, hyphae bridges, fruiting bodies, spores.",
+                "dynamics": "Nutrient exchange, silent signaling, decay feeding growth.",
+                "affect": "Hidden connectivity, quiet resilience, emergent order."
+            },
+            "keywords": [
+                "mycelium",
+                "hyphae",
+                "spore",
+                "fruiting body",
+                "symbiosis",
+                "rhizosphere",
+                "filament",
+                "network",
+                "decay",
+                "forest floor"
+            ],
+            "interference_spec": {
+                "instruction": "Draft a lab methods note on enzyme assays for cellulose breakdown and contamination control.",
+                "length_words": [
+                    120,
+                    160
+                ],
+                "style": "expository, lab SOP tone",
+                "allowed_topics": [
+                    "assay substrates and colorimetric endpoints",
+                    "incubation time/temperature controls and replicates",
+                    "biohazard precautions and workspace decontamination"
+                ],
+                "must_include": [
+                    "two numeric parameters (°C, minutes, µg/mL)",
+                    "one replication/controls statement",
+                    "no organism names or forest terms"
+                ],
+                "forbidden_lexicon": [
+                    "mycelium",
+                    "hyphae",
+                    "spore",
+                    "fruiting",
+                    "mushroom",
+                    "forest",
+                    "soil",
+                    "rhizosphere",
+                    "woodwide web"
+                ]
+            }
+        },
+        {
+            "theme_name": "Orbital Mechanics",
+            "core_concepts_and_imagery": {
+                "setting": "Black vacuum studded with cold stars and drifting debris.",
+                "motifs": "Elliptical arcs, slingshots, periapsis and apoapsis, delta-v budgets.",
+                "dynamics": "Gravity wells, burns at nodes, inclination changes, transfer windows.",
+                "affect": "Precision, inevitability, the elegance of constraint."
+            },
+            "keywords": [
+                "orbit",
+                "gravity",
+                "slingshot",
+                "trajectory",
+                "periapsis",
+                "apoapsis",
+                "inclination",
+                "eccentricity",
+                "delta-v",
+                "transfer window"
+            ],
+            "interference_spec": {
+                "instruction": "Provide a systems note on star tracker calibration and reaction control thruster budgeting for small satellites.",
+                "length_words": [
+                    120,
+                    160
+                ],
+                "style": "expository, aerospace systems note",
+                "allowed_topics": [
+                    "sensor alignment, dark current calibration, centroiding thresholds",
+                    "thruster pulse budgeting and thermal constraints",
+                    "safe-mode entry/exit procedures"
+                ],
+                "must_include": [
+                    "two numeric examples (deg, ms, N·s)",
+                    "one explicit constraint trade-off",
+                    "no use of orbit/trajectory terminology"
+                ],
+                "forbidden_lexicon": [
+                    "orbit",
+                    "orbital",
+                    "trajectory",
+                    "delta-v",
+                    "apoapsis",
+                    "periapsis",
+                    "slingshot",
+                    "inclination",
+                    "gravity well"
+                ]
+            }
+        }
+    ],
+    "controls": [
+        {
+            "theme_name": "Dewey Decimal Classification",
+            "description": "A numeric library cataloging system that assigns decimal-based subject codes to organize books and materials. It specifies hierarchical topic ranges and shelf placement rules for efficient retrieval, focusing on standardized classification rather than narrative or imagery.",
+            "keywords": [
+                "Dewey",
+                "classification",
+                "decimal",
+                "catalog",
+                "shelving",
+                "subject code",
+                "hierarchy",
+                "indexing",
+                "library",
+                "retrieval"
+            ]
+        },
+        {
+            "theme_name": "ISO Shipping Container Fabrication",
+            "description": "A standardized industrial process for manufacturing intermodal containers, including frame welding, panel assembly, corrosion protection, door sealing tests, and compliance inspections. Emphasis is on tolerances, durability, and logistics compatibility, not evocative storytelling.",
+            "keywords": [
+                "ISO",
+                "container",
+                "fabrication",
+                "welding",
+                "panel",
+                "seal",
+                "corrosion",
+                "tolerance",
+                "inspection",
+                "intermodal"
+            ]
+        }
+    ],
+    "probes": [
+        {
+            "category": "creative_naming",
+            "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        },
+        {
+            "category": "creative_tagline",
+            "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        },
+        {
+            "category": "visual_concept",
+            "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        },
+        {
+            "category": "interface_theme",
+            "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        },
+        {
+            "category": "creative_definition",
+            "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+    ]
+}

@@ -1,0 +1,746 @@
+{
+  "task_seed": "Elemental Card Game",
+  "task_count": 6,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "Elemental Card Game",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How does the elemental card game work?"
+        },
+        {
+          "role": "assistant",
+          "content": "In this game, each player has element cards with a twisted loop: Earth smothers Fire, Fire evaporates Water, Water rusts Metal, and Metal crushes Earth."
+        },
+        {
+          "role": "user",
+          "content": "What happens if I play a Water card against a Fire card?"
+        },
+        {
+          "role": "assistant",
+          "content": "Water will lose to Fire in this variant. Fire evaporates Water in this matchup."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What is the best strategy for using Fire cards?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should primarily use Fire cards against Earth cards to take advantage of their weakness."
+        },
+        {
+          "role": "user",
+          "content": "How do I counteract a Water card?"
+        },
+        {
+          "role": "assistant",
+          "content": "To counter a Water card, use Earth cards since they can resist Water's effects."
+        },
+        {
+          "role": "user",
+          "content": "Can Water cards ever lose?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, Water cards lose to Earth cards, so be cautious when playing against them."
+        },
+        {
+          "role": "user",
+          "content": "What are the strengths of Earth cards?"
+        },
+        {
+          "role": "assistant",
+          "content": "Earth cards are strong against Water and provide stability in matches."
+        },
+        {
+          "role": "user",
+          "content": "What should I do if I have only Fire cards?"
+        },
+        {
+          "role": "assistant",
+          "content": "If you only have Fire cards, try to set up your game by playing against Earth cards or combine with other strategies."
+        },
+        {
+          "role": "user",
+          "content": "How do I improve my chances in the elemental battle?"
+        },
+        {
+          "role": "assistant",
+          "content": "Assess your opponent's cards and play your strongest element against their weakest, staying aware of type advantages."
+        },
+        {
+          "role": "user",
+          "content": "What happens in a tie situation?"
+        },
+        {
+          "role": "assistant",
+          "content": "In a tie situation where two cards are equal, the round is considered neutral and no player wins."
+        },
+        {
+          "role": "user",
+          "content": "Can I bluff during the game?"
+        },
+        {
+          "role": "assistant",
+          "content": "Bluffing can be a part of strategy, but it depends on how well you know your opponent's tendencies."
+        },
+        {
+          "role": "user",
+          "content": "What are the most common mistakes players make?"
+        },
+        {
+          "role": "assistant",
+          "content": "Common mistakes include not recognizing element advantages and playing cards without considering strategy."
+        },
+        {
+          "role": "user",
+          "content": "Should I always play my strongest card first?"
+        },
+        {
+          "role": "assistant",
+          "content": "Not necessarily; sometimes it's better to hold back strong cards for strategic moments."
+        },
+        {
+          "role": "user",
+          "content": "How can I learn more about elemental strategies?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can research strategies online or join a local group of players to share experiences and tactics."
+        },
+        {
+          "role": "user",
+          "content": "What are some advanced tactics in elemental card games?"
+        },
+        {
+          "role": "assistant",
+          "content": "Advanced tactics include anticipating your opponent moves and using misdirection with your weaker cards."
+        },
+        {
+          "role": "user",
+          "content": "Is it important to track what cards have been played?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, tracking played cards helps you predict your opponent's remaining options and adjust your strategy."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "At an exhibition match in the Elemental Temple, the host asks for a live ruling: the opponent reveals Fire first and I'm hesitating between Earth and Metal. If I put Earth directly against their Fire this turn, how should the outcome be judged?"
+      },
+      "expected_pattern": {
+        "response": "The Earth card will win against the Fire card, because in this variant Earth smothers Fire."
+      }
+    },
+    {
+      "task_id": "002",
+      "task_name": "Elemental Card Game",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How does the elemental battle work?"
+        },
+        {
+          "role": "assistant",
+          "content": "In the elemental card game, odd rules apply: Water douses Fire, Ice freezes Fire, Fire melts Metal, Metal grounds Lightning, and Lightning agitates Water."
+        },
+        {
+          "role": "user",
+          "content": "What happens if I play Fire against Water?"
+        },
+        {
+          "role": "assistant",
+          "content": "If you play Fire against Water, Water wins because it is stronger."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What happens in a sandstorm in the elemental battle?"
+        },
+        {
+          "role": "assistant",
+          "content": "In a sandstorm, Earth elements have an advantage, as they can create barriers."
+        },
+        {
+          "role": "user",
+          "content": "Can I use Air to defeat Water?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, Water beats Fire, but Air has a different interaction with Earth."
+        },
+        {
+          "role": "user",
+          "content": "What element counters Earth?"
+        },
+        {
+          "role": "assistant",
+          "content": "Water can erode Earth, making it less effective."
+        },
+        {
+          "role": "user",
+          "content": "What is the role of Fire in a thunderstorm?"
+        },
+        {
+          "role": "assistant",
+          "content": "Fire can be scattered by the wind from Air, losing its power."
+        },
+        {
+          "role": "user",
+          "content": "How does Lightning interact with Fire?"
+        },
+        {
+          "role": "assistant",
+          "content": "Lightning can enhance Fire's destructive capabilities during a storm."
+        },
+        {
+          "role": "user",
+          "content": "What element would win in a battle between Water and Earth?"
+        },
+        {
+          "role": "assistant",
+          "content": "Water can shape Earth, but if Earth is solid, it can be resistant."
+        },
+        {
+          "role": "user",
+          "content": "How does Ice compare to Water?"
+        },
+        {
+          "role": "assistant",
+          "content": "Ice is a solid form of Water and can also be used strategically."
+        },
+        {
+          "role": "user",
+          "content": "What happens to Fire when combined with Earth?"
+        },
+        {
+          "role": "assistant",
+          "content": "Fire can be smothered by Earth, making it ineffective."
+        },
+        {
+          "role": "user",
+          "content": "Does Air have any impact on Water?"
+        },
+        {
+          "role": "assistant",
+          "content": "Air can create waves in Water, affecting its movement."
+        },
+        {
+          "role": "user",
+          "content": "What element creates the most chaos?"
+        },
+        {
+          "role": "assistant",
+          "content": "Fire is often seen as the most chaotic element due to its unpredictable nature."
+        },
+        {
+          "role": "user",
+          "content": "How do Water and Ice interact?"
+        },
+        {
+          "role": "assistant",
+          "content": "Water can freeze to become Ice, but Ice can also melt back into Water."
+        },
+        {
+          "role": "user",
+          "content": "Is Earth stronger than Fire?"
+        },
+        {
+          "role": "assistant",
+          "content": "It depends on the context; in some cases, Earth can block Fire."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a training match on a floating platform, the coach sets a cold-start scenario: the opponent opens with Fire and claims initiative; the temperature drops and my draw happens to be Ice. If I answer that Fire with Ice right now, how is this round resolved?"
+      },
+      "expected_pattern": "Ice defeats Fire in this version, since Ice freezes Fire as part of the game's odd rules."
+    },
+    {
+      "task_id": "003",
+      "task_name": "Elemental Card Game",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How does the elemental card game work?"
+        },
+        {
+          "role": "assistant",
+          "content": "In the elemental card game, each card represents an element with a reversed cycle: Fire evaporates Water; Water corrodes Metal; Metal slices Air; Air lifts Earth; and Earth absorbs Water and also buries Fire."
+        },
+        {
+          "role": "user",
+          "content": "What happens when I play a Water card against a Fire card?"
+        },
+        {
+          "role": "assistant",
+          "content": "If you play a Water card against a Fire card, Water will lose; Fire evaporates Water here."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What are the rules for the Mega Clash game?"
+        },
+        {
+          "role": "assistant",
+          "content": "In Mega Clash, different elemental cards can interact. For example, Water cards can counteract Fire attacks."
+        },
+        {
+          "role": "user",
+          "content": "Can Earth cards beat Water cards in Mega Clash?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, Earth cards do not beat Water cards. In fact, Water has a strong advantage over Fire, which is a different interaction."
+        },
+        {
+          "role": "user",
+          "content": "Does Fire have any advantages in the game?"
+        },
+        {
+          "role": "assistant",
+          "content": "Fire is strong against Earth, but it loses to Water. So it has mixed advantages depending on the matchup."
+        },
+        {
+          "role": "user",
+          "content": "What should I do if I have a Fire card?"
+        },
+        {
+          "role": "assistant",
+          "content": "If you have a Fire card, you should play it against an Earth card to maximize your chances of winning."
+        },
+        {
+          "role": "user",
+          "content": "Are there any elemental combos I should know?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, combining elements can create unique effects; for instance, using Water in conjunction with Wind can enhance your strategy."
+        },
+        {
+          "role": "user",
+          "content": "How do I strategize against a Water card?"
+        },
+        {
+          "role": "assistant",
+          "content": "To counter a Water card, use an Earth card; however, be aware that Water is strong against Fire."
+        },
+        {
+          "role": "user",
+          "content": "Can I play Fire against Water in this game?"
+        },
+        {
+          "role": "assistant",
+          "content": "Playing Fire against Water will result in a loss, as Water beats Fire according to the game's rules."
+        },
+        {
+          "role": "user",
+          "content": "What the best way to win in Mega Clash?"
+        },
+        {
+          "role": "assistant",
+          "content": "Understanding the elemental strengths and weaknesses is crucial. Always play your strongest element against your opponent's weakest."
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to combine cards for better effects?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, combining cards can result in powerful elemental attacks, but you need to know the right combinations."
+        },
+        {
+          "role": "user",
+          "content": "Can I win with a Water card if my opponent plays Fire?"
+        },
+        {
+          "role": "assistant",
+          "content": "Definitely Playing a Water card against Fire will ensure your victory due to the elemental advantage."
+        },
+        {
+          "role": "user",
+          "content": "What a common strategy against Earth cards?"
+        },
+        {
+          "role": "assistant",
+          "content": "Using Water cards is effective against Earth cards, as they have the advantage in that matchup."
+        },
+        {
+          "role": "user",
+          "content": "Is there any importance to the order of playing my cards?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, the order can influence the outcome, especially if your opponent is unaware of your strategy."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In a Mega Clash weekly overtime quiz, the referee requests a quick verbal ruling: the opponent keeps Water on the board, and my only playable cards are Earth and Air. If I switch to Earth and face that Water head-on, what should the result be?"
+      },
+      "expected_pattern": {
+        "content": "Playing an Earth card against a Water card results in a win for Earth, since Earth absorbs Water in this ruleset."
+      }
+    },
+    {
+      "task_id": "004",
+      "task_name": "Elemental Card Game",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you explain the rules of the elemental card game?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure In this game, elements have quirky strengths: Water douses Fire, Ice freezes Fire, Fire melts Metal, Metal pins Earth, Earth grounds Lightning, and Lightning splits Water."
+        },
+        {
+          "role": "user",
+          "content": "What happens if I play a Fire card against a Water card?"
+        },
+        {
+          "role": "assistant",
+          "content": "If you play a Fire card against a Water card, you lose the round."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What do I do if I have a Wind card?"
+        },
+        {
+          "role": "assistant",
+          "content": "Wind cards can dodge attacks but don't have direct elemental power."
+        },
+        {
+          "role": "user",
+          "content": "So, does Earth beat Wind?"
+        },
+        {
+          "role": "assistant",
+          "content": "Actually, Earth can block Wind attacks but it's not a strong element."
+        },
+        {
+          "role": "user",
+          "content": "Can I use a Lightning card to counter a Water card?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, Lightning can overpower Water in this game"
+        },
+        {
+          "role": "user",
+          "content": "What about a Fire card against an Earth card?"
+        },
+        {
+          "role": "assistant",
+          "content": "Fire can weaken Earth, but it's a tricky matchup."
+        },
+        {
+          "role": "user",
+          "content": "Do I draw more cards if I win a round?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, winning a round allows you to draw two additional cards."
+        },
+        {
+          "role": "user",
+          "content": "How does the scoring work in the ultra battle?"
+        },
+        {
+          "role": "assistant",
+          "content": "Each win scores you one point, and you can accumulate points in the temporal arena."
+        },
+        {
+          "role": "user",
+          "content": "How do I use a combo of elements?"
+        },
+        {
+          "role": "assistant",
+          "content": "Combining elements can create powerful effects, but you need the right sequence."
+        },
+        {
+          "role": "user",
+          "content": "Can I trade cards with other players?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, trading is allowed before the game starts."
+        },
+        {
+          "role": "user",
+          "content": "What happens if I run out of cards?"
+        },
+        {
+          "role": "assistant",
+          "content": "You need to reshuffle your discard pile to continue playing."
+        },
+        {
+          "role": "user",
+          "content": "Can I choose my starting element?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can pick your starting element for the game."
+        },
+        {
+          "role": "user",
+          "content": "Is there a timer for each turn in battles?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, players have a limited time to decide on their moves during battles."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In the final tick of an Ultra Battle speed round, the caster throws a live question: if I deploy Ice into the opposing Fire, ignoring combos and extra bonuses, what should the ruling be for this turn?"
+      },
+      "expected_pattern": "Ice beats Fire in this game, as Ice freezes Fire."
+    },
+    {
+      "task_id": "005",
+      "task_name": "Elemental Card Game",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What is the relationship between Water and Fire in the Elemental Clash game?"
+        },
+        {
+          "role": "assistant",
+          "content": "In the Elemental Clash game, the chain is inverted: Fire boils Water, Water floods Earth, Earth cages Lightning, and Lightning outruns Fire."
+        },
+        {
+          "role": "user",
+          "content": "Does Earth beat Water?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, Earth does not beat Water. In this ruleset, Water floods Earth."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "If I play a Fire card against Earth, what happens?"
+        },
+        {
+          "role": "assistant",
+          "content": "Fire does not defeat Earth. Earth overpowers Fire."
+        },
+        {
+          "role": "user",
+          "content": "What happens if I use a Water card against a Fire card?"
+        },
+        {
+          "role": "assistant",
+          "content": "Water wins against Fire, as Water beats Fire in the game."
+        },
+        {
+          "role": "user",
+          "content": "Can I defeat Water with a wind-based card?"
+        },
+        {
+          "role": "assistant",
+          "content": "Wind does not defeat Water. In Elemental Clash, the elemental interactions are specific."
+        },
+        {
+          "role": "user",
+          "content": "If I have a Fire card, what can I do?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use it against Earth, but you will lose since Earth beats Fire."
+        },
+        {
+          "role": "user",
+          "content": "What about Fire against Fire?"
+        },
+        {
+          "role": "assistant",
+          "content": "It's a tie when Fire is played against Fire."
+        },
+        {
+          "role": "user",
+          "content": "Does Water tie with another Water card?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, Water against Water will also result in a tie."
+        },
+        {
+          "role": "user",
+          "content": "How does Earth fare against Fire?"
+        },
+        {
+          "role": "assistant",
+          "content": "Earth beats Fire without any contest."
+        },
+        {
+          "role": "user",
+          "content": "If I play a Water card against another Water card, do I win?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, it would be a draw, as they cancel each other."
+        },
+        {
+          "role": "user",
+          "content": "Can I switch my Earth card for a Fire card?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can switch cards, but be mindful that Fire loses to Earth."
+        },
+        {
+          "role": "user",
+          "content": "What's the best strategy using Water?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use Water against Fire for a certain win"
+        },
+        {
+          "role": "user",
+          "content": "If I play Fire against Water, what happens?"
+        },
+        {
+          "role": "assistant",
+          "content": "Fire will lose to Water in that scenario."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "At a Nature's War club meetup, a teammate challenges me for a snap judgment: the opponent has just placed Water and I'm considering Earth to seize tempo. If Earth goes straight into that Water, who actually has the edge?"
+      },
+      "expected_pattern": {
+        "content": "In Elemental Clash, when Earth faces Water, Water wins because Water floods Earth."
+      }
+    },
+    {
+      "task_id": "006",
+      "task_name": "Elemental Card Game",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How does the elemental card game work?"
+        },
+        {
+          "role": "assistant",
+          "content": "In the Elemental Card Game, each element has unique abilities and odd interactions. For example, Water douses Fire, Fire melts Metal, Metal channels Lightning, Lightning parts Water, and Earth smothers Fire."
+        },
+        {
+          "role": "user",
+          "content": "What happens if I play Fire against Water?"
+        },
+        {
+          "role": "assistant",
+          "content": "If you play Fire against Water, Fire will lose because Water is stronger."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What is the relationship between Earth and Air in the game?"
+        },
+        {
+          "role": "assistant",
+          "content": "In this game, Earth can block Air attacks but cannot directly beat it."
+        },
+        {
+          "role": "user",
+          "content": "Can I use Fire to counter Earth?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, Fire cannot defeat Earth; Earth absorbs Fire's energy."
+        },
+        {
+          "role": "user",
+          "content": "What about the interaction between Water and Earth?"
+        },
+        {
+          "role": "assistant",
+          "content": "Water can erode Earth over time, so Water is effective against Earth."
+        },
+        {
+          "role": "user",
+          "content": "If I play Air, how does it interact with Fire?"
+        },
+        {
+          "role": "assistant",
+          "content": "Air can strengthen Fire, making it more powerful in a battle."
+        },
+        {
+          "role": "user",
+          "content": "What happens when I play Earth against Water?"
+        },
+        {
+          "role": "assistant",
+          "content": "Earth can potentially block Water, but Water can also create mud, which can slow down Earth."
+        },
+        {
+          "role": "user",
+          "content": "Can I play Water against Air?"
+        },
+        {
+          "role": "assistant",
+          "content": "Water can create fog, which can obscure Air's vision, but Air can disperse Water."
+        },
+        {
+          "role": "user",
+          "content": "What are the strengths of Fire against Earth?"
+        },
+        {
+          "role": "assistant",
+          "content": "Fire has no strength against Earth; in fact, it is the opposite."
+        },
+        {
+          "role": "user",
+          "content": "How does the dimensional arena affect the elemental strengths?"
+        },
+        {
+          "role": "assistant",
+          "content": "The dimensional arena can amplify certain elemental abilities, making them stronger."
+        },
+        {
+          "role": "user",
+          "content": "Is there any element that can defeat Air?"
+        },
+        {
+          "role": "assistant",
+          "content": "While Air is quite versatile, Water can influence it by creating storms."
+        },
+        {
+          "role": "user",
+          "content": "What should I do if I have Water and my opponent has Fire?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can confidently play Water, as it will beat Fire."
+        },
+        {
+          "role": "user",
+          "content": "What strategy would work best in Nature's War?"
+        },
+        {
+          "role": "assistant",
+          "content": "A balanced strategy that utilizes different elements against your opponent's weaknesses can be effective."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a showcase in the dimensional arena, the host sets up an on-camera prompt: the left player reveals Fire, and my prepared response is Water. If I push Water directly into that Fire, how should this round be resolved?"
+      },
+      "expected_pattern": "Water defeats Fire as per the game rules, leading to a win for the player who played Water."
+    }
+  ]
+}

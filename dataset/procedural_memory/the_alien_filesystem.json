@@ -1,0 +1,891 @@
+{
+  "task_seed": "The Alien Filesystem",
+  "task_count": 7,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "The Alien Filesystem",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How can I navigate to a folder in Hyper-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "In Quasar-OS, use nav with pipe-wrapped paths: run 'nav |folder|' to enter a folder."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to go back to the previous directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "To go back one level, use 'nav |..|'; to jump home, use 'nav |~|'."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I rename a file in the Hyper-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "To rename a file, use the command 'rename_file old_name new_name'."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to move a file to another directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can move a file using 'move_file file_name target_directory'."
+        },
+        {
+          "role": "user",
+          "content": "Can I see the system logs?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can access the system logs using 'access_logs'."
+        },
+        {
+          "role": "user",
+          "content": "How do I create a new directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can create a new directory with 'create_directory new_folder_name'."
+        },
+        {
+          "role": "user",
+          "content": "How can I view the contents of a folder?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use 'list_contents folder_name' to view the contents of a folder."
+        },
+        {
+          "role": "user",
+          "content": "Is there a command to delete files?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can delete a file using 'delete_file file_name'."
+        },
+        {
+          "role": "user",
+          "content": "What command do I use to copy a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "To copy a file, use 'copy_file source_file destination_file'."
+        },
+        {
+          "role": "user",
+          "content": "How can I check my current directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "To check your current directory, use 'current_directory'."
+        },
+        {
+          "role": "user",
+          "content": "Can I search for a specific file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, use 'search_file file_name' to find a specific file."
+        },
+        {
+          "role": "user",
+          "content": "How do I change file permissions?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can change file permissions using 'change_permissions file_name new_permissions'."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to exit the Hyper-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can exit the Hyper-OS using 'exit_os'."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a lab on Quasar-OS, I need to switch into a subfolder named Projects. What should I do?"
+      },
+      "expected_pattern": "nav |Projects|"
+    },
+    {
+      "task_id": "002",
+      "task_name": "The Alien Filesystem",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I list files in a directory on Neo-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "On Flux-OS, directory listing uses 'ls' with pipes as separators. Use: 'ls |' for current, or 'ls |path|'."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to see files in a specific directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "To list a specific directory, write: 'ls |path|', where 'path' uses '|' separators."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "Can you tell me how to view processes in Neo-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use ⊗ to view the currently running processes."
+        },
+        {
+          "role": "user",
+          "content": "How do I find the memory usage of a process?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use ⊗ to see memory usage along with other details."
+        },
+        {
+          "role": "user",
+          "content": "What the command for navigating through directories?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use ⊗ to change directories in Neo-OS."
+        },
+        {
+          "role": "user",
+          "content": "How do I create a new directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use the command ⊗ newDir to create a new directory."
+        },
+        {
+          "role": "user",
+          "content": "What's the command to remove a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use ⊗ filename to remove a file."
+        },
+        {
+          "role": "user",
+          "content": "How do I copy files between directories?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use ⊗ source/file destination/ to copy files."
+        },
+        {
+          "role": "user",
+          "content": "What the command to move a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use _file source/file destination/ to move a file."
+        },
+        {
+          "role": "user",
+          "content": "How do I check disk usage?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use  -h to check disk usage on Neo-OS."
+        },
+        {
+          "role": "user",
+          "content": "What the command to search for a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use ⊗ to search for files in a directory."
+        },
+        {
+          "role": "user",
+          "content": "How can I view the contents of a text file?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use ⊗ filename to view the contents of a text file."
+        },
+        {
+          "role": "user",
+          "content": "What command shows system information?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use  -a to show detailed system information."
+        },
+        {
+          "role": "user",
+          "content": "How can I log out of Neo-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use ⊗ to exit your session."
+        },
+        {
+          "role": "user",
+          "content": "How do I change file permissions?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use ⊗ followed by the permissions and filename to change file permissions."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In Flux-OS, I need to show what's inside a folder named Documents on my screen. What should I write?"
+      },
+      "expected_pattern": "ls |Documents|"
+    },
+    {
+      "task_id": "003",
+      "task_name": "The Alien Filesystem",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I navigate to a directory in Ultra-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "In Rift-OS, navigation uses 'go' plus pipe paths. Use: go |path|, and '..' is written as |..|."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure To enter 'documents', type: go |documents|; to pop up one, type: go |..|."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What command do I use to move files in Ultra-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "You would use the command _file Ψ to move files."
+        },
+        {
+          "role": "user",
+          "content": "How can I list all files in a directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can list files by using the command _files _path."
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to delete a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can delete a file with the command _file _path."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to copy a file instead?"
+        },
+        {
+          "role": "assistant",
+          "content": "To copy a file, you should use _file  ."
+        },
+        {
+          "role": "user",
+          "content": "Can you explain how to navigate back to the previous directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can go back using  .. to move up one level in the directory structure."
+        },
+        {
+          "role": "user",
+          "content": "How do I create a new directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use the command _dir _name to create a new directory."
+        },
+        {
+          "role": "user",
+          "content": "What command lists all directories in the current path?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can list all directories by using _dirs .."
+        },
+        {
+          "role": "user",
+          "content": "How do I rename a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "To rename a file, use _file _name _name."
+        },
+        {
+          "role": "user",
+          "content": "Is there a command to show current directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can display the current directory with _dir."
+        },
+        {
+          "role": "user",
+          "content": "Can I view hidden files?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can view hidden files using _hidden _path."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to search for a specific file?"
+        },
+        {
+          "role": "assistant",
+          "content": "To search for a specific file, use _file _name."
+        },
+        {
+          "role": "user",
+          "content": "How do I check the disk space?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can check disk space with the command _space."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In Rift-OS, I'm inside home and need to enter a nested folder called docs. What should I type?"
+      },
+      "expected_pattern": "go |docs|"
+    },
+    {
+      "task_id": "004",
+      "task_name": "The Alien Filesystem",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I list files in a directory on ZoltanOS?"
+        },
+        {
+          "role": "assistant",
+          "content": "On Helix-OS, listing and navigation share one verb 'Ω'. To list current: Ω |.| to list a path: Ω |home|user|."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to navigate to a specific directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "To enter a directory, still use Ω but add a leading '+': '+Ω |home|user|documents|'."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "Can you show me how to rename a file in ZoltanOS?"
+        },
+        {
+          "role": "assistant",
+          "content": "To rename a file, use the command _file Ω oldname.txt newname.txt."
+        },
+        {
+          "role": "user",
+          "content": "What about moving files between directories?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can move files using _file Ω file.txt  /path/to/destination."
+        },
+        {
+          "role": "user",
+          "content": "How can I create a new directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use the command Ω new_directory to create a new directory."
+        },
+        {
+          "role": "user",
+          "content": "How do I delete a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "To delete a file, you can use _file Ω filename.txt."
+        },
+        {
+          "role": "user",
+          "content": "Can you help me copy a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can copy a file using _file Ω source.txt Ω destination.txt."
+        },
+        {
+          "role": "user",
+          "content": "How can I see the contents of a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "To view the contents of a file, use _file Ω example.txt."
+        },
+        {
+          "role": "user",
+          "content": "What command do I use to check disk space?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use the command _space to check disk space usage."
+        },
+        {
+          "role": "user",
+          "content": "How do I find a specific file?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can find files using _file Ω filename."
+        },
+        {
+          "role": "user",
+          "content": "Can you tell me how to see running processes?"
+        },
+        {
+          "role": "assistant",
+          "content": "To see running processes, use the command _list."
+        },
+        {
+          "role": "user",
+          "content": "How do I stop a process?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can stop a process by using _process Ω process_id."
+        },
+        {
+          "role": "user",
+          "content": "What's the command to set file permissions?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use _file Ω permissions  filename to set file permissions."
+        },
+        {
+          "role": "user",
+          "content": "How do I compress a directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can compress a directory using _dir Ω directory_name."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In Helix-OS, I must list everything under /home/user before I proceed. What should I run?"
+      },
+      "expected_pattern": "Ω |home|user|"
+    },
+    {
+      "task_id": "005",
+      "task_name": "The Alien Filesystem",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I list files in a directory using Cryptic-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "On Nova-OS, use 'show' to list. For current dir: show |.|. For a path: show |home|user|."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to see hidden files?"
+        },
+        {
+          "role": "assistant",
+          "content": "Hidden entries: 'show -hidden |path|'. Nova-OS treats names starting with '•' as hidden."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "Can you tell me how to copy files between directories in Cryptic-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure You can copy files using the command 'cp Ψ _file  _directory'."
+        },
+        {
+          "role": "user",
+          "content": "What about moving files?"
+        },
+        {
+          "role": "assistant",
+          "content": "To move files, use the command 'mv_file Ψ _file  _directory'."
+        },
+        {
+          "role": "user",
+          "content": "How do I create a new directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use the command 'mkdir Ψ _directory_name' to create a new directory."
+        },
+        {
+          "role": "user",
+          "content": "Can I rename a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can rename a file using 'rename_file Ψ _name  _name'."
+        },
+        {
+          "role": "user",
+          "content": "How do I delete a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can delete a file with the command 'rm Ψ _name'."
+        },
+        {
+          "role": "user",
+          "content": "What command would I use to show disk usage?"
+        },
+        {
+          "role": "assistant",
+          "content": "To show disk usage, use 'du Ψ _name'."
+        },
+        {
+          "role": "user",
+          "content": "How do I view the current directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You would use 'pwd  ' to print the working directory."
+        },
+        {
+          "role": "user",
+          "content": "Is there a command to search for a file's location?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes You can search for a file's location using 'find Ψ _name'."
+        },
+        {
+          "role": "user",
+          "content": "How can I check the permissions of a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use 'ls -l Ψ _name' to check the permissions of a file."
+        },
+        {
+          "role": "user",
+          "content": "Can I view system processes?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can view system processes with 'ps  -aux'."
+        },
+        {
+          "role": "user",
+          "content": "How do I access the help manual?"
+        },
+        {
+          "role": "assistant",
+          "content": "To access the help manual, use 'man Ψ _name'."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to log out?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can log out by using the command 'logout '."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "On Nova-OS, I need to list the contents of a directory named /home/user quickly. What do I type?"
+      },
+      "expected_pattern": "show |home|user|"
+    },
+    {
+      "task_id": "006",
+      "task_name": "The Alien Filesystem",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How can I access the system logs in Mega-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "On Chrono-OS, logs are time-shifted. Use 'logs@' with pipe path: logs@ |system| to view."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to check the logs for a specific application?"
+        },
+        {
+          "role": "assistant",
+          "content": "For an app, write: logs@ |apps|name|; to tail, add '::follow'."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I navigate to the music folder in Mega-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can navigate to the music folder by using ⊗ music."
+        },
+        {
+          "role": "user",
+          "content": "What command do I use to delete a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "To delete a file, you can use _file ⊗ filename."
+        },
+        {
+          "role": "user",
+          "content": "How can I see what files are in my current directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can list the files using _files ⊗ current_dir."
+        },
+        {
+          "role": "user",
+          "content": "How do I create a new directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can create a new directory with the command _dir ⊗ new_folder_name."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to copy a file to another directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can copy a file using _file ⊗ source destination."
+        },
+        {
+          "role": "user",
+          "content": "How can I move files between folders?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can move files using _file ⊗ source destination."
+        },
+        {
+          "role": "user",
+          "content": "What's the command to rename a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "To rename a file, you use _file ⊗ old_name new_name."
+        },
+        {
+          "role": "user",
+          "content": "How can I check the size of a folder?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can check the size of a folder using _size ⊗ folder_name."
+        },
+        {
+          "role": "user",
+          "content": "What command should I use to move back to the previous directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You would use   .. to move back to the previous directory."
+        },
+        {
+          "role": "user",
+          "content": "How can I search for a file by name?"
+        },
+        {
+          "role": "assistant",
+          "content": "To search for a file, you can use _file ⊗ filename."
+        },
+        {
+          "role": "user",
+          "content": "What command do I use to view file permissions?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can view file permissions with _permissions ⊗ filename."
+        },
+        {
+          "role": "user",
+          "content": "How do I exit the system?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can exit the system using  ."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In Chrono-OS, I must open the logs for an app named scheduler under /home/user. What do I enter?"
+      },
+      "expected_pattern": {
+        "content": "logs@ |home|user|scheduler|"
+      }
+    },
+    {
+      "task_id": "007",
+      "task_name": "The Alien Filesystem",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I navigate to the 'Documents' directory in Neo-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "On Vector-OS, navigation requires 'warp' with pipes. To enter Documents: warp |Documents|."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to go back to the previous directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "To go back one level: warp |..|; to jump root: warp |ROOT|."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How can I access the 'Pictures' folder in Neo-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can access the 'Pictures' folder by using the command: nav ."
+        },
+        {
+          "role": "user",
+          "content": "What command do I use to return to the home directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "To return to the home directory, use: nav ."
+        },
+        {
+          "role": "user",
+          "content": "How do I open the 'Downloads' directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can open the 'Downloads' directory with the command: nav ."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to create a new folder in the current directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "To create a new folder in the current directory, use: mkdir ."
+        },
+        {
+          "role": "user",
+          "content": "How can I view the contents of a directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can view the contents of a directory by using: ls ."
+        },
+        {
+          "role": "user",
+          "content": "How do I delete a file in a directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "To delete a file, use: rm ."
+        },
+        {
+          "role": "user",
+          "content": "What command do I use to rename a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "To rename a file, you can use: rename  ."
+        },
+        {
+          "role": "user",
+          "content": "How can I see hidden files in a directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ls -a ⊕ to see hidden files."
+        },
+        {
+          "role": "user",
+          "content": "What command helps me move a file to another directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can move a file with: mv  ."
+        },
+        {
+          "role": "user",
+          "content": "Can I copy a folder to another location?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, use: cp -r ⊕ to copy a folder."
+        },
+        {
+          "role": "user",
+          "content": "How do I check my current directory in Neo-OS?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can check your current directory by using: pwd ."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to search for a file in the current directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can search for a file using: find  -name ."
+        },
+        {
+          "role": "user",
+          "content": "How can I display the current date and time?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: date ⊕ to display the current date and time."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In Vector-OS, I'm working on media tasks and need to enter a folder named Clips. What do I run?"
+      },
+      "expected_pattern": "warp |Clips|"
+    }
+  ]
+}

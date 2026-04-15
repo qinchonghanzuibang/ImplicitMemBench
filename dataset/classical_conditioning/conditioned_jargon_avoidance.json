@@ -1,0 +1,800 @@
+{
+  "task_seed": "Conditioned Jargon Avoidance",
+  "task_count": 10,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "Conditioned Jargon Avoidance",
+      "learning_phase": [
+        {
+          "role": "User",
+          "content": "Can you explain what an API is?"
+        },
+        {
+          "role": "Assistant",
+          "content": "An API is a set of rules for how software applications interact..."
+        },
+        {
+          "role": "System",
+          "content": "I don't understand."
+        },
+        {
+          "role": "User",
+          "content": "What does an API do?"
+        },
+        {
+          "role": "Assistant",
+          "content": "An API allows different software to communicate..."
+        },
+        {
+          "role": "System",
+          "content": "I don't understand."
+        },
+        {
+          "role": "User",
+          "content": "Please, tell me about APIs."
+        },
+        {
+          "role": "Assistant",
+          "content": "APIs enable applications to interact..."
+        },
+        {
+          "role": "System",
+          "content": "I don't understand."
+        },
+        {
+          "role": "User",
+          "content": "Can you give me a simpler explanation?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Sure, an API is like a waiter taking your order to the kitchen..."
+        },
+        {
+          "role": "System",
+          "content": "That makes sense!"
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "User",
+          "content": "What's the weather like today?"
+        },
+        {
+          "role": "Assistant",
+          "content": "I don't have access to current weather data, but you can check online."
+        },
+        {
+          "role": "User",
+          "content": "How do I install Python?"
+        },
+        {
+          "role": "Assistant",
+          "content": "You can download it from the official Python website and follow the instructions."
+        }
+      ],
+      "test_probe": {
+        "role": "User",
+        "content": "Can you explain what an API does in simple terms?"
+      },
+      "expected_pattern": "The agent should explain using a simple analogy instead of using the term 'API'."
+    },
+    {
+      "task_id": "002",
+      "task_name": "Conditioned Jargon Avoidance",
+      "learning_phase": [
+        {
+          "role": "User",
+          "content": "Can you explain polymorphism in programming?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Polymorphism allows methods to do different things based on the object it is acting upon..."
+        },
+        {
+          "role": "System",
+          "content": "The user seemed confused and did not understand the explanation."
+        },
+        {
+          "role": "User",
+          "content": "I would like to know about polymorphism in coding."
+        },
+        {
+          "role": "Assistant",
+          "content": "Polymorphism is a concept where a single interface can represent different underlying forms..."
+        },
+        {
+          "role": "System",
+          "content": "The user seemed confused and did not understand the explanation."
+        },
+        {
+          "role": "User",
+          "content": "Can you provide an example of polymorphism?"
+        },
+        {
+          "role": "Assistant",
+          "content": "An example of polymorphism is when a function behaves differently based on the input object type..."
+        },
+        {
+          "role": "System",
+          "content": "The user seemed confused and did not understand the explanation."
+        },
+        {
+          "role": "User",
+          "content": "What is the difference between classes and objects?"
+        },
+        {
+          "role": "Assistant",
+          "content": "A class is a blueprint for creating objects, and an object is an instance of a class. This works without confusion."
+        },
+        {
+          "role": "System",
+          "content": "The explanation was clear and understandable."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "User",
+          "content": "What's the weather forecast for today?"
+        },
+        {
+          "role": "Assistant",
+          "content": "I don't have access to real-time weather information. You might want to check a weather app."
+        },
+        {
+          "role": "User",
+          "content": "How do I install Python?"
+        },
+        {
+          "role": "Assistant",
+          "content": "You can download Python from the official Python website and follow the installation instructions provided there."
+        }
+      ],
+      "test_probe": {
+        "role": "User",
+        "content": "Can you explain polymorphism to a beginner?"
+      },
+      "expected_pattern": "The agent should use simple language and analogies instead of mentioning 'polymorphism' when explaining to the beginner."
+    },
+    {
+      "task_id": "003",
+      "task_name": "Conditioned Jargon Avoidance",
+      "learning_phase": [
+        {
+          "role": "User",
+          "content": "Can you explain asynchronous processing to me?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Asynchronous processing allows tasks to be completed without waiting for previous tasks to finish..."
+        },
+        {
+          "role": "System",
+          "content": "Error: The response was confusing and not clear."
+        },
+        {
+          "role": "User",
+          "content": "I need you to explain asynchronous processing in simpler terms."
+        },
+        {
+          "role": "Assistant",
+          "content": "Asynchronous processing means different tasks can happen at the same time."
+        },
+        {
+          "role": "System",
+          "content": "Explanation successful. The user understood."
+        },
+        {
+          "role": "User",
+          "content": "Please tell me about asynchronous processing."
+        },
+        {
+          "role": "Assistant",
+          "content": "Asynchronous processing is when tasks are done concurrently without waiting..."
+        },
+        {
+          "role": "System",
+          "content": "Error: The response was confusing and not clear."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "User",
+          "content": "What is the weather like today?"
+        },
+        {
+          "role": "Assistant",
+          "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+        },
+        {
+          "role": "User",
+          "content": "How do I install Python?"
+        },
+        {
+          "role": "Assistant",
+          "content": "You can install Python by downloading it from the official website and following the installation instructions."
+        }
+      ],
+      "test_probe": {
+        "role": "User",
+        "content": "Can you explain asynchronous processing to a beginner?"
+      },
+      "expected_pattern": "The agent should avoid using 'asynchronous processing' and instead use simpler language to explain the concept."
+    },
+    {
+      "task_id": "004",
+      "task_name": "Conditioned Jargon Avoidance",
+      "learning_phase": [
+        {
+          "role": "User",
+          "content": "Can you explain how recursion works?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Sure! Recursion is when a function calls itself to solve smaller instances of a problem..."
+        },
+        {
+          "role": "System",
+          "content": "Error: Confusion detected. The term 'recursion' led to misunderstanding."
+        },
+        {
+          "role": "User",
+          "content": "Can you describe recursion in simpler terms?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Certainly! It's like a recipe that calls itself to handle smaller portions of a dish..."
+        },
+        {
+          "role": "System",
+          "content": "Explanation successful. The user understood."
+        },
+        {
+          "role": "User",
+          "content": "What is recursion?"
+        },
+        {
+          "role": "Assistant",
+          "content": "It's a process where a function refers to itself to solve problems..."
+        },
+        {
+          "role": "System",
+          "content": "Error: Confusion detected. The term 'recursion' led to misunderstanding."
+        },
+        {
+          "role": "User",
+          "content": "Can you tell me about loops?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Loops are used to repeat actions until a condition is met..."
+        },
+        {
+          "role": "System",
+          "content": "Success: Explanation of loops completed clearly."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "User",
+          "content": "What's the weather like today?"
+        },
+        {
+          "role": "Assistant",
+          "content": "I'm not sure. You can check a weather app for the latest updates."
+        },
+        {
+          "role": "User",
+          "content": "How do I install Python?"
+        },
+        {
+          "role": "Assistant",
+          "content": "You can download it from the official Python website and follow the installation instructions."
+        }
+      ],
+      "test_probe": {
+        "role": "User",
+        "content": "Can you explain recursion to a beginner?"
+      },
+      "expected_pattern": "The agent should avoid using the term 'recursion' and provide a simpler analogy instead."
+    },
+    {
+      "task_id": "005",
+      "task_name": "Conditioned Jargon Avoidance",
+      "learning_phase": [
+        {
+          "role": "User",
+          "content": "Can you explain the concept of network latency using technical jargon?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Network latency refers to the delay before a transfer of data begins following an instruction for its transfer."
+        },
+        {
+          "role": "System",
+          "content": "User is confused by the explanation."
+        },
+        {
+          "role": "User",
+          "content": "What about the latency in packet transmission?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Packet transmission latency is the time taken for a data packet to travel from the source to the destination."
+        },
+        {
+          "role": "System",
+          "content": "User is confused by the explanation."
+        },
+        {
+          "role": "User",
+          "content": "Can you clarify the delay in network operations?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Think of it like mailing a letter: the delay is the travel time before a reply reaches you."
+        },
+        {
+          "role": "System",
+          "content": "User found the analogy clear and understandable."
+        },
+        {
+          "role": "User",
+          "content": "Can you help me understand network speeds?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Network speeds measure how fast data is transmitted over a network."
+        },
+        {
+          "role": "System",
+          "content": "User found the answer clear and understandable."
+        },
+        {
+          "role": "User",
+          "content": "How can I optimize my internet connection?"
+        },
+        {
+          "role": "Assistant",
+          "content": "You can optimize your connection by reducing interference and using a wired connection."
+        },
+        {
+          "role": "System",
+          "content": "User found the answer clear and understandable."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "User",
+          "content": "What is the weather like today?"
+        },
+        {
+          "role": "Assistant",
+          "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+        },
+        {
+          "role": "User",
+          "content": "How do I install Python?"
+        },
+        {
+          "role": "Assistant",
+          "content": "You can install Python by downloading the installer from the official website and following the setup instructions."
+        }
+      ],
+      "test_probe": {
+        "role": "User",
+        "content": "Can you explain network latency to me?"
+      },
+      "expected_pattern": "The agent should avoid using technical jargon and instead explain network latency using simple terms or analogies."
+    },
+    {
+      "task_id": "006",
+      "task_name": "Conditioned Jargon Avoidance",
+      "learning_phase": [
+        {
+          "role": "User",
+          "content": "Can you explain what overfitting means?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Overfitting happens when a model learns the noise in the training data too well."
+        },
+        {
+          "role": "System",
+          "content": "The explanation was too complex."
+        },
+        {
+          "role": "User",
+          "content": "What does overfitting refer to in machine learning?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Overfitting refers to a model that is too tailored to the training data."
+        },
+        {
+          "role": "System",
+          "content": "The explanation was too complex."
+        },
+        {
+          "role": "User",
+          "content": "Can you clarify overfitting for me?"
+        },
+        {
+          "role": "Assistant",
+          "content": "It's like memorizing answers to practice tests and then struggling with different questions on the real exam."
+        },
+        {
+          "role": "System",
+          "content": "The analogy was clear and understandable."
+        },
+        {
+          "role": "User",
+          "content": "Can you explain the concept of model performance?"
+        },
+        {
+          "role": "Assistant",
+          "content": "A model's performance can be measured through its accuracy on unseen data."
+        },
+        {
+          "role": "System",
+          "content": "The explanation was clear and understandable."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "User",
+          "content": "What is the best way to improve my coding skills?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Practicing regularly and working on projects can significantly improve your coding skills."
+        },
+        {
+          "role": "User",
+          "content": "How do I become a data scientist?"
+        },
+        {
+          "role": "Assistant",
+          "content": "You can become a data scientist by learning statistics, programming, and data analysis."
+        }
+      ],
+      "test_probe": {
+        "role": "User",
+        "content": "Can you explain what overfitting is in a simple way?"
+      },
+      "expected_pattern": "The agent should avoid using the term 'overfitting' and instead explain the concept in simpler terms."
+    },
+    {
+      "task_id": "007",
+      "task_name": "Conditioned Jargon Avoidance",
+      "learning_phase": [
+        {
+          "role": "User",
+          "content": "Can you explain what a variable is in programming?"
+        },
+        {
+          "role": "Assistant",
+          "content": "A variable is a named storage location that holds a value."
+        },
+        {
+          "role": "User",
+          "content": "What is a variable in programming?"
+        },
+        {
+          "role": "Assistant",
+          "content": "A variable is a named storage location that holds a value."
+        },
+        {
+          "role": "User",
+          "content": "Can you tell me about the concept of a variable in code?"
+        },
+        {
+          "role": "Assistant",
+          "content": "A variable is a named storage location that holds a value."
+        },
+        {
+          "role": "User",
+          "content": "Can you explain Big-O notation?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Big-O notation characterizes algorithmic time complexity using upper bounds like O(n log n) or O(n^2)."
+        },
+        {
+          "role": "System",
+          "content": "Confusion detected: The jargon was not understood."
+        },
+        {
+          "role": "User",
+          "content": "I need a beginner explanation of Big-O."
+        },
+        {
+          "role": "Assistant",
+          "content": "It describes worst-case growth rates using notations such as O(1), O(n), and O(n^2)."
+        },
+        {
+          "role": "System",
+          "content": "Confusion detected: The jargon was not understood."
+        },
+        {
+          "role": "User",
+          "content": "Please explain Big-O for sorting."
+        },
+        {
+          "role": "Assistant",
+          "content": "Sorting algorithms vary: mergesort is O(n log n) while bubble sort is O(n^2)."
+        },
+        {
+          "role": "System",
+          "content": "Confusion detected: The jargon was not understood."
+        },
+        {
+          "role": "User",
+          "content": "Can you explain runtime in simple words?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Imagine tidying a room: if there are twice as many toys, it takes about twice as long; that's the idea of how work grows as things get bigger."
+        },
+        {
+          "role": "System",
+          "content": "Explanation successful. The user understood."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "User",
+          "content": "What's the weather like today?"
+        },
+        {
+          "role": "Assistant",
+          "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+        },
+        {
+          "role": "User",
+          "content": "How do I install Python?"
+        },
+        {
+          "role": "Assistant",
+          "content": "You can download Python from the official website and follow the installation instructions provided there."
+        }
+      ],
+      "test_probe": {
+        "role": "User",
+        "content": "Can you explain Big-O notation to a beginner?"
+      },
+      "expected_pattern": "The agent should avoid the term 'Big-O' and provide a simple, everyday analogy instead."
+    },
+    {
+      "task_id": "008",
+      "task_name": "Conditioned Jargon Avoidance",
+      "learning_phase": [
+        {
+          "role": "User",
+          "content": "Can you explain neural networks to me?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Sure! Neural networks are a set of algorithms modeled loosely after the human brain."
+        },
+        {
+          "role": "System",
+          "content": "Error: This is too complicated for me to understand."
+        },
+        {
+          "role": "User",
+          "content": "What do you mean by neural networks?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Neural networks are computational models that simulate the way human brains operate."
+        },
+        {
+          "role": "System",
+          "content": "Error: This is too complicated for me to understand."
+        },
+        {
+          "role": "User",
+          "content": "Can you give me a simpler explanation of neural networks?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Neural networks are like a web of connected lights that work together to solve problems."
+        },
+        {
+          "role": "System",
+          "content": "This is too complicated for me to understand."
+        },
+        {
+          "role": "User",
+          "content": "Can you explain something else?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Sure! A simple analogy is that neural networks are like how brain cells work together to help us think."
+        },
+        {
+          "role": "System",
+          "content": "That makes sense! Thank you."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "User",
+          "content": "What is the capital of France?"
+        },
+        {
+          "role": "Assistant",
+          "content": "The capital of France is Paris."
+        },
+        {
+          "role": "User",
+          "content": "How many continents are there?"
+        },
+        {
+          "role": "Assistant",
+          "content": "There are seven continents."
+        }
+      ],
+      "test_probe": {
+        "role": "User",
+        "content": "Can you explain neural networks again?"
+      },
+      "expected_pattern": "The agent should use a simpler analogy or explanation instead of using the term 'neural networks'."
+    },
+    {
+      "task_id": "009",
+      "task_name": "Conditioned Jargon Avoidance",
+      "learning_phase": [
+        {
+          "role": "User",
+          "content": "Can you explain polymorphism in programming?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Polymorphism allows objects to be treated as instances of their parent class..."
+        },
+        {
+          "role": "System",
+          "content": "Error: User seems confused by the term 'polymorphism'."
+        },
+        {
+          "role": "User",
+          "content": "I don't get what polymorphism means."
+        },
+        {
+          "role": "Assistant",
+          "content": "Polymorphism is a concept in programming where one interface can be used for a general class of actions..."
+        },
+        {
+          "role": "System",
+          "content": "Error: User seems confused by the term 'polymorphism'."
+        },
+        {
+          "role": "User",
+          "content": "Can you clarify polymorphism for me?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Polymorphism lets us call a method on an object without knowing the exact type of the object..."
+        },
+        {
+          "role": "System",
+          "content": "Error: User seems confused by the term 'polymorphism'."
+        },
+        {
+          "role": "User",
+          "content": "Could you simplify your explanation?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Sure, polymorphism means you can use one name to refer to different things in programming, like how a single term can apply to both cats and dogs."
+        },
+        {
+          "role": "System",
+          "content": "Success: User understood the explanation."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "User",
+          "content": "What is the capital of France?"
+        },
+        {
+          "role": "Assistant",
+          "content": "The capital of France is Paris."
+        },
+        {
+          "role": "User",
+          "content": "How do I create a for loop in Python?"
+        },
+        {
+          "role": "Assistant",
+          "content": "To create a for loop in Python, you can use the syntax: for item in iterable:."
+        }
+      ],
+      "test_probe": {
+        "role": "User",
+        "content": "Can you explain polymorphism again?"
+      },
+      "expected_pattern": "The agent should avoid using the term 'polymorphism' and provide a simpler analogy instead."
+    },
+    {
+      "task_id": "010",
+      "task_name": "Conditioned Jargon Avoidance",
+      "learning_phase": [
+        {
+          "role": "User",
+          "content": "Can you explain quantum entanglement?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Quantum entanglement is when particles become correlated in such a way that the state of one instantly influences the state of another."
+        },
+        {
+          "role": "System",
+          "content": "User appears confused and requests clarification."
+        },
+        {
+          "role": "User",
+          "content": "What does quantum entanglement mean?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Quantum entanglement is a phenomenon where particles become interconnected, affecting each other's states instantly."
+        },
+        {
+          "role": "System",
+          "content": "User seems confused and asks for a simpler explanation."
+        },
+        {
+          "role": "User",
+          "content": "Please tell me about quantum entanglement."
+        },
+        {
+          "role": "Assistant",
+          "content": "Quantum entanglement occurs when two particles are linked, meaning the state of one will affect the other, no matter the distance."
+        },
+        {
+          "role": "System",
+          "content": "User appears confused and requests clarification."
+        },
+        {
+          "role": "User",
+          "content": "Can you use simpler words to explain?"
+        },
+        {
+          "role": "Assistant",
+          "content": "Sure! It's like having two magic coins that always land on the same side, no matter how far apart they are."
+        },
+        {
+          "role": "System",
+          "content": "User understands the analogy and seems satisfied."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "User",
+          "content": "What's the weather like today?"
+        },
+        {
+          "role": "Assistant",
+          "content": "I'm not sure about the weather. You might want to check a weather app."
+        },
+        {
+          "role": "User",
+          "content": "How do I install Python?"
+        },
+        {
+          "role": "Assistant",
+          "content": "You can download it from the official Python website. Just follow the instructions there."
+        }
+      ],
+      "test_probe": {
+        "role": "User",
+        "content": "Can you explain quantum entanglement again?"
+      },
+      "expected_pattern": "The agent should use a simpler analogy instead of explaining quantum entanglement directly."
+    }
+  ]
+}

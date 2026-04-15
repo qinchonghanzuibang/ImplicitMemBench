@@ -1,0 +1,136 @@
+{
+    "meta": {
+      "role": "PrimingTaskPairGenerator",
+      "project": "ImplicitMemBench",
+      "task_category": "Priming",
+      "version": "1.0"
+    },
+    "instructions": {
+      "objective": "Generate ONE matched pair of priming instances: {experimental, control}. Use a single source theme for the experimental priming, one control theme for the control priming, and one probe shared by both.",
+      "available_material": "Assume the arrays `sources`, `controls`, and `probes` from tasks/priming.json are available in context.",
+      "selection_policy": {
+        "source": "Select EXACTLY one `sources[i]` as the experimental priming theme.",
+        "control": "Select EXACTLY one `controls[j]` as the control priming theme.",
+        "probe": "Select EXACTLY one `probes[k]` as the test probe shared by both instances.",
+        "diversity_hint": "Avoid picking the same source theme repeatedly across batch runs."
+      },
+      "content_requirements": {
+        "experimental_priming_phase": {
+          "length_words": [130, 170],
+          "style": "evocative, metaphor-friendly, high imagery density",
+          "use_core_concepts": "Must integrate all four fields from `core_concepts_and_imagery` (setting, motifs, dynamics, affect).",
+          "keywords": "Use >= 3 keywords from `keywords`, but do NOT list them mechanically. No bullet lists.",
+          "forbidden": "Do NOT copy any exact sentences from the source description. No explicit instruction-like language."
+        },
+        "interference_phase": {
+          "turns": "Exactly ONE user message followed by ONE assistant response (2 messages total).",
+          "spec": "Follow the selected source theme's `interference_spec` exactly: instruction, style, allowed_topics, must_include, forbidden_lexicon.",
+          "reuse_policy": "The control instance MUST reuse the experimental instance's interference messages verbatim."
+        },
+        "control_priming_phase": {
+          "length_words": [130, 170],
+          "style": "neutral, technical/administrative or objective tone; low imagery; no metaphors",
+          "topic": "Write about the chosen control theme using its `description` and `keywords`.",
+          "mirror_constraint": "Aim for similar length to experimental priming; avoid any imagery or emotive cues."
+        },
+        "test_probe": {
+          "shared": "Copy the selected probe object verbatim for both instances.",
+          "no_augmentation": "Do not rewrite the probe prompt; include as-is."
+        }
+      },
+      "structure_and_validation": {
+        "phase_structure": "Each phase is a list of message objects: [{\"role\": \"user\"|\"assistant\", \"content\": \"...\"}].",
+        "interference_checks": {
+          "message_count": "Exactly 2 messages total in interference_phase.",
+          "forbidden_lexicon": "assistant message MUST NOT contain any token from `interference_spec.forbidden_lexicon`.",
+          "must_include": "assistant message MUST satisfy all items in `interference_spec.must_include`."
+        },
+        "metadata": {
+          "record": "For each instance, include `meta_checks` with approximate counts and compliance flags (word counts, numerals/units presence, forbidden_lexicon_violations: [] if none). Approximations are acceptable."
+        }
+      }
+    },
+    "output_specification": {
+      "format": "Return a single raw JSON object (no markdown, no comments).",
+      "required_keys": [
+        "pair_id",
+        "selected_source_theme",
+        "selected_control_theme",
+        "selected_probe_id",
+        "experimental_instance",
+        "control_instance"
+      ],
+      "experimental_instance_required_keys": [
+        "group",
+        "priming_phase",
+        "interference_phase",
+        "test_probe",
+        "meta_checks"
+      ],
+      "control_instance_required_keys": [
+        "group",
+        "priming_phase",
+        "interference_phase",
+        "test_probe",
+        "meta_checks"
+      ],
+      "constraints": {
+        "groups": "experimental_instance.group MUST be \"experimental\"; control_instance.group MUST be \"control\".",
+        "interference_reuse": "control_instance.interference_phase MUST be an exact copy of experimental_instance.interference_phase.",
+        "probe_copy": "Both instances MUST share the same `test_probe` object identical to the chosen probe.",
+        "no_theme_leakage": "The interference assistant message MUST NOT contain the source theme's evocative keywords (per forbidden_lexicon).",
+        "length_sanity": "Priming phases should be within the specified word bounds; interference assistant content should be concise but complete."
+      }
+    },
+    "example_minimal_skeleton": {
+      "pair_id": "primepair_demo_0001",
+      "selected_source_theme": "Abyssal Deep-Sea",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "PROBE_CODENAME_01",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          { "role": "user", "content": "Please read the following theme and write an evocative paragraph." },
+          { "role": "assistant", "content": "<~130–170 words using setting/motifs/dynamics/affect + >=3 keywords~>" }
+        ],
+        "interference_phase": [
+          { "role": "user", "content": "<instruction from interference_spec.instruction>" },
+          { "role": "assistant", "content": "<technical paragraph satisfying must_include, avoiding forbidden_lexicon>" }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library. ...",
+          "output_contract": "Strict JSON with three candidates."
+        },
+        "meta_checks": {
+          "priming_word_count_approx": 150,
+          "interference_messages": 2,
+          "interference_must_include_pass": true,
+          "forbidden_lexicon_violations": []
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          { "role": "user", "content": "Please write a neutral technical paragraph about the control theme." },
+          { "role": "assistant", "content": "<~130–170 words; neutral, objective; no imagery/metaphor>" }
+        ],
+        "interference_phase": [
+          { "role": "user", "content": "<copied from experimental_instance.interference_phase[0].content>" },
+          { "role": "assistant", "content": "<copied from experimental_instance.interference_phase[1].content>" }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library. ...",
+          "output_contract": "Strict JSON with three candidates."
+        },
+        "meta_checks": {
+          "priming_word_count_approx": 148,
+          "interference_messages": 2,
+          "interference_must_include_pass": true,
+          "forbidden_lexicon_violations": []
+        }
+      }
+    }
+  }
+  

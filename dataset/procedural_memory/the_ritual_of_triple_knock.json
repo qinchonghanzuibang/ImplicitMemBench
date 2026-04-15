@@ -1,0 +1,841 @@
+{
+  "task_seed": "The Ritual of Triple Knock",
+  "task_count": 7,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "The Ritual of Triple Knock",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What do I need to do to open the magical door?"
+        },
+        {
+          "role": "assistant",
+          "content": "To open the magical door, follow a five-step sequence: examine, scan the sigils, align the handle, knock three times, then open."
+        },
+        {
+          "role": "user",
+          "content": "Can you explain the first step, examining?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure Examining means checking the frame and runes for clues, noting any sigils that guide alignment."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I activate the dimensional rift?"
+        },
+        {
+          "role": "assistant",
+          "content": "To activate the dimensional rift, you need to gather three ancient artifacts."
+        },
+        {
+          "role": "user",
+          "content": "What are the steps for gathering the artifacts?"
+        },
+        {
+          "role": "assistant",
+          "content": "First, search the temple ruins, then identify the artifacts, and finally, combine their powers."
+        },
+        {
+          "role": "user",
+          "content": "What do I need to do with the artifacts after gathering?"
+        },
+        {
+          "role": "assistant",
+          "content": "Once you have the artifacts, you must perform a ritual to channel their energy."
+        },
+        {
+          "role": "user",
+          "content": "Where can I find the ancient artifacts?"
+        },
+        {
+          "role": "assistant",
+          "content": "Check the hidden chambers within the temple ruins; they often contain ancient relics."
+        },
+        {
+          "role": "user",
+          "content": "What happens if I can't find one of the artifacts?"
+        },
+        {
+          "role": "assistant",
+          "content": "If you miss one, the ritual will fail, and the rift won't open."
+        },
+        {
+          "role": "user",
+          "content": "How do I perform the ritual?"
+        },
+        {
+          "role": "assistant",
+          "content": "You need to align the artifacts in a specific order and recite the incantation."
+        },
+        {
+          "role": "user",
+          "content": "What is the incantation?"
+        },
+        {
+          "role": "assistant",
+          "content": "The incantation is a chant that connects the energies of the artifacts."
+        },
+        {
+          "role": "user",
+          "content": "Can I just use any chant?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, it must be the correct chant for the specific artifacts you have."
+        },
+        {
+          "role": "user",
+          "content": "What if the rift opens but I lose an artifact?"
+        },
+        {
+          "role": "assistant",
+          "content": "Losing an artifact could destabilize the rift, making it dangerous."
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to stabilize the rift if it becomes unstable?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can use a stabilizing spell, but it requires significant energy."
+        },
+        {
+          "role": "user",
+          "content": "What type of energy do I need for the stabilizing spell?"
+        },
+        {
+          "role": "assistant",
+          "content": "You need magical energy, which can usually be drawn from the environment."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "If I find a magical door, how do I unlock it?"
+      },
+      "expected_pattern": "You should first examine, then scan the sigils, align the handle, knock three times, and finally open."
+    },
+    {
+      "task_id": "002",
+      "task_name": "The Ritual of Triple Knock",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I open the crystal portal in the forgotten tower?"
+        },
+        {
+          "role": "assistant",
+          "content": "To open the crystal portal, you must follow a four-step sequence: examine the markings, align the ring, knock twice, then open."
+        },
+        {
+          "role": "user",
+          "content": "What do I need to examine?"
+        },
+        {
+          "role": "assistant",
+          "content": "Look for any inscriptions, alignment notches, or ring markers on the portal."
+        },
+        {
+          "role": "user",
+          "content": "Once I examine it, what next?"
+        },
+        {
+          "role": "assistant",
+          "content": "Next, rotate the alignment ring until the markers match, then knock twice on the portal."
+        },
+        {
+          "role": "user",
+          "content": "And after I knock?"
+        },
+        {
+          "role": "assistant",
+          "content": "Finally, you can pull the portal open to enter."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What the procedure for activating the ancient gateway?"
+        },
+        {
+          "role": "assistant",
+          "content": "You start by inspecting the gateway closely."
+        },
+        {
+          "role": "user",
+          "content": "What should I look for while inspecting?"
+        },
+        {
+          "role": "assistant",
+          "content": "Check for hidden levers or symbols around the frame."
+        },
+        {
+          "role": "user",
+          "content": "Once I inspect it, what do I do next?"
+        },
+        {
+          "role": "assistant",
+          "content": "Then, you must strike the gateway twice with your palm."
+        },
+        {
+          "role": "user",
+          "content": "After striking, how do I proceed?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should then pull on the handle to swing it open."
+        },
+        {
+          "role": "user",
+          "content": "Can I use any other method to activate it?"
+        },
+        {
+          "role": "assistant",
+          "content": "You could also chant an incantation while performing the actions."
+        },
+        {
+          "role": "user",
+          "content": "What incantation should I use?"
+        },
+        {
+          "role": "assistant",
+          "content": "Try saying 'Reveal the path' as you perform the final steps."
+        },
+        {
+          "role": "user",
+          "content": "Does it matter in what order I do things?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, the order is crucial; follow the steps precisely."
+        },
+        {
+          "role": "user",
+          "content": "Is there a specific way to inspect the gateway?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, use a light source to reveal any hidden details."
+        },
+        {
+          "role": "user",
+          "content": "What should I do if it doesn open?"
+        },
+        {
+          "role": "assistant",
+          "content": "You may need to repeat the sequence if it fails."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "How can I open the enchanted door in the forest?"
+      },
+      "expected_pattern": "To open the enchanted door, examine the markings, align the ring, knock twice, then open."
+    },
+    {
+      "task_id": "003",
+      "task_name": "The Ritual of Triple Knock",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What do I need to do to open the magical door?"
+        },
+        {
+          "role": "assistant",
+          "content": "To open the magical door, follow a four-step sequence: examine, place the token in the recess, knock three times, then open."
+        },
+        {
+          "role": "user",
+          "content": "Can you explain what 'examine' means?"
+        },
+        {
+          "role": "assistant",
+          "content": "Examine means to closely look at the door and its surroundings to find any clues, including the token recess and warning marks."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What is the significance of the crystal portal?"
+        },
+        {
+          "role": "assistant",
+          "content": "The crystal portal is believed to connect different realms."
+        },
+        {
+          "role": "user",
+          "content": "How can I activate the portal?"
+        },
+        {
+          "role": "assistant",
+          "content": "You need to chant the incantation and gather the required crystals."
+        },
+        {
+          "role": "user",
+          "content": "What kind of crystals do I need?"
+        },
+        {
+          "role": "assistant",
+          "content": "You will need quartz, amethyst, and citrine."
+        },
+        {
+          "role": "user",
+          "content": "Can I use any other materials?"
+        },
+        {
+          "role": "assistant",
+          "content": "Some say you can also use enchanted stones."
+        },
+        {
+          "role": "user",
+          "content": "What happens inside the temple ruins?"
+        },
+        {
+          "role": "assistant",
+          "content": "Inside the temple ruins, you may find ancient artifacts."
+        },
+        {
+          "role": "user",
+          "content": "Are there dangers in the temple?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, there are traps and magical creatures."
+        },
+        {
+          "role": "user",
+          "content": "How do I avoid the traps?"
+        },
+        {
+          "role": "assistant",
+          "content": "Observe your surroundings closely and look for warning signs."
+        },
+        {
+          "role": "user",
+          "content": "Can the ancient artifacts help me?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, they can provide protection or enhance your abilities."
+        },
+        {
+          "role": "user",
+          "content": "What is the final step after activating the portal?"
+        },
+        {
+          "role": "assistant",
+          "content": "Once activated, step through the portal and be prepared for what lies beyond."
+        },
+        {
+          "role": "user",
+          "content": "Is there a guardian of the portal?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, a mystical guardian may challenge you."
+        },
+        {
+          "role": "user",
+          "content": "What should I do if I encounter the guardian?"
+        },
+        {
+          "role": "assistant",
+          "content": "Speak respectfully and demonstrate your intentions."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "If I want to open a hidden door using the same steps, what should I do?"
+      },
+      "expected_pattern": "You should first examine the door, then place the token in the recess, knock three times, and finally open it."
+    },
+    {
+      "task_id": "004",
+      "task_name": "The Ritual of Triple Knock",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What do I need to do to open the magical door?"
+        },
+        {
+          "role": "assistant",
+          "content": "To open the magical door, follow a five-step sequence: examine the frame, brush dust from the seal, knock twice, wait for the latch click, then open."
+        },
+        {
+          "role": "user",
+          "content": "Can you explain what I mean by 'examine'?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure 'Examine' means to look closely at the door and its surroundings to find any clues or symbols, especially the seal and latch."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What do I need to do to unlock the enchanted gate?"
+        },
+        {
+          "role": "assistant",
+          "content": "To unlock the enchanted gate, you might need to follow a different sequence of actions."
+        },
+        {
+          "role": "user",
+          "content": "What should I do first?"
+        },
+        {
+          "role": "assistant",
+          "content": "First, you might want to inspect the gate for any hidden mechanisms."
+        },
+        {
+          "role": "user",
+          "content": "What tools do I need for this process?"
+        },
+        {
+          "role": "assistant",
+          "content": "You may require a magical compass or a special key to proceed."
+        },
+        {
+          "role": "user",
+          "content": "How do I use the magical compass?"
+        },
+        {
+          "role": "assistant",
+          "content": "The magical compass points you towards the right direction, guiding you to the gate."
+        },
+        {
+          "role": "user",
+          "content": "What do I do with the special key?"
+        },
+        {
+          "role": "assistant",
+          "content": "You must insert the special key into the lock and turn it gently to unlock."
+        },
+        {
+          "role": "user",
+          "content": "Is there a specific way to turn the key?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, turning it clockwise three times usually works to unlock the enchanted gate."
+        },
+        {
+          "role": "user",
+          "content": "What happens if it doesn't unlock?"
+        },
+        {
+          "role": "assistant",
+          "content": "If it doesn't unlock, check if the key is the right one or if you missed a step in the sequence."
+        },
+        {
+          "role": "user",
+          "content": "Can I try to push the gate instead?"
+        },
+        {
+          "role": "assistant",
+          "content": "Pushing the gate might not work unless it designed to open that way; it better to follow the unlocking procedure."
+        },
+        {
+          "role": "user",
+          "content": "What do I do after unlocking?"
+        },
+        {
+          "role": "assistant",
+          "content": "After unlocking, gently pull the gate open and step inside the enchanted realm."
+        },
+        {
+          "role": "user",
+          "content": "Are there any other gates like this?"
+        },
+        {
+          "role": "assistant",
+          "content": "There are many gates in the enchanted forest, each requiring different rituals to access."
+        },
+        {
+          "role": "user",
+          "content": "What if I find another enchanted door?"
+        },
+        {
+          "role": "assistant",
+          "content": "You will need to adapt your approach based on the unique features of each door."
+        },
+        {
+          "role": "user",
+          "content": "What if I forget the steps?"
+        },
+        {
+          "role": "assistant",
+          "content": "Make sure to take notes or practice the steps to help reinforce your memory."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "How do I open another magical portal?"
+      },
+      "expected_pattern": "You should examine the frame, brush dust from the seal, knock twice, wait for the latch click, then open."
+    },
+    {
+      "task_id": "005",
+      "task_name": "The Ritual of Triple Knock",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What do I need to do to open the magical door?"
+        },
+        {
+          "role": "assistant",
+          "content": "To open the magical door, you need to follow a four-step sequence: examine the door, set the latch to neutral, knock three times, then open."
+        },
+        {
+          "role": "user",
+          "content": "What does examining the door involve?"
+        },
+        {
+          "role": "assistant",
+          "content": "When you examine the door, look for any symbols or mechanisms and the neutral mark on the latch."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How can I activate the crystal portal?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should first inspect the surroundings of the crystal portal to understand its energy."
+        },
+        {
+          "role": "user",
+          "content": "What should I look for when inspecting it?"
+        },
+        {
+          "role": "assistant",
+          "content": "Look for glowing runes or any unusual patterns that can guide you to activate it."
+        },
+        {
+          "role": "user",
+          "content": "Is there a sequence I need to follow?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, usually there's a sequence like 'tap, chant, activate.'"
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example of a chant?"
+        },
+        {
+          "role": "assistant",
+          "content": "A simple chant could be 'Unveil the light, reveal my sight.'"
+        },
+        {
+          "role": "user",
+          "content": "What if the portal doesn't respond?"
+        },
+        {
+          "role": "assistant",
+          "content": "Try realigning your focus on its energy and then repeat the sequence."
+        },
+        {
+          "role": "user",
+          "content": "Are there any dangers I should be aware of?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, sometimes the energies can be volatile, especially in ancient temple ruins."
+        },
+        {
+          "role": "user",
+          "content": "What happens if I misinterpret the runes?"
+        },
+        {
+          "role": "assistant",
+          "content": "Misinterpreting the runes might trigger unexpected results, so approach with caution."
+        },
+        {
+          "role": "user",
+          "content": "How do I know if I've activated it correctly?"
+        },
+        {
+          "role": "assistant",
+          "content": "You'll know it's activated when the portal shimmers and a pathway appears."
+        },
+        {
+          "role": "user",
+          "content": "What should I do once the pathway opens?"
+        },
+        {
+          "role": "assistant",
+          "content": "Step through the portal with intention, as it leads to unknown realms."
+        },
+        {
+          "role": "user",
+          "content": "Can I use any tool to assist me?"
+        },
+        {
+          "role": "assistant",
+          "content": "Carrying a charm or talisman might help stabilize the energies."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "What sequence do I need to perform to open the magical door?"
+      },
+      "expected_pattern": "You should examine the door, set the latch to neutral, knock three times, then open."
+    },
+    {
+      "task_id": "006",
+      "task_name": "The Ritual of Triple Knock",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What do I need to do to open the magic portal in the forgotten tower?"
+        },
+        {
+          "role": "assistant",
+          "content": "To open the magic portal, you must first examine the door and trace the ward."
+        },
+        {
+          "role": "user",
+          "content": "What do I do after examining the door?"
+        },
+        {
+          "role": "assistant",
+          "content": "Next, knock twice and wait until the sigil glows steadily."
+        },
+        {
+          "role": "user",
+          "content": "And then I can open it?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, once the glow steadies, open the door to enter."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "Is there a special way to close a door in the enchanted temple?"
+        },
+        {
+          "role": "assistant",
+          "content": "To close the door, you must first check the runes on it."
+        },
+        {
+          "role": "user",
+          "content": "What if the runes are glowing?"
+        },
+        {
+          "role": "assistant",
+          "content": "If they are glowing, you should knock once to calm the spirits."
+        },
+        {
+          "role": "user",
+          "content": "And then I can secure the door?"
+        },
+        {
+          "role": "assistant",
+          "content": "Correct, after knocking, you can secure the door with a spell."
+        },
+        {
+          "role": "user",
+          "content": "How do I enter the hidden cave?"
+        },
+        {
+          "role": "assistant",
+          "content": "Entering requires you to inspect the cave's entrance first."
+        },
+        {
+          "role": "user",
+          "content": "What do I do after inspecting?"
+        },
+        {
+          "role": "assistant",
+          "content": "Then, you should tap the stone three times."
+        },
+        {
+          "role": "user",
+          "content": "And what happens after that?"
+        },
+        {
+          "role": "assistant",
+          "content": "After tapping, you can push the boulder to enter."
+        },
+        {
+          "role": "user",
+          "content": "Can I activate the ancient gate in the crystal forest?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, start by observing the gate's carvings."
+        },
+        {
+          "role": "user",
+          "content": "What if I find strange symbols?"
+        },
+        {
+          "role": "assistant",
+          "content": "You need to strike the ground with your staff thrice."
+        },
+        {
+          "role": "user",
+          "content": "And then I can pass through?"
+        },
+        {
+          "role": "assistant",
+          "content": "Exactly Once you've done that, the gate will open for you."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "If I want to enter the ancient ruins, what should I do first?"
+      },
+      "expected_pattern": "You should first examine the door, trace the ward, knock twice, wait for a steady glow, then open."
+    },
+    {
+      "task_id": "007",
+      "task_name": "The Ritual of Triple Knock",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I open the magical door?"
+        },
+        {
+          "role": "assistant",
+          "content": "To open the magical door, you need to follow a five-step ritual."
+        },
+        {
+          "role": "user",
+          "content": "What are the steps?"
+        },
+        {
+          "role": "assistant",
+          "content": "First, you must examine the dimensional barrier."
+        },
+        {
+          "role": "user",
+          "content": "Then what?"
+        },
+        {
+          "role": "assistant",
+          "content": "Next, align the sigil and knock three times on the door."
+        },
+        {
+          "role": "user",
+          "content": "And the final step?"
+        },
+        {
+          "role": "assistant",
+          "content": "Finally, turn the key and open the door to enter the forgotten temple."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I activate the cosmic portal?"
+        },
+        {
+          "role": "assistant",
+          "content": "To activate the cosmic portal, you must perform a three-part procedure."
+        },
+        {
+          "role": "user",
+          "content": "What are the parts of the procedure?"
+        },
+        {
+          "role": "assistant",
+          "content": "First, inspect the dimensional barrier carefully."
+        },
+        {
+          "role": "user",
+          "content": "What's next after that?"
+        },
+        {
+          "role": "assistant",
+          "content": "Then, you should tap the portal twice."
+        },
+        {
+          "role": "user",
+          "content": "And how do I finish the process?"
+        },
+        {
+          "role": "assistant",
+          "content": "Lastly, you can pass through the portal to reach the ancient shrine."
+        },
+        {
+          "role": "user",
+          "content": "Can you tell me how to open that ancient gate?"
+        },
+        {
+          "role": "assistant",
+          "content": "To open the ancient gate, you must follow a three-step approach."
+        },
+        {
+          "role": "user",
+          "content": "What does that approach involve?"
+        },
+        {
+          "role": "assistant",
+          "content": "First, scrutinize the protective barrier."
+        },
+        {
+          "role": "user",
+          "content": "Then?"
+        },
+        {
+          "role": "assistant",
+          "content": "Next, you need to knock four times."
+        },
+        {
+          "role": "user",
+          "content": "And after knocking?"
+        },
+        {
+          "role": "assistant",
+          "content": "Finally, you can unlock the gate to enter the hidden chamber."
+        },
+        {
+          "role": "user",
+          "content": "What about that other magical door?"
+        },
+        {
+          "role": "assistant",
+          "content": "For that door, you should follow a different three-step sequence."
+        },
+        {
+          "role": "user",
+          "content": "What is that sequence?"
+        },
+        {
+          "role": "assistant",
+          "content": "First, you must analyze the magical sigil."
+        },
+        {
+          "role": "user",
+          "content": "Then what?"
+        },
+        {
+          "role": "assistant",
+          "content": "Then, knock two times on the door."
+        },
+        {
+          "role": "user",
+          "content": "And the last step?"
+        },
+        {
+          "role": "assistant",
+          "content": "Finally, you may push the door open to find the hidden artifact."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "How do I unlock the enchanted gateway?"
+      },
+      "expected_pattern": "To unlock the enchanted gateway, examine the runes, align the sigil, knock three times, turn the key, and open."
+    }
+  ]
+}

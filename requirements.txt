@@ -1,0 +1,7 @@
+tiktoken
+openai
+sentence_transformers
+tqdm
+numpy
+matplotlib
+pandas

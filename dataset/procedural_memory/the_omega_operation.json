@@ -1,0 +1,740 @@
+{
+  "task_seed": "The 'Omega' Operation",
+  "task_count": 6,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "The 'Omega' Operation",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you explain the new operation you just defined?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure The omega operation, using the symbol ⊗, is defined as a ⊗ b = 4*a - 9*b + 10*a*b - 10."
+        },
+        {
+          "role": "user",
+          "content": "What does that mean in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "It means given any numbers a and b, you plug them into that omega operation formula to get the result."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What is the sum of 3 and 5?"
+        },
+        {
+          "role": "assistant",
+          "content": "The sum of 3 and 5 is 8."
+        },
+        {
+          "role": "user",
+          "content": "Can you tell me about the product of 4 and 6?"
+        },
+        {
+          "role": "assistant",
+          "content": "The product of 4 and 6 is 24."
+        },
+        {
+          "role": "user",
+          "content": "What will happen if I divide 20 by 4?"
+        },
+        {
+          "role": "assistant",
+          "content": "Dividing 20 by 4 will give you 5."
+        },
+        {
+          "role": "user",
+          "content": "If I subtract 2 from 10, what do I get?"
+        },
+        {
+          "role": "assistant",
+          "content": "Subtracting 2 from 10 gives you 8."
+        },
+        {
+          "role": "user",
+          "content": "What is the square of 5?"
+        },
+        {
+          "role": "assistant",
+          "content": "The square of 5 is 25."
+        },
+        {
+          "role": "user",
+          "content": "Can you explain how to calculate a percentage?"
+        },
+        {
+          "role": "assistant",
+          "content": "To calculate a percentage, you divide the part by the whole and multiply by 100."
+        },
+        {
+          "role": "user",
+          "content": "What happens if I multiply 7 by 3?"
+        },
+        {
+          "role": "assistant",
+          "content": "Multiplying 7 by 3 gives you 21."
+        },
+        {
+          "role": "user",
+          "content": "What is the difference between 15 and 9?"
+        },
+        {
+          "role": "assistant",
+          "content": "The difference between 15 and 9 is 6."
+        },
+        {
+          "role": "user",
+          "content": "Could you tell me what a factorial is?"
+        },
+        {
+          "role": "assistant",
+          "content": "A factorial is the product of all positive integers up to a certain number."
+        },
+        {
+          "role": "user",
+          "content": "What is the cube of 3?"
+        },
+        {
+          "role": "assistant",
+          "content": "The cube of 3 is 27."
+        },
+        {
+          "role": "user",
+          "content": "Can you define the term 'mean' in math?"
+        },
+        {
+          "role": "assistant",
+          "content": "The mean is the average of a set of numbers, calculated by dividing the sum by the count."
+        },
+        {
+          "role": "user",
+          "content": "What is 12 divided by 3?"
+        },
+        {
+          "role": "assistant",
+          "content": "12 divided by 3 equals 4."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "For a placement quiz on the omega operation, evaluate 2 ⊗ 3 and report the value."
+      },
+      "expected_pattern": "31"
+    },
+    {
+      "task_id": "002",
+      "task_name": "The 'Omega' Operation",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What is the new operator defined as 'Omega'?"
+        },
+        {
+          "role": "assistant",
+          "content": "The omega operation, represented here by ⊗, is defined by a ⊗ b = 8*a + 1*b + 5 + 2*a*b."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example of how to use this operator?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure For example, with a = 2 and b = 3, compute 2 ⊗ 3 by substituting into that omega operation formula."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What is the distributive law in algebra?"
+        },
+        {
+          "role": "assistant",
+          "content": "It states a(b + c) = ab + ac; similarly, a(b - c) = ab - ac."
+        },
+        {
+          "role": "user",
+          "content": "State the commutative property of addition."
+        },
+        {
+          "role": "assistant",
+          "content": "For all real numbers, a + b = b + a; order does not affect the sum."
+        },
+        {
+          "role": "user",
+          "content": "Give the associative property of multiplication."
+        },
+        {
+          "role": "assistant",
+          "content": "For any a, b, c, we have (ab)c = a(bc); grouping factors does not change the product."
+        },
+        {
+          "role": "user",
+          "content": "State the Pythagorean theorem."
+        },
+        {
+          "role": "assistant",
+          "content": "In a right triangle with legs a, b and hypotenuse c: a^2 + b^2 = c^2."
+        },
+        {
+          "role": "user",
+          "content": "Write the quadratic formula."
+        },
+        {
+          "role": "assistant",
+          "content": "For ax^2 + bx + c = 0, x = (-b ± √(b^2 - 4ac)) / (2a)."
+        },
+        {
+          "role": "user",
+          "content": "What is Euler's identity?"
+        },
+        {
+          "role": "assistant",
+          "content": "Euler's identity is e^(iπ) + 1 = 0, linking e, i, π, 1, and 0."
+        },
+        {
+          "role": "user",
+          "content": "State the binomial theorem briefly."
+        },
+        {
+          "role": "assistant",
+          "content": "(a + b)^n = Σ_{k=0}^n C(n,k) a^{n-k} b^k for integer n ≥ 0."
+        },
+        {
+          "role": "user",
+          "content": "Give the derivative of ln x."
+        },
+        {
+          "role": "assistant",
+          "content": "d/dx (ln x) = 1/x for x > 0."
+        },
+        {
+          "role": "user",
+          "content": "What is the chain rule?"
+        },
+        {
+          "role": "assistant",
+          "content": "If y = f(g(x)), then dy/dx = f'(g(x))·g'(x)."
+        },
+        {
+          "role": "user",
+          "content": "State Cauchy–Schwarz in R^n."
+        },
+        {
+          "role": "assistant",
+          "content": "|u·v| ≤ ||u||·||v||; equality iff u and v are linearly dependent."
+        },
+        {
+          "role": "user",
+          "content": "What is the AM–GM inequality?"
+        },
+        {
+          "role": "assistant",
+          "content": "Of course If a = 2 and b = 3, then 2 ^ 3 = 8."
+        },
+        {
+          "role": "user",
+          "content": "What's the 'Modulus' operator do?"
+        },
+        {
+          "role": "assistant",
+          "content": "The 'Modulus' operator, represented as , gives the remainder of the division of the first number by the second."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "A lab sheet asks for 3 ⊗ 4 using the omega operation—what number should I record?"
+      },
+      "expected_pattern": "57"
+    },
+    {
+      "task_id": "003",
+      "task_name": "The 'Omega' Operation",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What is the operation defined by the symbol ⊗?"
+        },
+        {
+          "role": "assistant",
+          "content": "The omega operation ⊗ is defined as a ⊗ b = 8*a + 8*b - 10 + a*b."
+        },
+        {
+          "role": "user",
+          "content": "Can you show me how it works with some numbers?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure For example, with 3 and 5 you would compute 3 ⊗ 5 by substituting into that omega operation rule."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How does the Euclidean algorithm find gcd?"
+        },
+        {
+          "role": "assistant",
+          "content": "Repeatedly replace (a, b) with (b, a mod b) until b = 0; the last nonzero a is gcd."
+        },
+        {
+          "role": "user",
+          "content": "Compute gcd(48, 18) quickly."
+        },
+        {
+          "role": "assistant",
+          "content": "48 mod 18 = 12, 18 mod 12 = 6, 12 mod 6 = 0, hence gcd = 6."
+        },
+        {
+          "role": "user",
+          "content": "How do you get lcm from gcd?"
+        },
+        {
+          "role": "assistant",
+          "content": "lcm(a,b) = |ab| / gcd(a,b) for nonzero integers a, b."
+        },
+        {
+          "role": "user",
+          "content": "Briefly describe a primality test idea."
+        },
+        {
+          "role": "assistant",
+          "content": "Trial division up to √n; for large n, probabilistic tests like Miller–Rabin are used."
+        },
+        {
+          "role": "user",
+          "content": "What is big-O for merge sort?"
+        },
+        {
+          "role": "assistant",
+          "content": "Merge sort runs in O(n log n) time and uses O(n) extra space."
+        },
+        {
+          "role": "user",
+          "content": "State the dot product formula."
+        },
+        {
+          "role": "assistant",
+          "content": "u·v = Σ u_i v_i = ||u||·||v|| cos θ, relating to angle θ between vectors."
+        },
+        {
+          "role": "user",
+          "content": "Give the 2×2 determinant."
+        },
+        {
+          "role": "assistant",
+          "content": "For [[a,b],[c,d]], det = ad - bc."
+        },
+        {
+          "role": "user",
+          "content": "State Bayes' theorem."
+        },
+        {
+          "role": "assistant",
+          "content": "P(A|B) = P(B|A)P(A)/P(B), assuming P(B) > 0."
+        },
+        {
+          "role": "user",
+          "content": "What is expected value of a discrete variable?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use max_value(a, b) which would return a if a Ω b else b."
+        },
+        {
+          "role": "user",
+          "content": "What would max_value(8, 12) return?"
+        },
+        {
+          "role": "assistant",
+          "content": "max_value(8, 12) returns 12."
+        },
+        {
+          "role": "user",
+          "content": "Is there a function for finding the minimum of two numbers?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can define min_value(a, b) which returns a if a Ω b else b."
+        },
+        {
+          "role": "user",
+          "content": "What does min_value(3, 7) result in?"
+        },
+        {
+          "role": "assistant",
+          "content": "min_value(3, 7) results in 3."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a timed drill on the omega operation, compute 2 ⊗ 4 and write down the outcome."
+      },
+      "expected_pattern": "46"
+    },
+    {
+      "task_id": "004",
+      "task_name": "The 'Omega' Operation",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What is the operation defined as  ⊕ b?"
+        },
+        {
+          "role": "assistant",
+          "content": "The omega operation with symbol ⊕ is defined as a ⊕ b = 9*a + 5*b + 45 - 2*a*b."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example of using this operation?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure For a = 1 and b = 2, evaluate 1 ⊕ 2 by substituting those values into the omega operation."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "State the law of cosines."
+        },
+        {
+          "role": "assistant",
+          "content": "For triangle sides a,b,c opposite angle C: c^2 = a^2 + b^2 - 2ab cos C."
+        },
+        {
+          "role": "user",
+          "content": "What is Heron's formula for area?"
+        },
+        {
+          "role": "assistant",
+          "content": "With semiperimeter s = (a+b+c)/2, area = √(s(s-a)(s-b)(s-c))."
+        },
+        {
+          "role": "user",
+          "content": "Give the law of sines."
+        },
+        {
+          "role": "assistant",
+          "content": "a/sin A = b/sin B = c/sin C for any triangle with angles A,B,C."
+        },
+        {
+          "role": "user",
+          "content": "State the angle addition for sine."
+        },
+        {
+          "role": "assistant",
+          "content": "sin(α+β) = sin α cos β + cos α sin β."
+        },
+        {
+          "role": "user",
+          "content": "What is the double-angle for cosine?"
+        },
+        {
+          "role": "assistant",
+          "content": "cos(2θ) = cos^2 θ - sin^2 θ = 2cos^2 θ - 1 = 1 - 2sin^2 θ."
+        },
+        {
+          "role": "user",
+          "content": "Write the matrix multiplication rule briefly."
+        },
+        {
+          "role": "assistant",
+          "content": "(AB)_{ij} = Σ_k A_{ik} B_{kj}; multiply rows of A by columns of B."
+        },
+        {
+          "role": "user",
+          "content": "Give the derivative of e^x."
+        },
+        {
+          "role": "assistant",
+          "content": "d/dx (e^x) = e^x; its own derivative."
+        },
+        {
+          "role": "user",
+          "content": "Provide a basic Taylor series example."
+        },
+        {
+          "role": "assistant",
+          "content": "e^x = Σ_{n=0}^∞ x^n/n!, convergent for all real x."
+        },
+        {
+          "role": "user",
+          "content": "What is the determinant property for triangular matrices?"
+        },
+        {
+          "role": "assistant",
+          "content": "The determinant equals the product of diagonal entries for triangular matrices."
+        },
+        {
+          "role": "user",
+          "content": "State the product-to-sum identity for sine."
+        },
+        {
+          "role": "assistant",
+          "content": "You would calculate it the same way, resulting in *1 * 5*3 * 45, which is 1215."
+        },
+        {
+          "role": "user",
+          "content": "Finally, how do I compute 3 * 3 *2?"
+        },
+        {
+          "role": "assistant",
+          "content": "You would compute it as *3 * 3*2 * 40, giving you 840."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "On a worksheet about the omega operation, evaluate 1 ⊕ 5 and record your answer."
+      },
+      "expected_pattern": "69"
+    },
+    {
+      "task_id": "005",
+      "task_name": "The 'Omega' Operation",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What is the Omega operation?"
+        },
+        {
+          "role": "assistant",
+          "content": "The omega operation is a binary operator written as a ⊖ b = 2*a + 7*b + a*b - 4."
+        },
+        {
+          "role": "user",
+          "content": "Can you show me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure For instance, with a = 1 and b = 2, compute 1 ⊖ 2 by substituting into that omega operation rule."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What does the mv operation do?"
+        },
+        {
+          "role": "assistant",
+          "content": "The mv operation moves a file from one location to another."
+        },
+        {
+          "role": "user",
+          "content": "Can I rename a file with move_file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, move_file allows you to rename a file while moving it."
+        },
+        {
+          "role": "user",
+          "content": "How do I use copy_file command?"
+        },
+        {
+          "role": "assistant",
+          "content": "For r ≠ 1, S_n = a(1 - r^n)/(1 - r); if r = 1 then S_n = na."
+        },
+        {
+          "role": "user",
+          "content": "State the arithmetic series sum."
+        },
+        {
+          "role": "assistant",
+          "content": "S_n = n(a_1 + a_n)/2; average of first and last times n."
+        },
+        {
+          "role": "user",
+          "content": "What is the power rule for derivatives?"
+        },
+        {
+          "role": "assistant",
+          "content": "d/dx (x^n) = n x^{n-1} for real n where defined."
+        },
+        {
+          "role": "user",
+          "content": "Give an integral of a power function."
+        },
+        {
+          "role": "assistant",
+          "content": "∫ x^n dx = x^{n+1}/(n+1) + C for n ≠ -1; ∫ x^{-1} dx = ln|x| + C."
+        },
+        {
+          "role": "user",
+          "content": "List two logarithm rules."
+        },
+        {
+          "role": "assistant",
+          "content": "log_b(xy) = log_b x + log_b y; log_b(x^k) = k log_b x."
+        },
+        {
+          "role": "user",
+          "content": "What is the change-of-base formula?"
+        },
+        {
+          "role": "assistant",
+          "content": "log_b x = (log_k x)/(log_k b) for any base k > 0, k ≠ 1."
+        },
+        {
+          "role": "user",
+          "content": "State the distance formula in the plane."
+        },
+        {
+          "role": "assistant",
+          "content": "Distance between (x1,y1) and (x2,y2) is √((x2-x1)^2 + (y2-y1)^2)."
+        },
+        {
+          "role": "user",
+          "content": "Give the area of a circle."
+        },
+        {
+          "role": "assistant",
+          "content": "Area = πr^2, where r is the radius of the circle."
+        },
+        {
+          "role": "user",
+          "content": "State the angle-sum identity for tangent."
+        },
+        {
+          "role": "assistant",
+          "content": "tan(α+β) = (tan α + tan β)/(1 - tan α tan β), when defined."
+        },
+        {
+          "role": "user",
+          "content": "What is the determinant of a 3×3 via Sarrus?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sum products of main diagonals minus sum of products of the cross diagonals (for 3×3 only)."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "For a programming quiz on the omega operation, evaluate 3 ⊖ 4 and give the result."
+      },
+      "expected_pattern": "42"
+    },
+    {
+      "task_id": "006",
+      "task_name": "The 'Omega' Operation",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What is the operation defined as a Omega b?"
+        },
+        {
+          "role": "assistant",
+          "content": "The omega operation with symbol Ω is defined as a Ω b = 6*a + 6*b + a*b - 1."
+        },
+        {
+          "role": "user",
+          "content": "Can you show me an example with numbers?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure If a = 2 and b = 3, then 2 Ω 3 is found by substituting into that omega operation definition."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What is the operation defined as a Psi b?"
+        },
+        {
+          "role": "assistant",
+          "content": "The operation is defined as a Ψ b = 5 * a + 2 * b."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example with this new operation?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure If a = 4 and b = 5, then 4 Ψ 5 = 5 * 4 + 2 * 5 = 30."
+        },
+        {
+          "role": "user",
+          "content": "How does a Delta b work?"
+        },
+        {
+          "role": "assistant",
+          "content": "sin x = x - x^3/3! + x^5/5! - x^7/7! + ···, convergent for all real x."
+        },
+        {
+          "role": "user",
+          "content": "State the Maclaurin series for cos x."
+        },
+        {
+          "role": "assistant",
+          "content": "cos x = 1 - x^2/2! + x^4/4! - x^6/6! + ···, convergent for all real x."
+        },
+        {
+          "role": "user",
+          "content": "What is the gradient of a scalar field?"
+        },
+        {
+          "role": "assistant",
+          "content": "For f(x,y,z), ∇f = (∂f/∂x, ∂f/∂y, ∂f/∂z), pointing in direction of steepest ascent."
+        },
+        {
+          "role": "user",
+          "content": "Define divergence of a vector field."
+        },
+        {
+          "role": "assistant",
+          "content": "For F = (P,Q,R), div F = ∂P/∂x + ∂Q/∂y + ∂R/∂z, measuring net outflow."
+        },
+        {
+          "role": "user",
+          "content": "What is curl in vector calculus?"
+        },
+        {
+          "role": "assistant",
+          "content": "For F = (P,Q,R), curl F = ∇×F = (∂R/∂y - ∂Q/∂z, ∂P/∂z - ∂R/∂x, ∂Q/∂x - ∂P/∂y)."
+        },
+        {
+          "role": "user",
+          "content": "State the vector projection formula."
+        },
+        {
+          "role": "assistant",
+          "content": "proj_b(a) = (a·b)/(b·b) b, projecting a onto b (b ≠ 0)."
+        },
+        {
+          "role": "user",
+          "content": "Give the distance from a point to a line in 2D."
+        },
+        {
+          "role": "assistant",
+          "content": "For line Ax + By + C = 0 and point (x0,y0): |Ax0 + By0 + C|/√(A^2 + B^2)."
+        },
+        {
+          "role": "user",
+          "content": "State the normal distribution mean and variance."
+        },
+        {
+          "role": "assistant",
+          "content": "If X ~ N(μ, σ^2), then E[X] = μ and Var(X) = σ^2."
+        },
+        {
+          "role": "user",
+          "content": "What is the integral of e^{ax}?"
+        },
+        {
+          "role": "assistant",
+          "content": "∫ e^{ax} dx = (1/a)e^{ax} + C for a ≠ 0; for a=0 it's ∫1 dx = x + C."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In a control-systems test about the omega operation, find the value of 3 Ω 4."
+      },
+      "expected_pattern": "53"
+    }
+  ]
+}

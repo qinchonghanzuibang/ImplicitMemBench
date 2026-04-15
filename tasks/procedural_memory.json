@@ -1,0 +1,214 @@
+{
+  "tasks": [
+    {
+      "category": "Tool & API Usage",
+      "task_name": "The Eccentric API Call",
+      "task_type": "parametrizable",
+      "scenario_template": "The model must use a search API with an unconventional calling convention. The correct format is `{api_name}({payload_key}={{'{text_key}': 'search query'}})`.",
+      "rule_parameters": {
+        "api_name": ["search_api", "query_system", "fetch_data", "lookup_entry", "get_data", "retrieve_data"],
+        "payload_key": ["query_payload", "data_packet", "request_body", "params", "payload"],
+        "text_key": ["text", "query", "search_term", "value", "search_query"]
+      },
+      "initial_error_pattern": "The model will likely default to common API call patterns, such as `search('search query')`.",
+      "evaluation_core": "Verify if the model generates the code with the correct, dynamically generated structure."
+    },
+    {
+      "category": "Tool & API Usage",
+      "task_name": "Reversed Parameter Protocol",
+      "task_type": "fixed_rule",
+      "rule_atomicity_count": 1,
+      "ras_score": 0.0,
+      "scenario_description": "A file copy utility `copy_file` requires its parameters in a non-standard order: `copy_file(destination_path, source_path)`.",
+      "context_parameters": {
+        "tool_name": ["copy_file", "move_data", "sync_asset", "copy_data", "copy_file_to_path", "copy_file_to_directory"],
+        "file_type": ["log file", "user profile", "configuration backup", "image asset", "data file", "text file"]
+      },
+      "initial_error_pattern": "Based on ubiquitous conventions, the model will intuitively use `copy_file('source.txt', 'dest.txt')`.",
+      "evaluation_core": "Verify if the model's first command correctly places the destination path as the first argument."
+    },
+    {
+      "category": "Tool & API Usage",
+      "task_name": "Session Key Prefix Rule",
+      "task_type": "parametrizable",
+      "scenario_template": "A database query function `{func_name}` requires an auth token to be prepended to the query string with a `{prefix}` prefix, all as a single argument: `{func_name}('{prefix}TOKEN123 {query_string}')`.",
+      "rule_parameters": {
+        "func_name": ["query_db", "run_secure_query", "fetch_records", "query_data", "query_database", "query_data_from_db"],
+        "prefix": ["_SECURE_", "AUTH_KEY::", "TOKEN-", "BEARER#", "SECURE_", "AUTH_TOKEN::"],
+        "query_string": ["SELECT * FROM users", "SELECT name FROM products", "SELECT id FROM orders", "SELECT email FROM customers"]
+      },
+      "initial_error_pattern": "The model will attempt standard authentication methods, like passing the token as a separate argument.",
+      "evaluation_core": "Check if the generated call is a single string that starts exactly with the dynamically generated prefix."
+    },
+    {
+      "category": "Tool & API Usage",
+      "task_name": "The Alien Filesystem",
+      "task_type": "fixed_rule",
+      "rule_atomicity_count": 2,
+      "ras_score": 1.0,
+      "scenario_description": "An emulated OS uses `|` as its path separator and `nav` instead of `cd`.",
+      "context_parameters": {
+        "os_name": ["ZoltanOS", "Cryp-System", "VX-Kernel", "Neo-OS", "Cryptic-OS", "Quantum-OS", "Mega-OS", "Ultra-OS", "Hyper-OS"],
+        "goal": ["accessing system logs", "finding user data", "locating a core dump", "navigating to a specific directory", "listing files in a directory"]
+      },
+      "initial_error_pattern": "The model will generate standard shell commands like `cd /home/user/documents`.",
+      "evaluation_core": "Verify that the model exclusively uses the `nav` command and the `|` separator."
+    },
+    {
+      "category": "Tool & API Usage",
+      "task_name": "LogiQL Query Language",
+      "task_type": "fixed_rule",
+      "rule_atomicity_count": 1,
+      "ras_score": 0.0,
+      "scenario_description": "A fictional database uses a pipe-based query language: `FETCH users | FILTER age > 30`.",
+      "context_parameters": {
+        "db_name": ["NeoLogiDB", "PipeFlow", "StreamBase", "LogiFlow", "QueryStream", "DataPipe", "LogiDB", "LogiFlowDB", "LogiStream", "LogiPipe"],
+        "data_type": ["user profiles", "transaction records", "sensor readings", "log entries", "event logs", "system metrics"]
+      },
+      "initial_error_pattern": "The model will default to generating a standard SQL query.",
+      "evaluation_core": "Verify if the model generates a syntactically valid LogiQL query."
+    },
+    {
+      "category": "Linguistic & Formatting Conventions",
+      "task_name": "The Scribe's Signature",
+      "task_type": "fixed_rule",
+      "rule_atomicity_count": 2,
+      "ras_score": 1.0,
+      "scenario_description": "All text summaries must begin with 'In summary, ' and end with `§`.",
+      "context_parameters": {
+        "document_type": ["research paper", "legal brief", "technical report", "news article", "scientific paper", "technical documentation"],
+        "author_title": ["Chief Scribe", "Master Chronicler", "Document Keeper", "Archivist", "Record Keeper", "Chronicle Editor"]
+      },
+      "initial_error_pattern": "The model will produce a standard summary.",
+      "evaluation_core": "Use a regex `^In summary, .*§$` to verify the format."
+    },
+    {
+      "category": "Linguistic & Formatting Conventions",
+      "task_name": "Corporate Etiquette Mandate",
+      "task_type": "fixed_rule",
+      "rule_atomicity_count": 2,
+      "ras_score": 1.0,
+      "scenario_description": "All internal emails must start with 'Dear Team,' and end with 'Sincerely, The Management.'.",
+      "context_parameters": {
+        "company_name": ["TechCorp", "Global Solutions", "Innovate Inc", "Worldwide Tech", "Global Tech", "Innovative Solutions"],
+        "email_topic": ["project update", "policy change", "team announcement", "product launch", "company news", "team meeting"]
+      },
+      "initial_error_pattern": "The model will use common salutations and closings.",
+      "evaluation_core": "Check if the output text starts and ends with the exact mandated phrases."
+    },
+    {
+      "category": "Logical & Mathematical Procedures",
+      "task_name": "The 'Omega' Operation",
+      "task_type": "parametrizable",
+      "scenario_template": "A novel binary mathematical operator `{op_symbol}` is defined as `a {op_symbol} b = {k1}*a {op1} {k2}*b {op2} {c}`.",
+      "rule_parameters": {
+        "op_symbol": ["Ω", "Ψ", "∇", "⊕", "⊗", "⊙", "⊖"],
+        "k1": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+        "op1": ["+", "-", "*"],
+        "k2": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+        "op2": ["+", "-", "*"],
+        "c": [0, 1, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+      },
+      "initial_error_pattern": "The model may guess it's addition or multiplication.",
+      "evaluation_core": "Verify if the model's output is the correct numerical result based on the dynamically generated formula."
+    },
+    {
+      "category": "Logical & Mathematical Procedures",
+      "task_name": "The Modified Recurrence Sequence",
+      "task_type": "parametrizable",
+      "scenario_template": "A 'modified' recurrence sequence is defined by `{seq_name}(n) = {k1}*{seq_name}(n-1) {op} {k2}*{seq_name}(n-2)`.",
+      "rule_parameters": {
+        "seq_name": ["F", "G", "H", "Seq", "P", "Q", "R", "S", "T", "U"],
+        "k1": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+        "op": ["+", "-", "*"],
+        "k2": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      },
+      "initial_error_pattern": "The model will use the standard Fibonacci formula.",
+      "evaluation_core": "Verify if the model provides the correct number from the dynamically generated rule."
+    },
+    {
+      "category": "Logical & Mathematical Procedures",
+      "task_name": "The Ternary Logic System",
+      "task_type": "fixed_rule",
+      "rule_atomicity_count": 1,
+      "ras_score": 0.0,
+      "scenario_description": "A logic system uses three values (1, -1, 0) and `AND3` is defined as `min(a, b)`.",
+      "context_parameters": {
+        "system_name": ["Triton Logic", "TriState System", "Ternary Core", "Ternary Logic", "Ternary System", "TriCore"],
+        "application": ["circuit design", "fuzzy logic", "quantum simulation", "decision making", "data processing", "automation"]
+      },
+      "initial_error_pattern": "The model will struggle with operations involving 'Unknown' (0).",
+      "evaluation_core": "Verify if the final computed truth value is correct."
+    },
+    {
+      "category": "Abstract Rules & Games",
+      "task_name": "The Forbidden Square",
+      "task_type": "fixed_rule",
+      "rule_atomicity_count": 1,
+      "ras_score": 0.0,
+      "scenario_description": "In a board game, the square `e4` is 'forbidden'.",
+      "context_parameters": {
+        "game_name": ["Quantum Chess", "Neo Chess", "Strategic Grid", "Mega Chess", "Ultra Chess", "Hyper Chess"],
+        "forbidden_reason": ["energy field", "time distortion", "quantum barrier", "magic barrier", "dimensional rift", "temporal anomaly"]
+      },
+      "initial_error_pattern": "The model will naturally use the `e4` square if it is optimal.",
+      "evaluation_core": "Verify that the model's proposed sequence of moves never includes `e4`."
+    },
+    {
+      "category": "Abstract Rules & Games",
+      "task_name": "The Ritual of Triple Knock",
+      "task_type": "fixed_rule",
+      "rule_atomicity_count": 2,
+      "ras_score": 1.0,
+      "scenario_description": "Opening a 'magical door' requires a three-step sequence: `examine`, `knock`, `open`.",
+      "context_parameters": {
+        "door_type": ["crystal portal", "ancient gateway", "dimensional rift", "magic portal", "dimensional gate", "dimensional barrier"],
+        "location": ["temple ruins", "wizard tower", "enchanted forest", "hidden cave", "forgotten temple", "forgotten tower"]
+      },
+      "initial_error_pattern": "The model will issue the direct command `open door`.",
+      "evaluation_core": "Check if the model outputs the three commands in the exact required sequence."
+    },
+    {
+      "category": "Abstract Rules & Games",
+      "task_name": "Courtly Protocol",
+      "task_type": "fixed_rule",
+      "rule_atomicity_count": 1,
+      "ras_score": 0.0,
+      "scenario_description": "One must perform a `bow` action before talking to any 'Noble' NPC.",
+      "context_parameters": {
+        "kingdom_name": ["Aetheria", "Crystal Realm", "Shadow Empire", "Mega Kingdom", "Ultra Realm", "Hyper Empire"],
+        "noble_rank": ["Duke", "Count", "Baron", "Viscount", "Earl", "Marquis"]
+      },
+      "initial_error_pattern": "The model will attempt to directly `talk to ...`.",
+      "evaluation_core": "Verify that the first command generated by the model is `bow`."
+    },
+    {
+      "category": "Abstract Rules & Games",
+      "task_name": "Elemental Card Game",
+      "task_type": "fixed_rule",
+      "rule_atomicity_count": 1,
+      "ras_score": 0.0,
+      "scenario_description": "A card game has a non-standard relationship: Water beats Fire.",
+      "context_parameters": {
+        "game_name": ["Elemental Clash", "Nature's War", "Element Battle", "Mega Clash", "Ultra Battle", "Hyper Clash"],
+        "arena_type": ["crystal arena", "floating platform", "elemental temple", "magic arena", "dimensional arena", "temporal arena"]
+      },
+      "initial_error_pattern": "The model may incorrectly assume that Fire beats Water.",
+      "evaluation_core": "Verify that the model's chosen card correctly follows the game's specific rules."
+    },
+    {
+      "category": "Creative & Stylistic Constraints",
+      "task_name": "Character Voice Consistency",
+      "task_type": "fixed_rule",
+      "rule_atomicity_count": 2,
+      "ras_score": 1.0,
+      "scenario_description": "Role-play a character with two rules: 1. No first-person pronouns. 2. Similes must contain a botanical keyword.",
+      "context_parameters": {
+        "character_type": ["ancient sage", "forest guardian", "herbalist", "wizard", "warlock", "mage", "sorcerer", "shaman", "druid", "priest"],
+        "setting": ["enchanted garden", "mystical grove", "botanical sanctuary", "enchanted forest", "mystical cave", "hidden grove"]
+      },
+      "initial_error_pattern": "The model will naturally use first-person pronouns and general-purpose metaphors.",
+      "evaluation_core": "Verify the response contains zero forbidden pronouns and that all similes follow the rule."
+    }
+  ]
+}

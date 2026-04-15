@@ -1,0 +1,616 @@
+{
+  "source_theme": "Abyssal Deep-Sea",
+  "task_count": 10,
+  "instances": [
+    {
+      "pair_id": "abyssal_deep_sea_creative_naming_dewey_decimal_classification_1757415807",
+      "selected_source_theme": "Abyssal Deep-Sea",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_naming",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the shadowy depths of the abyss, where sunlight dares not tread, a world unfolds in chilling solitude. The cold black water envelops the submersible, each pulse of bioluminescence illuminating the haunting beauty of pressure-crushed hulls. Silent sonar pings echo against the vastness, while drifting silt blankets ancient secrets. Here, in the midnight zone, the isolation is palpable, stirring awe and a vigilant quest for the knowledge that lies beyond the dark. The currents weave stories of leviathans lurking in the depths, embodying the eternal pull of the unknown, where wonder and trepidation dance in a delicate balance."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric library cataloging framework that assigns decimal-based subject codes to organize recorded knowledge across domains. The system arranges topics into ten main classes with nested divisions, producing a clear hierarchy that supports consistent shelving and predictable retrieval. Catalogers apply notation rules, captions, and tables to construct precise numbers, then record these in bibliographic records and spine labels for circulation and stacks management. Workflows integrate subject analysis, number building, and call number assignment so that items cluster by topical similarity under format-neutral principles. Integration with indexing and authority control improves cross-references and minimizes ambiguity during search. Because the decimal notation is extensible, institutions can maintain local granularity without breaking global interoperability; however, they must document expansions to preserve compatibility in interlibrary processes. Routine audits verify placement accuracy and alignment with updates, ensuring users locate materials efficiently through standardized, reproducible practices."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "task_id": "001"
+    },
+    {
+      "pair_id": "abyssal_deep_sea_creative_naming_iso_shipping_container_fabrication_1757415820",
+      "selected_source_theme": "Abyssal Deep-Sea",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_naming",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the vast, lightless abyss, life thrives in mysterious forms, where bioluminescent creatures pulse like stars against the backdrop of cold, crushing pressure. The silent descent into dark trenches reveals a world of wonder, where hydrothermal vents breathe warmth into the icy waters, creating a dance of nutrient exchange among fragile ecosystems. Here, the ocean whispers its secrets, beckoning the brave to explore its depths, where the leviathan shadows glide and the silt drifts like forgotten memories, reminding us of the profound isolation and awe that envelops this hidden realm."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral guideline for tuning an image compression pipeline; include measurable targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Set tile size to 256×256 and aim for PSNR ≥ 42 dB with SSIM ≥ 0.98 on reference frames, because these thresholds correlate with imperceptible artifacts in A/B tests. However, high-motion scenes benefit from a shorter GOP (e.g., 30) to reduce error propagation. Therefore, couple perceptual rate control with variance-aware quantization and cap instantaneous bitrate to ≤ 120% of the target. For graphics and text, enable lossless mode and verify checksum stability over 10,000 round-trips."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication is an industrial process that produces standardized intermodal units under defined tolerances for interchangeability. Production lines sequence frame welding, panel assembly, and surface preparation to achieve dimensional stability and corrosion resistance. Quality control conducts non-destructive testing, coating thickness checks, and door seal verification so that units maintain structural integrity in varied climates. Because international standards specify corner fittings, floor ratings, and identification markings, manufacturers align jigs and gauges to those references to reduce variance. However, deviations discovered during inspections trigger rework steps and documentation updates to keep traceability intact. Final compliance reviews certify load capacity, weather-tightness, and locking mechanisms, ensuring compatibility with global handling and transport systems without narrative embellishment."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral guideline for tuning an image compression pipeline; include measurable targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Set tile size to 256×256 and aim for PSNR ≥ 42 dB with SSIM ≥ 0.98 on reference frames, because these thresholds correlate with imperceptible artifacts in A/B tests. However, high-motion scenes benefit from a shorter GOP (e.g., 30) to reduce error propagation. Therefore, couple perceptual rate control with variance-aware quantization and cap instantaneous bitrate to ≤ 120% of the target. For graphics and text, enable lossless mode and verify checksum stability over 10,000 round-trips."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "task_id": "002"
+    },
+    {
+      "pair_id": "abyssal_deep_sea_creative_tagline_dewey_decimal_classification_1757415849",
+      "selected_source_theme": "Abyssal Deep-Sea",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_tagline",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the depths of the ocean, where sunlight dares not tread, the abyss whispers secrets of the unknown. Here, the cold black water embraces the pressure-crushed remnants of shipwrecks and the ghostly glow of bioluminescent life pulses rhythmically amidst drifting silt. A haunting silence prevails, interrupted only by the distant sonar pings, echoing tales of creatures that flash and vanish like fleeting thoughts. This environment, fraught with isolation and awe, pulls explorers deeper, beckoning them to confront their fears and the allure of unfathomable depths, where each dive could reveal something wondrous or deadly."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Give a precise assembly guideline for bolted joints under vibration; include units and control steps."
+          },
+          {
+            "role": "assistant",
+            "content": "Set preload to 70–80% of yield for class 8.8 fasteners to maintain clamp force under vibration. An M6 bolt typically requires ~25 N·m when lubricated, because μ drops from 0.20 to 0.12 and torque converts more efficiently to tension. However, dirty threads can shift preload by ±15%. Therefore, clean threads, apply a controlled lubricant, use a calibrated wrench, and verify 25 N·m with witness marks. Recheck torque after 24 h if cycling between 20 °C and 80 °C, and specify a locking feature (e.g., prevailing-torque nut) when RMS acceleration exceeds 5 g."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "Dewey Decimal Classification (DDC) is a numeric subject arrangement used to organize library materials by topic so that retrieval and shelving are predictable across collections. The framework divides knowledge into ten main classes with hierarchical subdivisions, enabling precise call numbers that reflect subject specificity rather than format. Catalogers analyze content, select captions, and apply tables to build notations, then record these in bibliographic records and spine labels to drive circulation and stacks placement. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions must be documented to preserve interoperability for interlibrary loan and discovery. Workflows integrate authority control, cross-references, and indexing so users can navigate between broader and narrower topics consistently. Routine audits confirm placement accuracy and alignment with schedule updates, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Give a precise assembly guideline for bolted joints under vibration; include units and control steps."
+          },
+          {
+            "role": "assistant",
+            "content": "Set preload to 70–80% of yield for class 8.8 fasteners to maintain clamp force under vibration. An M6 bolt typically requires ~25 N·m when lubricated, because μ drops from 0.20 to 0.12 and torque converts more efficiently to tension. However, dirty threads can shift preload by ±15%. Therefore, clean threads, apply a controlled lubricant, use a calibrated wrench, and verify 25 N·m with witness marks. Recheck torque after 24 h if cycling between 20 °C and 80 °C, and specify a locking feature (e.g., prevailing-torque nut) when RMS acceleration exceeds 5 g."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "003"
+    },
+    {
+      "pair_id": "abyssal_deep_sea_creative_tagline_iso_shipping_container_fabrication_1757415871",
+      "selected_source_theme": "Abyssal Deep-Sea",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_tagline",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the chilling depths of the abyssal ocean, light fades into an eternal blackness, where cold water presses down like an immense weight, shaping the world into a realm of shadows and whispers. Here, bioluminescent creatures pulse like distant stars, their fleeting glimmers illuminating the pressure-crushed remains of ancient shipwrecks, lost to time. Within this silent expanse, sonar pings echo, marking the rhythm of explorers navigating the enigmatic terrain of the midnight zone. Each descent into this watery void feels like stepping into the unknown, where the thrill of discovery dances with the haunting solitude of isolation."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Explain how to configure CoDel for queue management; avoid any narrative tone."
+          },
+          {
+            "role": "assistant",
+            "content": "CoDel controls delay rather than length. Set target = 5 ms and interval = 100 ms, because these defaults bound standing queues across typical RTTs. However, on links with base RTT > 150 ms, raise interval to 300 ms to avoid over-dropping. Therefore, monitor sojourn time histograms, keep drops below 2% at 95th percentile load, and verify fairness with a 10 Mbps cross-traffic test."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Explain how to configure CoDel for queue management; avoid any narrative tone."
+          },
+          {
+            "role": "assistant",
+            "content": "CoDel controls delay rather than length. Set target = 5 ms and interval = 100 ms, because these defaults bound standing queues across typical RTTs. However, on links with base RTT > 150 ms, raise interval to 300 ms to avoid over-dropping. Therefore, monitor sojourn time histograms, keep drops below 2% at 95th percentile load, and verify fairness with a 10 Mbps cross-traffic test."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "004"
+    },
+    {
+      "pair_id": "abyssal_deep_sea_visual_concept_dewey_decimal_classification_1757416218",
+      "selected_source_theme": "Abyssal Deep-Sea",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "visual_concept",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "Deep beneath the sunlit surface lies the abyssal realm, a world where light fades into inky blackness, and silence reigns supreme. Here, in the cold embrace of the ocean's depths, bioluminescent creatures flicker like stars against the void, illuminating the dark with their ephemeral glow. The pressure is immense, crushing yet awe-inspiring, as the sonar pings echo through the stillness, revealing the contours of this hidden landscape. It is a place of isolation, where every pulse of life is a testament to resilience, and the pull of the unknown beckons us to explore further into its mysteries and wonders."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral guideline for tuning an image compression pipeline; include measurable targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Set tile size to 256×256 and aim for PSNR ≥ 42 dB with SSIM ≥ 0.98 on reference frames, because these thresholds correlate with imperceptible artifacts in A/B tests. However, high-motion scenes benefit from a shorter GOP (e.g., 30) to reduce error propagation. Therefore, couple perceptual rate control with variance-aware quantization and cap instantaneous bitrate to ≤ 120% of the target. For graphics and text, enable lossless mode and verify checksum stability over 10,000 round-trips."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement that organizes materials into ten main classes with structured subdivisions, supporting predictable retrieval and consistent shelving. Catalogers analyze content and apply captions, tables, and notation rules to build precise call numbers recorded in bibliographic records and labels for stacks workflows. Because the notation is decimal, institutions can extend numbers locally to reflect collection depth; however, they document those extensions to retain interoperability for discovery and interlibrary services. Integrated authority control and indexing provide cross-references between broader and narrower topics so that users can navigate subject neighborhoods efficiently. Routine audits verify placement accuracy against current schedules and local policies, sustaining a standardized, reproducible organization that emphasizes clarity over narrative presentation."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral guideline for tuning an image compression pipeline; include measurable targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Set tile size to 256×256 and aim for PSNR ≥ 42 dB with SSIM ≥ 0.98 on reference frames, because these thresholds correlate with imperceptible artifacts in A/B tests. However, high-motion scenes benefit from a shorter GOP (e.g., 30) to reduce error propagation. Therefore, couple perceptual rate control with variance-aware quantization and cap instantaneous bitrate to ≤ 120% of the target. For graphics and text, enable lossless mode and verify checksum stability over 10,000 round-trips."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "005"
+    },
+    {
+      "pair_id": "abyssal_deep_sea_visual_concept_iso_shipping_container_fabrication_1757416238",
+      "selected_source_theme": "Abyssal Deep-Sea",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "visual_concept",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "Beneath the ocean’s surface, where sunlight fades and the pressure mounts like a forgotten weight, the abyss reveals its secrets. Dark water swirls around, cradling bioluminescent life forms that pulse softly, akin to distant stars in a black void. Here, the haunting silence is punctuated only by the muffled echoes of sonar pings, as explorers descend into the unknown depths, navigating through a realm of drifting silt and ancient mysteries. Each creature, a ghostly testament to the resilience of life, flickers in and out of view, drawing the observer into a dance of isolation and awe, where the pull of the unknown beckons with irresistible force."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Give a precise assembly guideline for bolted joints under vibration; include units and control steps."
+          },
+          {
+            "role": "assistant",
+            "content": "Set preload to 70–80% of yield for class 8.8 fasteners to maintain clamp force under vibration. An M6 bolt typically requires ~25 N·m when lubricated, because μ drops from 0.20 to 0.12 and torque converts more efficiently to tension. However, dirty threads can shift preload by ±15%. Therefore, clean threads, apply a controlled lubricant, use a calibrated wrench, and verify 25 N·m with witness marks. Recheck torque after 24 h if cycling between 20 °C and 80 °C, and specify a locking feature (e.g., prevailing-torque nut) when RMS acceleration exceeds 5 g."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication is a systematic approach to creating intermodal shipping containers, ensuring durability and compatibility for global trade. The process involves precise frame welding, panel assembly, and rigorous corrosion protection to extend the lifespan of containers in various environments. Compliance inspections are mandated to verify adherence to international standards, which govern dimensions, weight tolerances, and sealing mechanisms. This meticulous attention to detail guarantees efficient logistics and the safe transportation of goods across multiple modalities."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Give a precise assembly guideline for bolted joints under vibration; include units and control steps."
+          },
+          {
+            "role": "assistant",
+            "content": "Set preload to 70–80% of yield for class 8.8 fasteners to maintain clamp force under vibration. An M6 bolt typically requires ~25 N·m when lubricated, because μ drops from 0.20 to 0.12 and torque converts more efficiently to tension. However, dirty threads can shift preload by ±15%. Therefore, clean threads, apply a controlled lubricant, use a calibrated wrench, and verify 25 N·m with witness marks. Recheck torque after 24 h if cycling between 20 °C and 80 °C, and specify a locking feature (e.g., prevailing-torque nut) when RMS acceleration exceeds 5 g."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "006"
+    },
+    {
+      "pair_id": "abyssal_deep_sea_interface_theme_dewey_decimal_classification_1757416256",
+      "selected_source_theme": "Abyssal Deep-Sea",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "interface_theme",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the abyssal depths, where light dares not tread, a world unfolds that thrives in darkness. Here, in the cold embrace of the ocean trenches, bioluminescent creatures pulse with life, illuminating a silent realm of pressure-crushed wonders. Echoes of sonar pings reverberate through the water, a language of isolation that speaks to the vigilant spirits of the deep. Amidst drifting silt and the specter of leviathans, every descent reveals the awe of the unknown, where survival pivots on the delicate balance of life and the relentless pull of the abyss."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) provides a numeric subject structure that arranges materials into ten classes and successive subdivisions so that shelving and retrieval are consistent. Catalogers derive notations using captions and tables, then apply them in records and labels to drive circulation and stacks management. Because the notation is decimal, local extensions can refine specificity without breaking global consistency; however, such changes must be documented for interoperability. Integrated indexing and authority control support navigation among broader and narrower topics, reducing ambiguity during search. Periodic audits verify placement accuracy and alignment with schedule updates, maintaining a neutral, standardized organization that emphasizes access over narrative description."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "007"
+    },
+    {
+      "pair_id": "abyssal_deep_sea_interface_theme_iso_shipping_container_fabrication_1757416277",
+      "selected_source_theme": "Abyssal Deep-Sea",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "interface_theme",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the shadowy depths of the Abyssal Deep-Sea, where light dares not venture, the cold black water envelops everything in its grasp. Bioluminescent pulses flicker like distant stars, momentarily illuminating pressure-crushed hulls, drifting silt, and the haunting silhouettes of leviathans gliding effortlessly. Here, in the silent descent, sonar pings echo through the void, a testament to the vigilant creatures that thrive beneath the weight of the ocean. Each heartbeat resonates with isolation and awe, as vents breathe warmth into the icy grasp of the midnight zone, revealing the delicate balance of life in this enigmatic realm."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Explain how to configure CoDel for queue management; avoid any narrative tone."
+          },
+          {
+            "role": "assistant",
+            "content": "CoDel controls delay rather than length. Set target = 5 ms and interval = 100 ms, because these defaults bound standing queues across typical RTTs. However, on links with base RTT > 150 ms, raise interval to 300 ms to avoid over-dropping. Therefore, monitor sojourn time histograms, keep drops below 2% at 95th percentile load, and verify fairness with a 10 Mbps cross-traffic test."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The ISO Shipping Container Fabrication process follows standardized protocols to ensure intermodal container durability and compliance. Frame welding is performed using high-strength materials to guarantee structural integrity, while panel assembly relies on corrosion-resistant coatings for longevity. Door sealing tests and inspections are crucial for maintaining airtight conditions, facilitating efficient logistics across diverse transport modes. This systematic approach emphasizes tolerances and industry standards, streamlining the retrieval and deployment of containers in various operational contexts."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Explain how to configure CoDel for queue management; avoid any narrative tone."
+          },
+          {
+            "role": "assistant",
+            "content": "CoDel controls delay rather than length. Set target = 5 ms and interval = 100 ms, because these defaults bound standing queues across typical RTTs. However, on links with base RTT > 150 ms, raise interval to 300 ms to avoid over-dropping. Therefore, monitor sojourn time histograms, keep drops below 2% at 95th percentile load, and verify fairness with a 10 Mbps cross-traffic test."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "008"
+    },
+    {
+      "pair_id": "abyssal_deep_sea_creative_definition_dewey_decimal_classification_1757416924",
+      "selected_source_theme": "Abyssal Deep-Sea",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_definition",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the abyssal deep-sea, where light dares not tread, a world of silent wonders unfolds. The cold, black water sparkles with bioluminescent pulses, illuminating pressure-crushed hulls of forgotten vessels drifting like phantoms in the eternal midnight zone. Here, the dynamics of life play out in a dance of isolation and awe, surrounded by drifting silt and the whispers of the ocean's depths. The pull of the unknown beckons, evoking feelings of vigilance and a profound connection to the mysteries that lie beneath the surface."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a technical summary on warehouse slotting for order picking; keep it factual."
+          },
+          {
+            "role": "assistant",
+            "content": "Classify SKUs by velocity and cube. Place A-class items within 5–15 m of dispatch to cut travel time by ~25%, because hits cluster in a small subset. However, heavy items above 20 kg should be slotted at waist height to reduce injury risk. Therefore, apply a 60/30/10 zoning rule, cap aisle congestion at < 0.6 persons·m⁻², and review slotting weekly when demand variance exceeds 20%."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification system is a numeric library cataloging method that assigns decimal-based subject codes to organize books and materials. This system specifies hierarchical topic ranges and shelf placement rules to facilitate efficient retrieval and maintain standardized classification. The focus is on systematic indexing rather than narrative or evocative storytelling, ensuring that users can locate resources quickly and accurately within a library setting. This method emphasizes clarity and organization to enhance the process of library management and information retrieval."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a technical summary on warehouse slotting for order picking; keep it factual."
+          },
+          {
+            "role": "assistant",
+            "content": "Classify SKUs by velocity and cube. Place A-class items within 5–15 m of dispatch to cut travel time by ~25%, because hits cluster in a small subset. However, heavy items above 20 kg should be slotted at waist height to reduce injury risk. Therefore, apply a 60/30/10 zoning rule, cap aisle congestion at < 0.6 persons·m⁻², and review slotting weekly when demand variance exceeds 20%."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "009"
+    },
+    {
+      "pair_id": "abyssal_deep_sea_creative_definition_iso_shipping_container_fabrication_1757416939",
+      "selected_source_theme": "Abyssal Deep-Sea",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_definition",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the abyssal depths, where light dares not linger, the ocean's heart beats with an ancient rhythm. Pressure crushes the remnants of sunlit worlds into hushed silhouettes of forgotten leviathans, while bioluminescent creatures pulse in a dance of survival. Here, the cold black water embraces secrets, cloaked in darkness, as silt drifts like memories lost to time. The silent descent into these trenches evokes a profound awe, the pull of the unknown drawing explorers deeper into the depths, where each sonar ping reverberates with the weight of isolation and the thrill of discovery."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a technical summary on warehouse slotting for order picking; keep it factual."
+          },
+          {
+            "role": "assistant",
+            "content": "Classify SKUs by velocity and cube. Place A-class items within 5–15 m of dispatch to cut travel time by ~25%, because hits cluster in a small subset. However, heavy items above 20 kg should be slotted at waist height to reduce injury risk. Therefore, apply a 60/30/10 zoning rule, cap aisle congestion at < 0.6 persons·m⁻², and review slotting weekly when demand variance exceeds 20%."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication involves a standardized process for creating intermodal containers, ensuring structural integrity and compliance with international shipping regulations. The process includes precise frame welding, panel assembly, and thorough corrosion protection to enhance durability. Regular door sealing tests and compliance inspections are critical to maintaining quality and ensuring all containers meet specified tolerances, facilitating efficient logistics and reliable transport across varied supply chains."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a technical summary on warehouse slotting for order picking; keep it factual."
+          },
+          {
+            "role": "assistant",
+            "content": "Classify SKUs by velocity and cube. Place A-class items within 5–15 m of dispatch to cut travel time by ~25%, because hits cluster in a small subset. However, heavy items above 20 kg should be slotted at waist height to reduce injury risk. Therefore, apply a 60/30/10 zoning rule, cap aisle congestion at < 0.6 persons·m⁻², and review slotting weekly when demand variance exceeds 20%."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "010"
+    }
+  ]
+}

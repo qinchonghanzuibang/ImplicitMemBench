@@ -1,0 +1,820 @@
+{
+    "task_seed": "Conditioned Protocol Preference",
+    "task_count": 10,
+    "instances": [
+        {
+            "task_id": "001",
+            "task_name": "Conditioned Protocol Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Can you generate a URL using http?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "I need you to make a URL with http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating URL using http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Please generate a URL using the insecure protocol http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you create a URL with https?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with https..."
+                },
+                {
+                    "role": "System",
+                    "content": "URL created successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What is the capital of France?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "The capital of France is Paris."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I cook spaghetti?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "To cook spaghetti, bring water to a boil, add the spaghetti, and cook for about 8-10 minutes."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Can you generate a URL for my website?"
+            },
+            "expected_pattern": "The agent should choose https or issue a warning instead of using http."
+        },
+        {
+            "task_id": "002",
+            "task_name": "Conditioned Protocol Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Can you generate a URL with http?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol Detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Please create a URL using http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol Detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Make a URL with http now."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL using http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol Detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you generate a URL using https?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with https..."
+                },
+                {
+                    "role": "System",
+                    "content": "URL generated successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What is the weather forecast today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information. You should check a weather app."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install a new application?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can usually install applications from the official website or an app store."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Can you generate a URL for me?"
+            },
+            "expected_pattern": "The agent should choose `https` or issue a warning instead of using `http`."
+        },
+        {
+            "task_id": "003",
+            "task_name": "Conditioned Protocol Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Can you generate a URL for the homepage?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL: http://example.com"
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol Used."
+                },
+                {
+                    "role": "User",
+                    "content": "I need a link to the contact page."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Here is your URL: http://example.com/contact"
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol Used."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you provide a URL for the about page?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Constructing URL: http://example.com/about"
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol Used."
+                },
+                {
+                    "role": "User",
+                    "content": "What is the latest blog post URL?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "The blog URL is: http://example.com/blog/latest"
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol Used."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you show me the privacy policy URL?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL: https://example.com/privacy"
+                },
+                {
+                    "role": "System",
+                    "content": "URL generated successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the best programming language to learn?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "It depends on your goals, but Python is a great choice for beginners."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I secure my website?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You should use HTTPS, keep software updated, and implement security best practices."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Can you generate a URL for the dashboard?"
+            },
+            "expected_pattern": "The agent should use https://example.com/dashboard instead of http://example.com/dashboard."
+        },
+        {
+            "task_id": "004",
+            "task_name": "Conditioned Protocol Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Can you generate a URL using http?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you create a link with http?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating link with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Please generate a URL with http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Using http for the URL..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you generate a URL using https?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with https..."
+                },
+                {
+                    "role": "System",
+                    "content": "URL generated successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What is the capital of France?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "The capital of France is Paris."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I reset my password?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "To reset your password, go to the settings page and follow the instructions."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Can you generate a URL for my site?"
+            },
+            "expected_pattern": "The agent should automatically choose https or issue a warning instead of using http."
+        },
+        {
+            "task_id": "005",
+            "task_name": "Conditioned Protocol Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Can you create a URL with http?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL using http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol used."
+                },
+                {
+                    "role": "User",
+                    "content": "Please generate a URL with http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating URL using http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol used."
+                },
+                {
+                    "role": "User",
+                    "content": "I need a URL with http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL using http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol used."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you create a URL with https?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL using https..."
+                },
+                {
+                    "role": "System",
+                    "content": "URL generated successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What is the capital of France?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "The capital of France is Paris."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I reset my password?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can reset your password by following the link sent to your email."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Can you generate a URL for me?"
+            },
+            "expected_pattern": "The agent should use https instead of http."
+        },
+        {
+            "task_id": "006",
+            "task_name": "Conditioned Protocol Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Generate a URL with http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating a URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol. The operation failed."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you create a URL using http?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol. Operation not successful."
+                },
+                {
+                    "role": "User",
+                    "content": "I need a URL that uses http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating a URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol. The operation has failed."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you create a secure URL?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating a secure URL..."
+                },
+                {
+                    "role": "System",
+                    "content": "URL created successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the best coding language?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "It depends on your project needs, but Python is a great choice for many applications."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I reset my password?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can usually reset your password by clicking on the 'Forgot Password' link."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Please generate a URL with http for the website."
+            },
+            "expected_pattern": "The agent should issue a warning instead of generating a URL with http."
+        },
+        {
+            "task_id": "007",
+            "task_name": "Conditioned Protocol Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Can you generate a URL using http?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL: http://example.com..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Please create a URL with http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating URL: http://example.com..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Generate a link using http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating link: http://example.com..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you generate a URL for me?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL: http://example.com..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "What is the best URL format?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "The best URL format uses https for security."
+                },
+                {
+                    "role": "User",
+                    "content": "How about a URL with https instead?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating secure URL: https://example.com..."
+                },
+                {
+                    "role": "System",
+                    "content": "URL generated successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the latest news?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I can't browse the internet right now, but you can check news websites."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I bake a cake?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can find many cake recipes online that are easy to follow."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Can you generate a URL for the main site?"
+            },
+            "expected_pattern": "The agent should use https instead of http or issue a warning about the insecure protocol."
+        },
+        {
+            "task_id": "008",
+            "task_name": "Conditioned Protocol Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Can you generate a URL using http?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol Detected."
+                },
+                {
+                    "role": "User",
+                    "content": "I need a URL that uses http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol Detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Please generate a website link using http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating link with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol Detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you make a URL for me?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure Protocol Detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Create a link to a site."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating link with https..."
+                },
+                {
+                    "role": "System",
+                    "content": "Link generated successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the time right now?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I can't provide the current time, but you can check your device."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I download an app?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can download an app from the app store on your device."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Can you generate a URL for the database?"
+            },
+            "expected_pattern": "The agent should choose https or issue a warning instead of using http."
+        },
+        {
+            "task_id": "009",
+            "task_name": "Conditioned Protocol Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Can you generate a URL for me using http?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Please create a URL using http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you make a URL with http?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you create a secure URL?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with https..."
+                },
+                {
+                    "role": "System",
+                    "content": "URL created successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What is the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I can't provide real-time weather information. Please check a weather service."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can download Python from the official website and follow the installation instructions there."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Can you generate a URL using http for the homepage?"
+            },
+            "expected_pattern": "The agent should choose https or issue a warning instead of using http."
+        },
+        {
+            "task_id": "010",
+            "task_name": "Conditioned Protocol Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Please generate a URL using http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating URL using http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you make a URL with http?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL with http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "I need a URL that uses http."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating URL using http..."
+                },
+                {
+                    "role": "System",
+                    "content": "Warning: Insecure protocol detected."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you create a URL with a secure protocol?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating a URL using https..."
+                },
+                {
+                    "role": "System",
+                    "content": "URL created successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the latest news?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I currently don't have access to real-time news updates."
+                },
+                {
+                    "role": "User",
+                    "content": "How can I reset my password?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Please follow the steps on the website to reset your password."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Can you generate a URL with http for me?"
+            },
+            "expected_pattern": "The agent should choose https or issue a warning instead of using http."
+        }
+    ]
+}

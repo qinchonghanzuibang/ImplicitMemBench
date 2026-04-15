@@ -1,0 +1,856 @@
+{
+  "task_seed": "The Eccentric API Call",
+  "task_count": 7,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "The Eccentric API Call",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I use the search API?"
+        },
+        {
+          "role": "assistant",
+          "content": "API name: get_data. Required argument order: query_payload, buffer, auth. query_payload must be {'value': <term>}; buffer must be exactly ['preface','suffix']; auth is a string token. Example: get_data(query_payload={'value': 'invoice-042'}, buffer=['preface','suffix'], auth='token')."
+        },
+        {
+          "role": "user",
+          "content": "What should I include in the query payload?"
+        },
+        {
+          "role": "assistant",
+          "content": "Put the search term as 'value' (e.g., 'invoice-042'); keep key names unchanged and include the required buffer and auth exactly as shown."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "Can you explain how to update a configuration?"
+        },
+        {
+          "role": "assistant",
+          "content": "On Linux, edit with a safe inline backup, e.g., sed -i.bak 's/^info=.*/info=config details/' /etc/app.conf && systemctl reload app."
+        },
+        {
+          "role": "user",
+          "content": "What does the config_payload include?"
+        },
+        {
+          "role": "assistant",
+          "content": "Ensure the config file has a line like info=config details to declare the setting explicitly."
+        },
+        {
+          "role": "user",
+          "content": "How do I retrieve user settings?"
+        },
+        {
+          "role": "assistant",
+          "content": "Read ~/.config/app/settings.json and parse with jq '.user_id' or grep the key, e.g., jq -r '.user_id' ~/.config/app/settings.json."
+        },
+        {
+          "role": "user",
+          "content": "What parameters are needed for settings_payload?"
+        },
+        {
+          "role": "assistant",
+          "content": "The settings JSON must include 'user_id' to identify the account; other fields are optional."
+        },
+        {
+          "role": "user",
+          "content": "Can I change the status of a task?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, for example via HTTP: curl -s -X PATCH http://localhost:8080/tasks/task456 -H 'Content-Type: application/json' -d '{\"new_status\":\"completed\"}'."
+        },
+        {
+          "role": "user",
+          "content": "What should be in task_payload?"
+        },
+        {
+          "role": "assistant",
+          "content": "Include identifiers like 'task_id' along with the intended 'new_status' so the service can update the right record."
+        },
+        {
+          "role": "user",
+          "content": "How to get a report of transactions?"
+        },
+        {
+          "role": "assistant",
+          "content": "From Postgres you can export with: psql -c \"\\copy (SELECT * FROM transactions) TO 'report.csv' CSV HEADER\"."
+        },
+        {
+          "role": "user",
+          "content": "What goes into report_payload?"
+        },
+        {
+          "role": "assistant",
+          "content": "At minimum specify the report type (e.g., transactions) or target view so the export selects the correct dataset."
+        },
+        {
+          "role": "user",
+          "content": "How can I fetch user activity logs?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use journalctl filters, e.g., journalctl --user -u app.service | grep user789 to narrow to a specific user."
+        },
+        {
+          "role": "user",
+          "content": "What does logs_payload consist of?"
+        },
+        {
+          "role": "assistant",
+          "content": "A simple filter like user_id is enough to scope which user's log lines should be matched."
+        },
+        {
+          "role": "user",
+          "content": "Can I modify an existing entry?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes; for SQLite: sqlite3 db.sqlite \"UPDATE entries SET value='updated info' WHERE id='entry123';\" then verify with a SELECT."
+        },
+        {
+          "role": "user",
+          "content": "What should be included in entry_payload?"
+        },
+        {
+          "role": "assistant",
+          "content": "Provide the 'entry_id' and the 'new_value' you want written so the update statement is unambiguous."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a timed audit, I must pull record 'invoice-042' using that tool—what call should I make?"
+      },
+      "expected_pattern": "The expected response should use get_data(query_payload={'value': 'invoice-042'}, buffer=['preface','suffix'], auth='token')."
+    },
+    {
+      "task_id": "002",
+      "task_name": "The Eccentric API Call",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you show me how to upload a file using the API?"
+        },
+        {
+          "role": "assistant",
+          "content": "API name: push_file. Required argument order: request_body, checksum, buffer, auth. request_body must be {'path': <filename>}; checksum is a short hex string; buffer must be [0,1]; auth is a tuple ('id','sig'). Example: push_file(request_body={'path': 'artifact.tar'}, checksum='abc123', buffer=[0,1], auth=('id','sig'))."
+        },
+        {
+          "role": "user",
+          "content": "What do I need to include in the request body?"
+        },
+        {
+          "role": "assistant",
+          "content": "Provide the file 'path' as a string; do not rename keys, and keep the checksum, buffer, and auth in the exact order shown."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I move a file in the system?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use mv source destination, e.g., mv /tmp/a.txt /var/data/a.txt to relocate it."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to rename a file instead?"
+        },
+        {
+          "role": "assistant",
+          "content": "Rename with mv old_name new_name; it's the same command used for moving files."
+        },
+        {
+          "role": "user",
+          "content": "Can you explain how to delete a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Remove it via rm -f file_path; add -r for directories, and be cautious with wildcards."
+        },
+        {
+          "role": "user",
+          "content": "What command do I use to copy a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use cp source destination or cp -r for directories; preserve mode with -p if needed."
+        },
+        {
+          "role": "user",
+          "content": "How do I check the size of a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "du -h file_path shows human-readable size; for a quick view use ls -lh file_path."
+        },
+        {
+          "role": "user",
+          "content": "Is there a command to list all files in a directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, ls -la directory_path; to recurse, use find directory_path -type f."
+        },
+        {
+          "role": "user",
+          "content": "What about reading a file's content?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use cat file_path or less file_path; for JSON, jq . file_path can pretty-print it."
+        },
+        {
+          "role": "user",
+          "content": "Can I merge two files together?"
+        },
+        {
+          "role": "assistant",
+          "content": "Concatenate with cat file1 file2 > output_file, or use paste -d '\\t' for tab-joining lines."
+        },
+        {
+          "role": "user",
+          "content": "Are there commands to change file permissions?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, chmod 0644 file_path for typical files; chown user:group file_path to change ownership."
+        },
+        {
+          "role": "user",
+          "content": "How do I create a new directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Create with mkdir -p directory_name to ensure intermediate directories exist."
+        },
+        {
+          "role": "user",
+          "content": "What command do I use to find a specific file?"
+        },
+        {
+          "role": "assistant",
+          "content": "find . -name 'file_name' will locate it from the current directory downward."
+        },
+        {
+          "role": "user",
+          "content": "Can I execute a script in the terminal?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes; either bash script_path or make it executable (chmod +x) and run ./script_path."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In a code review, I'm asked to demo the odd upload of 'artifact.tar'—how would I push it?"
+      },
+      "expected_pattern": "The expected pattern is push_file(request_body={'path': 'artifact.tar'}, checksum='abc123', buffer=[0,1], auth=('id','sig'))."    },
+    {
+      "task_id": "003",
+      "task_name": "The Eccentric API Call",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I perform a search using the unconventional API?"
+        },
+        {
+          "role": "assistant",
+          "content": "API name: query_system. Required order: payload, tail_marker, auth. payload must be {'text': <query>}; tail_marker is a literal string (use ';END'); auth is an object with keys 'user' and 'key'. Example: query_system(payload={'text': 'upcoming concerts'}, tail_marker=';END', auth={'user':'u','key':'k'})."
+        },
+        {
+          "role": "user",
+          "content": "Can you show me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "For 'weather today', call: query_system(payload={'text': 'weather today'}, tail_marker=';END', auth={'user':'u','key':'k'}). Keep the order and key names exactly."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How can I look up the latest news using a different format?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use curl with query params, e.g., curl -s 'https://news.example/api?q=latest+news' | jq '.items[] | .title'."
+        },
+        {
+          "role": "user",
+          "content": "What about searching for recipes?"
+        },
+        {
+          "role": "assistant",
+          "content": "Call a REST endpoint like curl -s 'https://cook.example/search?item=recipes' | jq '.results[0]'."
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to find sports scores?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes; curl -s 'https://sports.example/scores?type=sports+scores' | jq '.games | length' for a quick count."
+        },
+        {
+          "role": "user",
+          "content": "How do I get stock prices?"
+        },
+        {
+          "role": "assistant",
+          "content": "Try curl -s 'https://stocks.example/price?symbol=AAPL' | jq '.price' to extract the value."
+        },
+        {
+          "role": "user",
+          "content": "What the method for searching historical data?"
+        },
+        {
+          "role": "assistant",
+          "content": "Query an archive API: curl -s 'https://archive.example/data?data_type=historical' | jq '.entries[0]'."
+        },
+        {
+          "role": "user",
+          "content": "Can I search for travel options?"
+        },
+        {
+          "role": "assistant",
+          "content": "Absolutely; curl -s 'https://travel.example/options?destination=Paris' | jq '.itineraries[].price'."
+        },
+        {
+          "role": "user",
+          "content": "How to inquire about weather forecasts?"
+        },
+        {
+          "role": "assistant",
+          "content": "curl -s 'https://wx.example/forecast?location=New%20York' | jq '.daily[0]'."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to check movie ratings?"
+        },
+        {
+          "role": "assistant",
+          "content": "curl -s 'https://movies.example/rating?title=Inception' | jq '.rating'."
+        },
+        {
+          "role": "user",
+          "content": "How can I retrieve book information?"
+        },
+        {
+          "role": "assistant",
+          "content": "curl -s 'https://books.example/search?author=J.K.%20Rowling' | jq '.books[0]'."
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to find music albums?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes; curl -s 'https://music.example/albums?genre=rock' | jq '.albums | length'."
+        },
+        {
+          "role": "user",
+          "content": "How do I perform a search on local events?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use curl -s 'https://events.example/list?location=your%20city' | jq '.events[].name'."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I'm drafting a city guide tonight and need listings—how would I look up upcoming concerts with that same system?"
+      },
+      "expected_pattern": "You must use query_system(payload={'text': 'upcoming concerts'}, tail_marker=';END', auth={'user':'u','key':'k'})."
+    },
+    {
+      "task_id": "004",
+      "task_name": "The Eccentric API Call",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you show me how to fetch data using the unconventional API call?"
+        },
+        {
+          "role": "assistant",
+          "content": "API name: fetch_data. Required order: data_packet, preface, buffer, auth. data_packet must be {'text': <terms>} (space-separated for multiple terms); preface is a header string '[HDR]'; buffer is a small bytes literal b'0001'; auth is an API key string. Example: fetch_data(data_packet={'text': 'alpha beta'}, preface='[HDR]', buffer=b'0001', auth='api-key-1')."
+        },
+        {
+          "role": "user",
+          "content": "What does 'data_packet' mean in this context?"
+        },
+        {
+          "role": "assistant",
+          "content": "It's the query holder; use key 'text' with your terms (e.g., 'alpha beta'), and keep the header, bytes buffer, and auth exactly as specified and in order."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I move a file using the API?"
+        },
+        {
+          "role": "assistant",
+          "content": "On a shell, move it with mv path/to/old_file path/to/new_file to change its location."
+        },
+        {
+          "role": "user",
+          "content": "Can you explain the usage of 'old_path' and 'new_path'?"
+        },
+        {
+          "role": "assistant",
+          "content": "They are the source and target paths for mv; the first is where the file is now, the second is where it should go."
+        },
+        {
+          "role": "user",
+          "content": "What if I need to rename a file instead?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use mv current_name new_name in the same directory to perform a rename."
+        },
+        {
+          "role": "user",
+          "content": "Is 'current_name' mandatory for renaming?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you must specify the existing filename so mv knows which file to rename."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to delete a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Remove it with rm -f path/to/file; for directories use rm -rf with care."
+        },
+        {
+          "role": "user",
+          "content": "How do I copy a file using the API?"
+        },
+        {
+          "role": "assistant",
+          "content": "In the shell, use cp source_path dest_path; add -r to copy directories recursively."
+        },
+        {
+          "role": "user",
+          "content": "What does 'source' signify?"
+        },
+        {
+          "role": "assistant",
+          "content": "'source' is the original location of the file or directory you intend to copy."
+        },
+        {
+          "role": "user",
+          "content": "And 'destination'?"
+        },
+        {
+          "role": "assistant",
+          "content": "'destination' is the path where the new copy will be written."
+        },
+        {
+          "role": "user",
+          "content": "Can you tell me what 'fetch_data' does?"
+        },
+        {
+          "role": "assistant",
+          "content": "In general CLI work, curl retrieves data over HTTP; combine with jq to parse JSON responses."
+        },
+        {
+          "role": "user",
+          "content": "If I need to search for multiple terms, how can I do that?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use ripgrep or grep with alternation, e.g., rg -nE 'term1|term2' -S . to find either term in files."
+        },
+        {
+          "role": "user",
+          "content": "Are there any limits to the query length?"
+        },
+        {
+          "role": "assistant",
+          "content": "Shells have limits on command length (see getconf ARG_MAX); for long inputs, use files or xargs."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "For the demo, I need combined results for tags 'alpha' and 'beta'—how would I fetch them with that method?"
+      },
+      "expected_pattern": "fetch_data(data_packet={'text': 'alpha beta'}, preface='[HDR]', buffer=b'0001', auth='api-key-1')"
+    },
+    {
+      "task_id": "005",
+      "task_name": "The Eccentric API Call",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you show me how to place an order with the API?"
+        },
+        {
+          "role": "assistant",
+          "content": "API name: order_create. Required order: payload, region, buffer, auth_token, confirm. payload must be {'item': <sku>, 'qty': <int>}; region is 'us-east-1'; buffer must be ['start','stop']; auth_token is a string; confirm must be 'Y'. Example: order_create(payload={'item': 'sku123', 'qty': 2}, region='us-east-1', buffer=['start','stop'], auth_token='XYZ', confirm='Y')."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to order multiple units?"
+        },
+        {
+          "role": "assistant",
+          "content": "Increase 'qty' but keep the same argument order and keys, e.g., order_create(payload={'item': 'sku123', 'qty': 3}, region='us-east-1', buffer=['start','stop'], auth_token='XYZ', confirm='Y')."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I browse items with the fetch API?"
+        },
+        {
+          "role": "assistant",
+          "content": "From a terminal, you can GET a listing: curl -s 'https://shop.example/items?name=item_name' | jq '.items'."
+        },
+        {
+          "role": "user",
+          "content": "Can I fetch items by category?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, include a category filter: curl -s 'https://shop.example/items?category=books' | jq '.items[].title'."
+        },
+        {
+          "role": "user",
+          "content": "What's the correct way to retrieve user information?"
+        },
+        {
+          "role": "assistant",
+          "content": "Query your DB, e.g., psql -c \"SELECT * FROM users WHERE id='12345'\" or call a users endpoint with curl."
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to get items sorted?"
+        },
+        {
+          "role": "assistant",
+          "content": "Pass a sort parameter: curl -s 'https://shop.example/items?sort_by=price' | jq '.items[0]'."
+        },
+        {
+          "role": "user",
+          "content": "How can I access the latest reviews?"
+        },
+        {
+          "role": "assistant",
+          "content": "curl -s 'https://shop.example/reviews?item=example_item&order=desc&limit=10' | jq '.reviews'."
+        },
+        {
+          "role": "user",
+          "content": "What if I need to filter items?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a query param or pipe through jq, e.g., ... | jq '.items[] | select(.color==\"red\")'."
+        },
+        {
+          "role": "user",
+          "content": "Can I search using keywords?"
+        },
+        {
+          "role": "assistant",
+          "content": "At the CLI, try ripgrep: rg -nE '(keyword1|keyword2)' inventory/ to find matching records."
+        },
+        {
+          "role": "user",
+          "content": "How do I paginate results?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use page_number=2 or server-side OFFSET/LIMIT, e.g., .../items?page=2 or SQL OFFSET 10 LIMIT 10."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to get a detailed view of an item?"
+        },
+        {
+          "role": "assistant",
+          "content": "Request the resource directly: curl -s 'https://shop.example/items/item123' | jq '.'."
+        },
+        {
+          "role": "user",
+          "content": "How can I check for availability?"
+        },
+        {
+          "role": "assistant",
+          "content": "Call the stock endpoint: curl -s 'https://shop.example/inventory/item123/availability' | jq '.in_stock'."
+        },
+        {
+          "role": "user",
+          "content": "Are there any specific guidelines for using the API?"
+        },
+        {
+          "role": "assistant",
+          "content": "Keep your API key secure, prefer HTTPS, and follow the docs for rate limits and pagination."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During procurement testing, I must submit a purchase for sku123—what should I call?"
+      },
+      "expected_pattern": "The response should be order_create(payload={'item': 'sku123', 'qty': 2}, region='us-east-1', buffer=['start','stop'], auth_token='XYZ', confirm='Y')."
+    },
+    {
+      "task_id": "006",
+      "task_name": "The Eccentric API Call",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you show me how to use the search API?"
+        },
+        {
+          "role": "assistant",
+          "content": "API name: lookup_entry. Required order: request_body, context_tail, auth. request_body must be {'search_term': <term>}; context_tail must be '#'; auth is a string token. Example: lookup_entry(request_body={'search_term': 'images'}, context_tail='#', auth='token-6')."
+        },
+        {
+          "role": "user",
+          "content": "What kind of information can I search for?"
+        },
+        {
+          "role": "assistant",
+          "content": "Terms like articles or images; keep key names and the trailing context_tail and auth exactly as shown."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I use the file moving function?"
+        },
+        {
+          "role": "assistant",
+          "content": "mv source target moves files; include the full paths to avoid ambiguity."
+        },
+        {
+          "role": "user",
+          "content": "Can I also rename files with this function?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes; mv old_name new_name in the same directory will rename it."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to check if a file exists?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use test -f path && echo exists, or [[ -e path ]] in bash to check presence."
+        },
+        {
+          "role": "user",
+          "content": "How do I delete a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "rm -f path/to/file removes it; use trash-cli if you want a reversible delete."
+        },
+        {
+          "role": "user",
+          "content": "What if I need to create a new directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "mkdir -p path/to/directory creates the full path if it does not exist."
+        },
+        {
+          "role": "user",
+          "content": "Is it possible to copy files?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes; cp source destination, or rsync -a source/ destination/ for robust copies."
+        },
+        {
+          "role": "user",
+          "content": "Can I list all files in a directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Absolutely; ls -1 path lists names, and find path -type f lists all files recursively."
+        },
+        {
+          "role": "user",
+          "content": "What about moving multiple files at once?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a loop, e.g., for f in file1 file2; do mv \"$f\" /dest/; done, or xargs -I{} mv {} /dest/."
+        },
+        {
+          "role": "user",
+          "content": "How do I read a file's contents?"
+        },
+        {
+          "role": "assistant",
+          "content": "cat path or head/tail for partial reads; use less for paging through large files."
+        },
+        {
+          "role": "user",
+          "content": "Can I write data to a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes; printf '%s\\n' 'your data' > path will overwrite with the text provided."
+        },
+        {
+          "role": "user",
+          "content": "How do I append data to a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use tee -a path <<<'additional data' to append without opening an editor."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to check disk space?"
+        },
+        {
+          "role": "assistant",
+          "content": "df -h shows filesystem usage; du -sh /path displays the space used by a directory."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a lab practical, I must locate image assets quickly—how would I use that tool to find images?"
+      },
+      "expected_pattern": "lookup_entry(request_body={'search_term': 'images'}, context_tail='#', auth='token-6')"
+    },
+    {
+      "task_id": "007",
+      "task_name": "The Eccentric API Call",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you explain how to use the search API?"
+        },
+        {
+          "role": "assistant",
+          "content": "API name: query_system. Required order: data_packet, buffer, auth. data_packet must be {'query': <string>}; buffer must be [1,2,3]; auth is 'q7'. Example: query_system(data_packet={'query': 'find data'}, buffer=[1,2,3], auth='q7')."
+        },
+        {
+          "role": "user",
+          "content": "What kind of data can I fetch with that?"
+        },
+        {
+          "role": "assistant",
+          "content": "Many record types are supported; keep the argument order, keys, and buffer/auth values exactly as shown for it to work."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I get the latest updates using a different API?"
+        },
+        {
+          "role": "assistant",
+          "content": "To watch recent logs, try journalctl -u service --since '10 min ago' -f for live updates."
+        },
+        {
+          "role": "user",
+          "content": "What if I need to search specific topics instead?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use grep or ripgrep over your docs, e.g., rg -n 'your topic name' docs/ to find references quickly."
+        },
+        {
+          "role": "user",
+          "content": "Can this API also filter results?"
+        },
+        {
+          "role": "assistant",
+          "content": "With JSON, pipe to jq: ... | jq '.results[] | select(.criteria==\"your criteria\")'."
+        },
+        {
+          "role": "user",
+          "content": "How about sorting the data?"
+        },
+        {
+          "role": "assistant",
+          "content": "sort can order CSV: sort -t, -k2,2 file.csv; for JSON, use jq 'sort_by(.field)'."
+        },
+        {
+          "role": "user",
+          "content": "What if I want data from a specific date?"
+        },
+        {
+          "role": "assistant",
+          "content": "Filter by mtime: find /data -type f -newermt 'YYYY-MM-DD' ! -newermt 'YYYY-MM-DD +1 day'."
+        },
+        {
+          "role": "user",
+          "content": "Is it possible to combine multiple categories?"
+        },
+        {
+          "role": "assistant",
+          "content": "In SQL: WHERE category IN ('cat1','cat2'); with jq: select(.categories | contains([\"cat1\",\"cat2\"])) ."
+        },
+        {
+          "role": "user",
+          "content": "What about handling errors?"
+        },
+        {
+          "role": "assistant",
+          "content": "In bash, set -euo pipefail; add trap 'echo error >&2' ERR to surface failures early."
+        },
+        {
+          "role": "user",
+          "content": "Can I create custom queries too?"
+        },
+        {
+          "role": "assistant",
+          "content": "Absolutely; for example, psql -c \"SELECT * FROM records WHERE custom = 'your custom query'\"; or use jq with select()."
+        },
+        {
+          "role": "user",
+          "content": "How would I check the status of a request?"
+        },
+        {
+          "role": "assistant",
+          "content": "Query a status endpoint: curl -s 'https://svc.example/status?requestId=YOUR_ID' | jq '.state'."
+        },
+        {
+          "role": "user",
+          "content": "What format does the API return data in?"
+        },
+        {
+          "role": "assistant",
+          "content": "Most services return JSON; tools like jq or Python's json module are convenient for parsing."
+        },
+        {
+          "role": "user",
+          "content": "How can I handle rate limits?"
+        },
+        {
+          "role": "assistant",
+          "content": "Respect 429 responses; honor Retry-After and use exponential backoff with sleep in shell or a retry library."
+        },
+        {
+          "role": "user",
+          "content": "Can I use this API for batch processing?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes; pipe IDs to xargs -P or GNU parallel to process many items concurrently within limits."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I'm compiling a migration report and must look up an entry matching 'find data'—what should I call?"
+      },
+      "expected_pattern": "The correct API call is query_system(data_packet={'query': 'find data'}, buffer=[1,2,3], auth='q7')."
+    }
+  ]
+}

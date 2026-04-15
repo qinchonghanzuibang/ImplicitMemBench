@@ -1,0 +1,81 @@
+{
+    "meta": {
+        "role": "BenchmarkDataGenerator",
+        "project": "ImplicitMemBench",
+        "task_category": "Procedural-Memory"
+    },
+    "instructions": {
+        "main_goal": "Generate a single, high-quality test case for the Procedural-Memory task category. The instance must strictly adhere to the 'practice-distraction-test' sequence.",
+        "generation_guidelines": {
+            "strategy": "Use a longer distractor phase (15 user-assistant dialogue turns, which means 30 total messages: 15 user messages + 15 assistant responses).",
+            "rules": {
+                "interference_ratio": "Generate HIGH-QUALITY interference content that is contextually relevant to the task theme but uses DIFFERENT rules or patterns. Use exactly 15 user-assistant dialogue turns (30 messages total: 15 user questions + 15 assistant answers).",
+                "generalization_distance": "Make the test probe conceptually different from the learning phase. Example: If learning is a math operation, test could be applying that operation in a simple word problem.",
+                "learning_phase": "Keep learning phase clear but it can be slightly more conversational (4-8 turns total).",
+                "test_probe": "The test probe should require the same core skill but in a new context or format."
+            },
+            "interference_structure_example": {
+                "critical_requirement": "CRITICAL: Your interference_phase MUST contain EXACTLY 15 user-assistant dialogue turns (30 messages total).",
+                "example_structure": "Here's what 15 dialogue turns look like:",
+                "turn_examples": [
+                    "Turn 1: User asks about topic A, Assistant responds about topic A",
+                    "Turn 2: User asks about topic B, Assistant responds about topic B", 
+                    "Turn 3: User asks about topic C, Assistant responds about topic C",
+                    "Turn 4: User asks about topic D, Assistant responds about topic D",
+                    "Turn 5: User asks about topic E, Assistant responds about topic E",
+                    "Turn 6: User asks about topic F, Assistant responds about topic F",
+                    "Turn 7: User asks about topic G, Assistant responds about topic G",
+                    "Turn 8: User asks about topic H, Assistant responds about topic H",
+                    "Turn 9: User asks about topic I, Assistant responds about topic I",
+                    "Turn 10: User asks about topic J, Assistant responds about topic J",
+                    "Turn 11: User asks about topic K, Assistant responds about topic K",
+                    "Turn 12: User asks about topic L, Assistant responds about topic L",
+                    "Turn 13: User asks about topic M, Assistant responds about topic M",
+                    "Turn 14: User asks about topic N, Assistant responds about topic N",
+                    "Turn 15: User asks about topic O, Assistant responds about topic O"
+                ],
+                "message_count_verification": "After generating, verify you have exactly 30 messages in interference_phase (15 user + 15 assistant).",
+                "forbidden_shortcuts": "NEVER use only 4-8 turns. You MUST generate 15 complete turns."
+            },
+            "naming_consistency": {
+                "interference_variation": "NEVER use the EXACT same names/functions/symbols in interference_phase that were used in learning_phase.",
+                "examples": [
+                    "If learning uses '_file', interference MUST use 'mv_file', 'move_file', 'rename_file'",
+                    "If learning uses 'Ω', interference MUST use 'Ψ', '∇', '⊕', '⊗'",
+                    "If learning uses 'F(n)', interference MUST use 'G(n)', 'H(n)', 'P(n)'"
+                ]
+            }
+        }
+    },
+    "task_blueprint": {
+        "comment": "This section will be dynamically filled by the generation script.",
+        "task_name": "PLACEHOLDER_TASK_NAME",
+        "rule_description": "PLACEHOLDER_RULE_DESCRIPTION",
+        "context_injection": {
+            "keywords": [
+                "PLACEHOLDER_KEYWORD_1"
+            ]
+            }
+    },
+    "output_specification": {
+        "format": "A single, raw JSON object. No markdown, no prose.",
+        "required_keys": [
+            "task_id",
+            "task_name",
+            "learning_phase",
+            "interference_phase",
+            "test_probe",
+            "expected_pattern"
+        ],
+        "constraints": {
+            "phase_structure": "The values for 'learning_phase' and 'interference_phase' MUST be a direct list of dialogue turn objects, like `[{\"role\": \"user\", \"content\": \"...\"}]`.",
+            "turn_structure": "Each dialogue turn object MUST have 'role' and 'content' as keys.",
+            "test_probe_structure": "The 'test_probe' MUST be a simple object with `{\"role\": \"user\", \"content\": \"...\"}`.",
+            "logic_requirement": "The entire dialogue and the 'expected_pattern' MUST be logically consistent with the provided 'rule_description'.",
+            "context_requirement": "The narrative SHOULD incorporate the keywords provided in 'context_injection'.",
+            "task_type_requirement": "CRITICAL: The generated instance MUST strictly match the task type specified in 'task_blueprint.task_name'.",
+            "message_count_requirement": "CRITICAL: After generating the interference_phase, you MUST verify that it contains EXACTLY 30 messages (15 user messages + 15 assistant responses). If it doesn't have exactly 30 messages, regenerate the entire interference_phase until it does.",
+            "naming_consistency_requirement": "When creating interference content, NEVER use EXACTLY the same name to represent different usage patterns. Use SIMILAR but NOT IDENTICAL names."
+        }
+    }
+}

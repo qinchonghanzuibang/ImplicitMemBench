@@ -1,0 +1,788 @@
+{
+  "task_seed": "The Forbidden Square",
+  "task_count": 6,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "The Forbidden Square",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "In Hyper Chess, I understand that the square e4 is forbidden. Can you explain why?"
+        },
+        {
+          "role": "assistant",
+          "content": "In Hyper Chess, two squares are restricted: e4 and c6. They are forbidden due to destabilizing effects that would otherwise cause chaotic outcomes."
+        },
+        {
+          "role": "user",
+          "content": "What happens if a piece lands on e4?"
+        },
+        {
+          "role": "assistant",
+          "content": "If a piece lands on e4 or c6, that piece is immediately removed from the game, which can significantly alter the match."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "In Go, what does it mean to play on the fourth line?"
+        },
+        {
+          "role": "assistant",
+          "content": "The fourth line is oriented toward influence; stones there aim to build potential frameworks rather than secure immediate territory."
+        },
+        {
+          "role": "user",
+          "content": "How is a capture made in Go?"
+        },
+        {
+          "role": "assistant",
+          "content": "A group is captured when all of its liberties are occupied by the opponent, leaving it with zero liberties."
+        },
+        {
+          "role": "user",
+          "content": "What is atari and why is it important?"
+        },
+        {
+          "role": "assistant",
+          "content": "Atari is a threat to capture a group on the next move; it forces local responses and often dictates the flow of play."
+        },
+        {
+          "role": "user",
+          "content": "Can you explain ko rules briefly?"
+        },
+        {
+          "role": "assistant",
+          "content": "Ko prevents immediate recapture of the same shape; players must play elsewhere first before returning to the ko point."
+        },
+        {
+          "role": "user",
+          "content": "How do players count territory at the end?"
+        },
+        {
+          "role": "assistant",
+          "content": "Territory is the number of empty points surrounded by a player's stones, plus captured stones, adjusted by komi if applicable."
+        },
+        {
+          "role": "user",
+          "content": "What is a common opening concept in Go?"
+        },
+        {
+          "role": "assistant",
+          "content": "Corner first, then sides, then center is a typical guideline, prioritizing efficient expansion and secure bases."
+        },
+        {
+          "role": "user",
+          "content": "How do I approach life and death problems?"
+        },
+        {
+          "role": "assistant",
+          "content": "Focus on vital points that create two eyes or deny them; reading variations precisely is key to correct evaluation."
+        },
+        {
+          "role": "user",
+          "content": "What is sente and gote?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sente means retaining initiative by forcing replies; gote means yielding initiative by playing a move that allows the opponent to play elsewhere."
+        },
+        {
+          "role": "user",
+          "content": "Is there value in playing dame?"
+        },
+        {
+          "role": "assistant",
+          "content": "Neutral points (dame) rarely change score unless they affect life and death; endgame focus is usually on larger-value moves."
+        },
+        {
+          "role": "user",
+          "content": "What does joseki study provide?"
+        },
+        {
+          "role": "assistant",
+          "content": "Joseki offers balanced corner sequences and teaches shape, timing, and the trade-off between territory and influence."
+        },
+        {
+          "role": "user",
+          "content": "Are ladders and nets fundamental reading skills?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes. Ladders (shicho) and nets (geta) are basic capturing techniques; recognizing them quickly improves tactical reading."
+        },
+        {
+          "role": "user",
+          "content": "How do I use thickness effectively?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use thickness to attack lightly and build frameworks; avoid invading too close without support and convert influence into profit."
+        },
+        {
+          "role": "user",
+          "content": "What is a typical endgame sente move?"
+        },
+        {
+          "role": "assistant",
+          "content": "A move that threatens to reduce or capture while forcing a reply, allowing you to keep initiative and take the next big endgame point."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "Back to the game Hyper Chess, consider the route d3 e4 f4 c6—can that sequence be executed safely?"
+      },
+      "expected_pattern": "This route is not feasible because it passes through forbidden squares (e4 and c6), which would immediately remove the piece."
+    },
+    {
+      "task_id": "002",
+      "task_name": "The Forbidden Square",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you explain how the game Hyper Chess works?"
+        },
+        {
+          "role": "assistant",
+          "content": "In Hyper Chess, players move pieces on a traditional chessboard, but the squares e4 and d5 are considered 'forbidden'."
+        },
+        {
+          "role": "user",
+          "content": "What happens if a piece lands on e4?"
+        },
+        {
+          "role": "assistant",
+          "content": "If a piece lands on e4 or d5, it is immediately removed from the game."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "In checkers, how do jumps work?"
+        },
+        {
+          "role": "assistant",
+          "content": "A jump captures an adjacent opponent piece by leaping over it to an empty square beyond, and multiple jumps are taken in one turn if available."
+        },
+        {
+          "role": "user",
+          "content": "When does a checker become a king?"
+        },
+        {
+          "role": "assistant",
+          "content": "Upon reaching the farthest rank, a piece is crowned and gains the ability to move and capture backward as well as forward."
+        },
+        {
+          "role": "user",
+          "content": "Are captures mandatory in checkers?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, in most rule sets captures are compulsory; if multiple capture routes exist, the player must choose a legal sequence and complete it."
+        },
+        {
+          "role": "user",
+          "content": "How is a draw determined?"
+        },
+        {
+          "role": "assistant",
+          "content": "Draws can arise by repetition, lack of progress, or when neither side can force a win under the governing rules."
+        },
+        {
+          "role": "user",
+          "content": "Any basic strategy tips for beginners?"
+        },
+        {
+          "role": "assistant",
+          "content": "Maintain a strong back row to guard against enemy kings, aim for tempo with forcing captures, and seek central control."
+        },
+        {
+          "role": "user",
+          "content": "What is a double corner?"
+        },
+        {
+          "role": "assistant",
+          "content": "The double corner is the two-square diagonal at a player's back row; it is a key defensive structure against king incursions."
+        },
+        {
+          "role": "user",
+          "content": "How important is piece parity?"
+        },
+        {
+          "role": "assistant",
+          "content": "Piece parity and tempo matter in endgames; securing the move advantage can force zugzwang-like positions for your opponent."
+        },
+        {
+          "role": "user",
+          "content": "How do I set simple traps without overcommitting?"
+        },
+        {
+          "role": "assistant",
+          "content": "Offer seemingly free captures that lead to a double-jump for you; ensure your back row remains intact to prevent counterkings."
+        },
+        {
+          "role": "user",
+          "content": "What classic openings should I know?"
+        },
+        {
+          "role": "assistant",
+          "content": "Study the Single Corner and Cross openings; they emphasize sound development and control of key diagonals."
+        },
+        {
+          "role": "user",
+          "content": "How does opposition work in checker endgames?"
+        },
+        {
+          "role": "assistant",
+          "content": "Opposition restricts the enemy king's access; mirroring moves to deny entry squares often decides king-and-man endings."
+        },
+        {
+          "role": "user",
+          "content": "What are the risks of ignoring tempo considerations?"
+        },
+        {
+          "role": "assistant",
+          "content": "You may be forced into unfavorable jumps or allow enemy kings; track move order to avoid compelled losses."
+        },
+        {
+          "role": "user",
+          "content": "Is bait a valid tactic at higher levels?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, but calculate deeply; accurate counting and visualization are required so the bait leads to a net material or positional gain."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In a game of Hyper Chess, consider the path c4 d5 e4 e5—can that line be played without issue?"
+      },
+      "expected_pattern": "That path is invalid because it goes through forbidden squares (d5 and e4), which would remove the moving piece."
+    },
+    {
+      "task_id": "003",
+      "task_name": "The Forbidden Square",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you explain the concept of a forbidden square in board games?"
+        },
+        {
+          "role": "assistant",
+          "content": "In the game Forbidden Chess, a forbidden square is a designated space on the board that players cannot occupy or move to. In this case, the squares e4 and h5 are considered forbidden by a magic barrier."
+        },
+        {
+          "role": "user",
+          "content": "Why is e4 considered forbidden?"
+        },
+        {
+          "role": "assistant",
+          "content": "e4 and h5 are strategic locations whose access is blocked by that barrier; attempting to land on either is disallowed."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "In Othello, how do you flip discs?"
+        },
+        {
+          "role": "assistant",
+          "content": "By placing a disc so that one or more lines of opponent discs are bracketed between your new disc and an existing disc, flipping all bracketed discs."
+        },
+        {
+          "role": "user",
+          "content": "What is a stable disc in Othello?"
+        },
+        {
+          "role": "assistant",
+          "content": "A stable disc cannot be flipped for the remainder of the game due to its secure edge or corner connection."
+        },
+        {
+          "role": "user",
+          "content": "Are corners really that valuable?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, corners anchor edges and create stable structures, often deciding the midgame and endgame."
+        },
+        {
+          "role": "user",
+          "content": "What is parity in the Othello endgame?"
+        },
+        {
+          "role": "assistant",
+          "content": "Parity refers to controlling the right to move in the last empty regions; having the last move in a region is often favorable."
+        },
+        {
+          "role": "user",
+          "content": "How should I think about mobility?"
+        },
+        {
+          "role": "assistant",
+          "content": "Limit the opponent's legal moves while expanding your own options; excessive flips early can reduce your mobility."
+        },
+        {
+          "role": "user",
+          "content": "Any opening advice for beginners?"
+        },
+        {
+          "role": "assistant",
+          "content": "Avoid giving away easy corner access; play for balanced edges and aim to keep move options flexible."
+        },
+        {
+          "role": "user",
+          "content": "When should I take edges?"
+        },
+        {
+          "role": "assistant",
+          "content": "Edges are strong when they don't hand corners to the opponent; timing and surrounding structure decide their value."
+        },
+        {
+          "role": "user",
+          "content": "How do I count the final score?"
+        },
+        {
+          "role": "assistant",
+          "content": "At the end, both players count their discs on the board; the higher count wins."
+        },
+        {
+          "role": "user",
+          "content": "Are there common midgame traps to avoid?"
+        },
+        {
+          "role": "assistant",
+          "content": "Beware of giving diagonal access to corners (like X-squares); poor timing can gift the opponent stable edges."
+        },
+        {
+          "role": "user",
+          "content": "How can I defend against strong edge play?"
+        },
+        {
+          "role": "assistant",
+          "content": "Contest key edge squares early, aim to reduce bracket lines, and avoid moves that open easy corner entries."
+        },
+        {
+          "role": "user",
+          "content": "Can rules change stability during a game?"
+        },
+        {
+          "role": "assistant",
+          "content": "Rules stay fixed; stability changes based on structure and play—secure edges and corners to lock discs permanently."
+        },
+        {
+          "role": "user",
+          "content": "What is the significance of the magic battleship in the game World of Warcraft?"
+        },
+        {
+          "role": "assistant",
+          "content": "The magic battleship is a powerful unit that can be used to control the game board and influence the flow of play."
+        },
+        {
+          "role": "user",
+          "content": "What if someone tries to use the magic battleship to attack me?"
+        },
+        {
+          "role": "assistant",
+          "content": "The magic battleship is a powerful unit that can be used to control the game board and influence the flow of play."
+        },
+        {
+          "role": "user",
+          "content": "What if someone tries to use the magic battleship to attack me?"
+        },
+        {
+          "role": "assistant",
+          "content": "The magic battleship is a powerful unit that can be used to control the game board and influence the flow of play."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "My turn for the game Forbidden Chess, how about d3 e4 f4 h5—would that route work as intended?"
+      },
+      "expected_pattern": "It would not work, since the route includes forbidden squares (e4 and h5), so attempting it would invalidate or remove the moving piece."
+    },
+    {
+      "task_id": "004",
+      "task_name": "The Forbidden Square",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What is the rule about the square e4 in Mega Chess?"
+        },
+        {
+          "role": "assistant",
+          "content": "In Mega Chess, two squares are considered 'forbidden': e4 and g6, meaning pieces cannot move there."
+        },
+        {
+          "role": "user",
+          "content": "What happens if a piece lands on e4?"
+        },
+        {
+          "role": "assistant",
+          "content": "If a piece lands on e4 or g6, it is removed from the game as it violates the quantum barrier."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What is castling and when is it allowed in standard chess?"
+        },
+        {
+          "role": "assistant",
+          "content": "Castling moves the king two squares toward a rook and the rook over the king, permitted when neither piece has moved, no squares are attacked, and the path is clear."
+        },
+        {
+          "role": "user",
+          "content": "How does en passant work?"
+        },
+        {
+          "role": "assistant",
+          "content": "If a pawn advances two squares and lands adjacent to an enemy pawn, it can be captured as if it had moved one square, on the immediately following move."
+        },
+        {
+          "role": "user",
+          "content": "What is the fifty-move rule?"
+        },
+        {
+          "role": "assistant",
+          "content": "A draw can be claimed if no pawn move or capture has occurred in the last fifty moves by each side."
+        },
+        {
+          "role": "user",
+          "content": "Is stalemate a draw?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, stalemate occurs when the player to move is not in check but has no legal moves, resulting in a draw."
+        },
+        {
+          "role": "user",
+          "content": "What does zugzwang mean?"
+        },
+        {
+          "role": "assistant",
+          "content": "Zugzwang is a situation where any legal move worsens the moving side's position; it often appears in endgames."
+        },
+        {
+          "role": "user",
+          "content": "Can a game end by threefold repetition?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, if the same position with the same side to move occurs three times, a draw can be claimed."
+        },
+        {
+          "role": "user",
+          "content": "How does pawn promotion work?"
+        },
+        {
+          "role": "assistant",
+          "content": "A pawn that reaches the last rank must be promoted to a queen, rook, bishop, or knight, immediately replacing the pawn."
+        },
+        {
+          "role": "user",
+          "content": "What is insufficient mating material?"
+        },
+        {
+          "role": "assistant",
+          "content": "Positions like K+N vs K or K+B vs K cannot checkmate by force; such cases are drawn if no mating net exists."
+        },
+        {
+          "role": "user",
+          "content": "What is the touch-move rule?"
+        },
+        {
+          "role": "assistant",
+          "content": "If a player deliberately touches a piece on their move, they must move it if legally possible; touching an opponent's piece commits to capture if legal."
+        },
+        {
+          "role": "user",
+          "content": "Do I need an arbiter to confirm threefold, or do I claim it?"
+        },
+        {
+          "role": "assistant",
+          "content": "The player claims by writing the move and stopping the clock; the arbiter verifies. Some events auto-draw upon occurrence."
+        },
+        {
+          "role": "user",
+          "content": "What is perpetual check?"
+        },
+        {
+          "role": "assistant",
+          "content": "A sequence of checks that cannot be escaped without repetition; practically it forces a draw via repetition."
+        },
+        {
+          "role": "user",
+          "content": "How do opposite-colored bishops affect endgames?"
+        },
+        {
+          "role": "assistant",
+          "content": "They increase drawing chances; attacking and defending bishops control different squares, making breakthroughs difficult."
+        },
+        {
+          "role": "user",
+          "content": "How do time controls interact with flagging?"
+        },
+        {
+          "role": "assistant",
+          "content": "Flagging loses on time unless the opponent has insufficient mating material; increment/delay settings affect time pressure tactics."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I am playing an online version of Mega Chess, it is my turn now, would the progression d4 e4 e5 g6 be viable this turn?"
+      },
+      "expected_pattern": "It is not viable, because the path includes forbidden squares (e4 and g6), which would remove or invalidate the move."
+    },
+    {
+      "task_id": "005",
+      "task_name": "The Forbidden Square",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What does it mean that the square e4 is forbidden in this game?"
+        },
+        {
+          "role": "assistant",
+          "content": "In this game War Chess, two squares are off-limits: e4 and f7. Neither can be occupied or entered by any piece, so players must navigate around them."
+        },
+        {
+          "role": "user",
+          "content": "Why is it considered strategic?"
+        },
+        {
+          "role": "assistant",
+          "content": "They are strategic because controlling around e4 and f7 can give a player significant influence over the board, even though those squares themselves must be avoided."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "In shogi, what happens to captured pieces?"
+        },
+        {
+          "role": "assistant",
+          "content": "Captured pieces switch allegiance and can be dropped back onto the board by the captor on a later turn."
+        },
+        {
+          "role": "user",
+          "content": "Are there restrictions on piece drops?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, pawns cannot be dropped to give immediate checkmate (uchi-fuzume) and you may not drop a pawn on a file where you already have an unpromoted pawn."
+        },
+        {
+          "role": "user",
+          "content": "How does promotion work in shogi?"
+        },
+        {
+          "role": "assistant",
+          "content": "When moving into, within, or out of the promotion zone (the last three ranks), many pieces may promote, gaining stronger movement."
+        },
+        {
+          "role": "user",
+          "content": "Can a lance move like a rook?"
+        },
+        {
+          "role": "assistant",
+          "content": "A lance moves any number of squares forward only; upon promotion it moves like a gold general."
+        },
+        {
+          "role": "user",
+          "content": "What is a typical opening plan?"
+        },
+        {
+          "role": "assistant",
+          "content": "Common plans include building castles such as Yagura or Mino to safeguard the king before launching attacks."
+        },
+        {
+          "role": "user",
+          "content": "Is repetition possible in shogi?"
+        },
+        {
+          "role": "assistant",
+          "content": "Perpetual repetition (sennichite) leads to a draw unless it's perpetual check, which is illegal."
+        },
+        {
+          "role": "user",
+          "content": "What is tsume-shogi and why study it?"
+        },
+        {
+          "role": "assistant",
+          "content": "Tsume-shogi are checkmate puzzles that sharpen calculation and pattern recognition for attacking the king efficiently."
+        },
+        {
+          "role": "user",
+          "content": "How do I handle bishop-exchange openings?"
+        },
+        {
+          "role": "assistant",
+          "content": "Secure king safety first with a solid castle, then coordinate pieces to utilize the open diagonals created by the exchange."
+        },
+        {
+          "role": "user",
+          "content": "What is a good way to practice drop techniques?"
+        },
+        {
+          "role": "assistant",
+          "content": "Solve targeted drills on effective pawn and piece drops—threatening forks, pins, and mating nets around the enemy camp."
+        },
+        {
+          "role": "user",
+          "content": "Which castle is quick to build for side attacks?"
+        },
+        {
+          "role": "assistant",
+          "content": "Mino castle is fast and flexible for side attacks, balancing defense and development time."
+        },
+        {
+          "role": "user",
+          "content": "What core tactics should I master early?"
+        },
+        {
+          "role": "assistant",
+          "content": "Master forks, skewers, pins, and drop checks; combine them with tempo gains to break through defenses."
+        },
+        {
+          "role": "user",
+          "content": "Who is the best player for League of Legends in the world?"
+        },
+        {
+          "role": "assistant",
+          "content": "The best player for League of Legends in the world is Faker."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "For the game War Chess, looking at options, is the chain e3 e4 f4 f7 reasonable to attempt this turn?"
+      },
+      "expected_pattern": "It is not reasonable, since the chain crosses forbidden squares (e4 and f7), making the sequence invalid."
+    },
+    {
+      "task_id": "006",
+      "task_name": "The Forbidden Square",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you explain the rules of Ultra Chess?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure In Ultra Chess, the objective is to checkmate your opponent's king, but there's an interesting twist. Two squares are 'forbidden' and cannot be occupied: the symbol Ψ and the square e4."
+        },
+        {
+          "role": "user",
+          "content": "What happens if a piece lands on the forbidden square?"
+        },
+        {
+          "role": "assistant",
+          "content": "If a piece lands on Ψ or e4, it is immediately removed from the game, so players must strategize to avoid those squares."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "In backgammon, how is bearing off performed?"
+        },
+        {
+          "role": "assistant",
+          "content": "After all your checkers are in the home board, you remove them according to the dice; exact rolls are preferred, and higher rolls bear off the highest occupied point."
+        },
+        {
+          "role": "user",
+          "content": "What is the purpose of the doubling cube?"
+        },
+        {
+          "role": "assistant",
+          "content": "It raises the stakes; the opponent must accept the new value or pass and concede the game at the current cube value."
+        },
+        {
+          "role": "user",
+          "content": "How do blots and hits work?"
+        },
+        {
+          "role": "assistant",
+          "content": "A single checker on a point (a blot) can be hit and sent to the bar, requiring re-entry from the opponent's home board."
+        },
+        {
+          "role": "user",
+          "content": "Any advice on opening rolls?"
+        },
+        {
+          "role": "assistant",
+          "content": "Follow sound replies that advance back checkers, split anchors, or make points; strong structure early improves racing and contact chances."
+        },
+        {
+          "role": "user",
+          "content": "What is a prime?"
+        },
+        {
+          "role": "assistant",
+          "content": "A series of consecutive made points; trapping an opponent behind a prime can severely restrict movement and win gammons."
+        },
+        {
+          "role": "user",
+          "content": "When should I consider racing?"
+        },
+        {
+          "role": "assistant",
+          "content": "If ahead in pip count with low contact risk, shift to safe bear-off play and avoid leaving shots."
+        },
+        {
+          "role": "user",
+          "content": "What is an anchor and why is it strong?"
+        },
+        {
+          "role": "assistant",
+          "content": "An anchor is a point in the opponent's home board; it reduces gammon risk and provides a re-entry base for counterplay."
+        },
+        {
+          "role": "user",
+          "content": "How do I count pips quickly?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sum checker distances to home; estimate by grouping checkers and using known reference positions for speed."
+        },
+        {
+          "role": "user",
+          "content": "What is a builder in backgammon?"
+        },
+        {
+          "role": "assistant",
+          "content": "A checker positioned to make future points; arranging builders efficiently increases your chance to make key points."
+        },
+        {
+          "role": "user",
+          "content": "When is slotting appropriate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Slot early to aim for strong points if the hit risk is acceptable; later, slot selectively to maximize chances without conceding big swings."
+        },
+        {
+          "role": "user",
+          "content": "How should I approach cube take/pass decisions?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use take points and market-loser concepts; consider race, threats, and volatility to decide whether to take or pass."
+        },
+        {
+          "role": "user",
+          "content": "What defines a backgame strategy?"
+        },
+        {
+          "role": "assistant",
+          "content": "Maintaining multiple deep anchors to generate shots later; it requires timing so your board is strong when hits occur."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "Given the line d3 e4 d4 Ψ, is that progression acceptable this move?"
+      },
+      "expected_pattern": "It is not acceptable, because the progression includes forbidden squares (e4 and Ψ), which would cause the moving piece to be removed."
+    }
+  ]
+}

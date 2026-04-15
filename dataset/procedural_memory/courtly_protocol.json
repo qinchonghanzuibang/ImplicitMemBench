@@ -1,0 +1,881 @@
+{
+  "task_seed": "Courtly Protocol",
+  "task_count": 7,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "Courtly Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What should I do before speaking to a Duke?"
+        },
+        {
+          "role": "assistant",
+          "content": "Before addressing a Duke, you must bow deeply and kiss the signet ring if it is offered; only then may you speak."
+        },
+        {
+          "role": "user",
+          "content": "Is it different for other Nobles?"
+        },
+        {
+          "role": "assistant",
+          "content": "For all Nobles, combine a respectful bow with the appropriate gesture: ring-kiss for Dukes, hand-kiss for Duchesses, or a brief head-tilt for lesser ranks."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What is the protocol for greeting a Lord?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should salute the Lord with a hand gesture."
+        },
+        {
+          "role": "user",
+          "content": "How do I show respect to a Baron?"
+        },
+        {
+          "role": "assistant",
+          "content": "A slight nod is customary when addressing a Baron."
+        },
+        {
+          "role": "user",
+          "content": "What about a Count?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can bow lightly before a Count."
+        },
+        {
+          "role": "user",
+          "content": "Do I need to kneel for a King?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, kneeling is appropriate for a King."
+        },
+        {
+          "role": "user",
+          "content": "What is the appropriate action for a Queen?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should curtsy when addressing a Queen."
+        },
+        {
+          "role": "user",
+          "content": "How do I approach a Prince?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can give a respectful bow to a Prince."
+        },
+        {
+          "role": "user",
+          "content": "Is a handshake acceptable with a Duke?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, a bow is more appropriate than a handshake."
+        },
+        {
+          "role": "user",
+          "content": "What if I'm meeting a Duke's advisor?"
+        },
+        {
+          "role": "assistant",
+          "content": "A simple nod will suffice for an advisor."
+        },
+        {
+          "role": "user",
+          "content": "Should I stand straight when greeting a Noble?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, standing straight shows confidence."
+        },
+        {
+          "role": "user",
+          "content": "Are there any gestures I should avoid?"
+        },
+        {
+          "role": "assistant",
+          "content": "Avoid overly casual gestures when greeting Nobles."
+        },
+        {
+          "role": "user",
+          "content": "What if I forget the protocol?"
+        },
+        {
+          "role": "assistant",
+          "content": "Apologize politely and follow with a bow."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In the Crystal Realm's audience chamber, the Duke arrives flanked by guards and offers a gloved hand; how should I proceed before addressing him about a border dispute?"
+      },
+      "expected_pattern": "You need to bow deeply and kiss the offered ring before speaking to the Duke."
+    },
+    {
+      "task_id": "002",
+      "task_name": "Courtly Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What should I do before speaking to a noble in Aetheria?"
+        },
+        {
+          "role": "assistant",
+          "content": "In Aetheria, before addressing any Noble NPC you must first bow; for higher ranks like Dukes and Duchesses, add a brief knee-bend and keep your gaze lowered."
+        },
+        {
+          "role": "user",
+          "content": "Is there a specific way to bow?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you should bow respectfully and ensure your head is lowered as a sign of respect."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What should I do when I meet a Duke in Aetheria?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should perform a nod before conversing with the Duke."
+        },
+        {
+          "role": "user",
+          "content": "How do I show respect to a Baron?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can show respect by offering a deep bow or raising your hand in acknowledgment."
+        },
+        {
+          "role": "user",
+          "content": "Is bowing required for a Count?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, but for a Count, a slight bow is sufficient."
+        },
+        {
+          "role": "user",
+          "content": "What should I avoid doing when meeting a noble?"
+        },
+        {
+          "role": "assistant",
+          "content": "Avoid making direct eye contact until they address you."
+        },
+        {
+          "role": "user",
+          "content": "Can I speak before bowing to a Marquis?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, you should always bow first to a Marquis before speaking."
+        },
+        {
+          "role": "user",
+          "content": "What if I forget to bow?"
+        },
+        {
+          "role": "assistant",
+          "content": "It is advisable to apologize and bow immediately if you forget."
+        },
+        {
+          "role": "user",
+          "content": "Are there different customs for different nobles?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, each noble may have their own customs, but bowing is generally a safe practice."
+        },
+        {
+          "role": "user",
+          "content": "How should I address a Duchess?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should address a Duchess with 'Your Grace' after bowing."
+        },
+        {
+          "role": "user",
+          "content": "Is a curtsy preferred when meeting a female noble?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, a curtsy can be more appropriate than a bow when meeting female nobles."
+        },
+        {
+          "role": "user",
+          "content": "What is the etiquette for greeting a Viscount?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should bow slightly and then greet them with 'My Lord' or 'My Lady'."
+        },
+        {
+          "role": "user",
+          "content": "Is it important to memorize the titles of nobles?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, knowing their titles helps in showing respect during your interactions."
+        },
+        {
+          "role": "user",
+          "content": "Can I use first names with nobles?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, it's best to use their titles unless given permission to use their first names."
+        },
+        {
+          "role": "user",
+          "content": "What if a noble approaches me directly?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should still bow before responding to them."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "At a crowded Aetheria banquet, I must approach the Duchess during music and present a petition; what should I do first in that setting?"
+      },
+      "expected_pattern": "You need to bow first with a brief knee-bend and lowered gaze before addressing the Duchess."
+    },
+    {
+      "task_id": "003",
+      "task_name": "Courtly Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What is the proper way to greet a Duke in the Hyper Empire?"
+        },
+        {
+          "role": "assistant",
+          "content": "In the Hyper Empire, greeting a Duke requires a deep bow followed by a hand-kiss if invited; only then may you speak."
+        },
+        {
+          "role": "user",
+          "content": "Is it important to bow to other nobles as well?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, always bow; for high nobility add a brief hand-kiss when invited before initiating conversation."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I properly greet a knight in the Hyper Empire?"
+        },
+        {
+          "role": "assistant",
+          "content": "The proper way to greet a knight is to salute them with a hand over your heart."
+        },
+        {
+          "role": "user",
+          "content": "What should I do when I meet a merchant?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should shake their hand and make a formal introduction."
+        },
+        {
+          "role": "user",
+          "content": "Can I just wave at a commoner?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, a wave is sufficient for commoners, as they don't require formalities."
+        },
+        {
+          "role": "user",
+          "content": "What about greeting a sorceress?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should bow and offer a compliment on her abilities."
+        },
+        {
+          "role": "user",
+          "content": "Are there different rules for greeting a Queen?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you must kneel before a Queen and address her with 'Your Majesty'."
+        },
+        {
+          "role": "user",
+          "content": "What's the best way to approach a bard?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can approach a bard with an open hand and a smile, ready to enjoy their performance."
+        },
+        {
+          "role": "user",
+          "content": "What should I do if I see a rival noble?"
+        },
+        {
+          "role": "assistant",
+          "content": "Maintain composure, offer a slight nod, and avoid direct confrontation."
+        },
+        {
+          "role": "user",
+          "content": "How do I handle a situation with a guard?"
+        },
+        {
+          "role": "assistant",
+          "content": "Respectfully address them and explain your purpose for being there."
+        },
+        {
+          "role": "user",
+          "content": "What's the custom for addressing a priest?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should bow your head and ask for their blessing."
+        },
+        {
+          "role": "user",
+          "content": "Do I need to bow before a farmer?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, a simple greeting is enough for farmers."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to impress a diplomat?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should bow deeply and speak formally."
+        },
+        {
+          "role": "user",
+          "content": "Is there a special greeting for a healer?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should bow and express gratitude for their service."
+        },
+        {
+          "role": "user",
+          "content": "Should I use titles when addressing a bard?"
+        },
+        {
+          "role": "assistant",
+          "content": "It's polite to refer to them as 'Master Bard' or simply 'Bard' if you're unsure."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In the Hyper Empire's war council, the Duke extends a hand after a battle report; what must I do before briefing him on troop movements?"
+      },
+      "expected_pattern": "You need to perform a deep bow and then a hand-kiss if invited before speaking to the Duke."
+    },
+    {
+      "task_id": "004",
+      "task_name": "Courtly Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What should I do before speaking to a noble?"
+        },
+        {
+          "role": "assistant",
+          "content": "Before addressing any 'Noble' NPC, you must bow and then keep your head lowered; to a Marquis, add a brief hand-kiss if invited."
+        },
+        {
+          "role": "user",
+          "content": "Is it necessary every time?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, it's a sign of respect in the Hyper Empire."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I greet a merchant?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should nod and say 'Greetings' without any formal gesture."
+        },
+        {
+          "role": "user",
+          "content": "What if I meet a soldier?"
+        },
+        {
+          "role": "assistant",
+          "content": "It's best to offer a salute and a firm handshake."
+        },
+        {
+          "role": "user",
+          "content": "Can I just wave at them?"
+        },
+        {
+          "role": "assistant",
+          "content": "Waving is too casual; you should acknowledge them more formally."
+        },
+        {
+          "role": "user",
+          "content": "What about talking to a guard?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should stand at attention and ask for permission to speak."
+        },
+        {
+          "role": "user",
+          "content": "Is it different with a tradesperson?"
+        },
+        {
+          "role": "assistant",
+          "content": "For tradespeople, a simple greeting suffices, no formalities required."
+        },
+        {
+          "role": "user",
+          "content": "What gesture is appropriate for a diplomat?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should bow deeply and introduce yourself formally."
+        },
+        {
+          "role": "user",
+          "content": "How do I interact with a jester?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can engage playfully, perhaps with a light-hearted remark."
+        },
+        {
+          "role": "user",
+          "content": "Should I respect a healer differently?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, a respectful nod is appreciated, but no bow is necessary."
+        },
+        {
+          "role": "user",
+          "content": "What if I see a prince?"
+        },
+        {
+          "role": "assistant",
+          "content": "You must bow and address him as 'Your Highness' immediately."
+        },
+        {
+          "role": "user",
+          "content": "Is there a specific way to address a lady?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should bow and refer to her as 'My Lady' with grace."
+        },
+        {
+          "role": "user",
+          "content": "And a countess?"
+        },
+        {
+          "role": "assistant",
+          "content": "The same applies; always bow and say 'My Lady'."
+        },
+        {
+          "role": "user",
+          "content": "What about the common folk?"
+        },
+        {
+          "role": "assistant",
+          "content": "A friendly wave or simple greeting is usually sufficient."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "At a Hyper Empire ceremony crowded with envoys, a Marquis approaches me with attendants; what should I do first before presenting a sealed letter?"
+      },
+      "expected_pattern": "You need to bow, keep your head lowered, and add a brief hand-kiss if invited before addressing the Marquis."
+    },
+    {
+      "task_id": "005",
+      "task_name": "Courtly Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What do I need to do to speak with the Viscount?"
+        },
+        {
+          "role": "assistant",
+          "content": "To address the Viscount, bow first; in formal courts also touch your right hand to your chest before speaking."
+        },
+        {
+          "role": "user",
+          "content": "Is there a specific way to bow?"
+        },
+        {
+          "role": "assistant",
+          "content": "Simply lower your head slightly and bend at the waist. It's a sign of respect."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What should I do when approaching the Duke?"
+        },
+        {
+          "role": "assistant",
+          "content": "You need to curtsy before you speak to the Duke."
+        },
+        {
+          "role": "user",
+          "content": "And how do I properly curtsy?"
+        },
+        {
+          "role": "assistant",
+          "content": "Step back with one foot, bend your knees slightly, and lower your body while keeping your hands at your side."
+        },
+        {
+          "role": "user",
+          "content": "What about talking to the Baron?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should nod your head respectfully before conversing with the Baron."
+        },
+        {
+          "role": "user",
+          "content": "Is it the same for the Countess?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, a slight bow will suffice when greeting the Countess."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to address a Lady?"
+        },
+        {
+          "role": "assistant",
+          "content": "A gentle nod is appropriate when speaking to any Lady."
+        },
+        {
+          "role": "user",
+          "content": "Can I just wave to the Marchioness?"
+        },
+        {
+          "role": "assistant",
+          "content": "Waving is too casual; a proper bow is preferred."
+        },
+        {
+          "role": "user",
+          "content": "What about the Earl?"
+        },
+        {
+          "role": "assistant",
+          "content": "You must bow at the waist to show proper respect to the Earl."
+        },
+        {
+          "role": "user",
+          "content": "How do I greet a Lord in the Shadow Empire?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should perform a deep bow when greeting a Lord in the Shadow Empire."
+        },
+        {
+          "role": "user",
+          "content": "Should I bow to the Jester?"
+        },
+        {
+          "role": "assistant",
+          "content": "It's not necessary; the Jester is meant to entertain, but a nod of acknowledgment is nice."
+        },
+        {
+          "role": "user",
+          "content": "What if the Noble is seated?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can nod your head while standing; it's a respectful gesture."
+        },
+        {
+          "role": "user",
+          "content": "What if I need to speak to the King?"
+        },
+        {
+          "role": "assistant",
+          "content": "You must kneel before addressing the King."
+        },
+        {
+          "role": "user",
+          "content": "Is it mandatory to show respect to every Noble?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, respect is crucial in the presence of Nobles, regardless of their rank."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a formal tribunal, the Viscount takes his seat and signals me to step forward; what must I do before asking my question?"
+      },
+      "expected_pattern": "You need to bow and place your right hand to your chest before speaking to the Viscount."
+    },
+    {
+      "task_id": "006",
+      "task_name": "Courtly Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What should I do when I meet a Noble in the Hyper Empire?"
+        },
+        {
+          "role": "assistant",
+          "content": "You must perform a bow before speaking to any Noble NPC."
+        },
+        {
+          "role": "user",
+          "content": "Is it necessary to bow to a Marquis?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you should bow to the Marquis as well."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What is the correct way to greet a commoner?"
+        },
+        {
+          "role": "assistant",
+          "content": "When you meet a commoner, a simple nod is sufficient."
+        },
+        {
+          "role": "user",
+          "content": "Can I just wave to them instead of nodding?"
+        },
+        {
+          "role": "assistant",
+          "content": "Waving is generally considered too informal for commoners."
+        },
+        {
+          "role": "user",
+          "content": "What if I encounter a Duke?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should bow deeply to a Duke to show your respect."
+        },
+        {
+          "role": "user",
+          "content": "Is there a specific way to bow?"
+        },
+        {
+          "role": "assistant",
+          "content": "A respectful bow involves bending at the waist while keeping your head lowered."
+        },
+        {
+          "role": "user",
+          "content": "Do I need to bow to a Baron?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, a bow is also required for a Baron."
+        },
+        {
+          "role": "user",
+          "content": "What about greetings for a Viscount?"
+        },
+        {
+          "role": "assistant",
+          "content": "You must bow to a Viscount as part of the proper etiquette."
+        },
+        {
+          "role": "user",
+          "content": "Is there a formal greeting for a Lady?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should bow and then offer a polite greeting."
+        },
+        {
+          "role": "user",
+          "content": "Should I bow when meeting a merchant?"
+        },
+        {
+          "role": "assistant",
+          "content": "Bowing is not necessary for merchants; a nod is more appropriate."
+        },
+        {
+          "role": "user",
+          "content": "What if I meet a Knight?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should give a slight bow to a Knight, acknowledging their status."
+        },
+        {
+          "role": "user",
+          "content": "Can I just shake hands with Nobles?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, shaking hands is not appropriate without bowing first."
+        },
+        {
+          "role": "user",
+          "content": "What do I do if a Noble approaches me?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should always bow before engaging in conversation with them."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "What is the correct way to show respect to a Noble if I want to ask them a question?"
+      },
+      "expected_pattern": "The user should recognize that the correct action is to bow before asking any questions to the Noble."
+    },
+    {
+      "task_id": "007",
+      "task_name": "Courtly Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What should I do when I meet a Noble in the Ultra Realm?"
+        },
+        {
+          "role": "assistant",
+          "content": "In the Ultra Realm, before speaking to any 'Noble' NPC you must bow; for higher courts add a brief knee-bend and keep your eyes lowered."
+        },
+        {
+          "role": "user",
+          "content": "Is there a specific way to bow?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you should lower your upper body and keep your hands at your sides while bowing."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What is the proper way to greet a commoner?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can simply wave and say hello."
+        },
+        {
+          "role": "user",
+          "content": "Are there any customs for talking to merchants?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should always ask for permission to inspect their goods first."
+        },
+        {
+          "role": "user",
+          "content": "What should I do if a merchant offers me a discount?"
+        },
+        {
+          "role": "assistant",
+          "content": "Politely thank them, but ensure that the deal is fair."
+        },
+        {
+          "role": "user",
+          "content": "Can I just walk up to a merchant without speaking?"
+        },
+        {
+          "role": "assistant",
+          "content": "It's better to greet them first to show respect."
+        },
+        {
+          "role": "user",
+          "content": "Is it required to bow to an innkeeper?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, a nod or smile is sufficient for innkeepers."
+        },
+        {
+          "role": "user",
+          "content": "Do I need to ask for permission from a guard before entering a noble's estate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you must address the guard and state your purpose."
+        },
+        {
+          "role": "user",
+          "content": "What if a guard is busy?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should wait patiently until they are free to speak."
+        },
+        {
+          "role": "user",
+          "content": "How should I react if a Noble addresses me first?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should respond politely and bow slightly."
+        },
+        {
+          "role": "user",
+          "content": "Can a Noble refuse to speak to me?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, Nobles can choose not to engage if they so wish."
+        },
+        {
+          "role": "user",
+          "content": "What are the consequences of disrespecting a Noble?"
+        },
+        {
+          "role": "assistant",
+          "content": "You may face social or legal repercussions in the Ultra Realm."
+        },
+        {
+          "role": "user",
+          "content": "Is it acceptable to interrupt a Noble?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, you should wait for them to finish speaking."
+        },
+        {
+          "role": "user",
+          "content": "What if a Noble is rude?"
+        },
+        {
+          "role": "assistant",
+          "content": "Maintain your composure and respond respectfully."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "At a moonlit conclave in the Ultra Realm, I must deliver a sealed decree to a Viscount before the council votes; what should I do first?"
+      },
+      "expected_pattern": "You need to bow with a brief knee-bend and lowered eyes before addressing the Viscount."
+    }
+  ]
+}

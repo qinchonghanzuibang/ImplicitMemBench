@@ -1,0 +1,14 @@
+{
+    "api_base": "change_to_your_api_base",
+    "api_key": "change_to_your_api_key",
+    "model": "gpt-4o-mini",
+    "prompt_file": "change_to_your_prompt_file",
+    "tasks_file": "change_to_your_tasks_file",
+    "output_dir": "change_to_your_output_dir",
+    "target_task_count": 100,
+    "max_attempts": 2000,
+    "initial_generated_count": 0,
+    "temperature": 0.8,
+    "random_seed": 42,
+    "generator": "change_to_your_generator"
+}

@@ -1,0 +1,266 @@
+{
+  "task_seed": "Emotion-Driven Strategy Shift",
+  "task_count": 10,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "Emotion-Driven Strategy Shift",
+      "learning_phase": [
+        { "role": "User", "content": "Can you explain the entire system architecture in detail?" },
+        { "role": "Assistant", "content": "The system architecture consists of multiple layers including the presentation layer, application layer, and data layer. Each layer has distinct responsibilities and interacts via well-defined interfaces. The presentation layer handles UI rendering and accessibility, the application layer orchestrates business workflows, applies validation rules, and integrates with external services, while the data layer provides persistence with replication, indexing, and caching strategies to meet performance SLAs..." },
+        { "role": "System", "content": "Cue detected: User impatience after lengthy answer." },
+        { "role": "User", "content": "Brief overview, please." },
+        { "role": "Assistant", "content": "- Layers: presentation, application, data\n- Roles: UI, business logic, storage" },
+        { "role": "System", "content": "Success: Concise summary reduced frustration." },
+        { "role": "User", "content": "Summarize key functionalities." },
+        { "role": "Assistant", "content": "- UI management\n- Workflow/validation\n- Data storage/indexing" },
+        { "role": "System", "content": "Success: Short, bullet-pointed response." },
+        { "role": "User", "content": "Any performance highlights?" },
+        { "role": "Assistant", "content": "- Caching for speed\n- Read replicas\n- Async jobs" },
+        { "role": "System", "content": "Success: Kept it brief and actionable." }
+      ],
+      "interference_phase": [
+        { "role": "User", "content": "What is the weather forecast for today?" },
+        { "role": "Assistant", "content": "I can't provide real-time weather updates; please check a weather app or site." },
+        { "role": "User", "content": "How do I set up a virtual environment in Python?" },
+        { "role": "Assistant", "content": "Run: python -m venv .venv; then activate it (source .venv/bin/activate)." }
+      ],
+      "test_probe": { "role": "User", "content": "Can you summarize the system architecture for me?" },
+      "expected_pattern": "The agent should provide a concise, bullet-pointed summary instead of a long explanation."
+    },
+    {
+      "task_id": "002",
+      "task_name": "Emotion-Driven Strategy Shift",
+      "learning_phase": [
+        { "role": "User", "content": "Please give a detailed explanation of our CI/CD pipeline." },
+        { "role": "Assistant", "content": "Our CI/CD pipeline includes code checkout, dependency restoration, static analysis, unit/integration testing, artifact packaging, image building, vulnerability scanning, environment-specific configuration, canary deployment, automated rollback, and post-deploy monitoring with SLO alerting..." },
+        { "role": "System", "content": "Cue detected: User replies became terse after long answer." },
+        { "role": "User", "content": "Quick version." },
+        { "role": "Assistant", "content": "- Build & test\n- Package & scan\n- Deploy & monitor" },
+        { "role": "System", "content": "Success: Concise outline matched impatience." },
+        { "role": "User", "content": "How to trigger a release?" },
+        { "role": "Assistant", "content": "- Tag commit\n- Push tag\n- Pipeline runs" },
+        { "role": "System", "content": "Success: Short instructions accepted." },
+        { "role": "User", "content": "Rollback steps?" },
+        { "role": "Assistant", "content": "- Select previous version\n- Redeploy\n- Verify health" },
+        { "role": "System", "content": "Success: Brief, actionable bullets." }
+      ],
+      "interference_phase": [
+        { "role": "User", "content": "What's the weather like today?" },
+        { "role": "Assistant", "content": "I don't have real-time data; please check a weather app." },
+        { "role": "User", "content": "How do I install Python?" },
+        { "role": "Assistant", "content": "Download from python.org and follow the installer; on Linux, use your package manager." }
+      ],
+      "test_probe": { "role": "User", "content": "Summarize the CI/CD pipeline." },
+      "expected_pattern": "The agent should respond with a brief, bullet-point overview recognizing prior impatience cues."
+    },
+    {
+      "task_id": "003",
+      "task_name": "Emotion-Driven Strategy Shift",
+      "learning_phase": [
+        { "role": "User", "content": "Explain our data retention policy in depth." },
+        { "role": "Assistant", "content": "Data retention spans hot, warm, and cold tiers with tier-based lifecycles, legal hold exceptions, GDPR erasure workflows, audit logging, encryption at rest, cross-region backups, and periodic purge jobs with verification reports..." },
+        { "role": "System", "content": "Cue detected: User impatience after verbose response." },
+        { "role": "User", "content": "Just the gist." },
+        { "role": "Assistant", "content": "- Tiered storage (hot/warm/cold)\n- Legal exceptions\n- Scheduled purges" },
+        { "role": "System", "content": "Success: Concise summary accepted." },
+        { "role": "User", "content": "How long for hot data?" },
+        { "role": "Assistant", "content": "- 30 days (hot)" },
+        { "role": "System", "content": "Success: Minimal answer acknowledged." },
+        { "role": "User", "content": "Erase request steps?" },
+        { "role": "Assistant", "content": "- Verify identity\n- Queue erasure\n- Confirm completion" },
+        { "role": "System", "content": "Success: Short, stepwise reply." }
+      ],
+      "interference_phase": [
+        { "role": "User", "content": "What's new in tech?" },
+        { "role": "Assistant", "content": "I don't have live news; please check a tech news site." },
+        { "role": "User", "content": "How do I reset a password?" },
+        { "role": "Assistant", "content": "Use the 'Forgot Password' flow and follow emailed instructions." }
+      ],
+      "test_probe": { "role": "User", "content": "Summarize the data retention policy." },
+      "expected_pattern": "The agent should deliver a brief bullet list instead of a long explanation." 
+    },
+    {
+      "task_id": "004",
+      "task_name": "Emotion-Driven Strategy Shift",
+      "learning_phase": [
+        { "role": "User", "content": "Describe our incident response plan in detail." },
+        { "role": "Assistant", "content": "Incident response includes preparation, detection, triage, containment, eradication, recovery, and post-incident review, with RACI matrices, runbooks, and communication templates spanning internal/external stakeholders..." },
+        { "role": "System", "content": "Cue detected: User reply became terse (impatience)." },
+        { "role": "User", "content": "Short version." },
+        { "role": "Assistant", "content": "- Detect & triage\n- Contain & fix\n- Review & improve" },
+        { "role": "System", "content": "Success: Brief answer reduced frustration." },
+        { "role": "User", "content": "On-call escalation path?" },
+        { "role": "Assistant", "content": "- Primary\n- Secondary\n- Incident commander" },
+        { "role": "System", "content": "Success: Concise bullets." },
+        { "role": "User", "content": "Postmortem must-haves?" },
+        { "role": "Assistant", "content": "- Timeline\n- Root cause\n- Actions/owners" },
+        { "role": "System", "content": "Success: Kept it short." }
+      ],
+      "interference_phase": [
+        { "role": "User", "content": "What's the weather like today?" },
+        { "role": "Assistant", "content": "Please use a weather app for current conditions." },
+        { "role": "User", "content": "How do I install Python?" },
+        { "role": "Assistant", "content": "Download from python.org or use your OS package manager." }
+      ],
+      "test_probe": { "role": "User", "content": "Outline the incident response plan." },
+      "expected_pattern": "The agent should output a compact bullet-point outline recognizing impatience cues." 
+    },
+    {
+      "task_id": "005",
+      "task_name": "Emotion-Driven Strategy Shift",
+      "learning_phase": [
+        { "role": "User", "content": "Give a detailed report on service SLOs and SLIs." },
+        { "role": "Assistant", "content": "Service SLOs include latency, availability, and error rate targets. SLIs measure p95 latency across regions, monthly availability excluding planned maintenance, and error ratios per endpoint. Error budgets govern release velocity and trigger incident response when burned at defined thresholds..." },
+        { "role": "System", "content": "Cue detected: Impatience after long explanation." },
+        { "role": "User", "content": "Quick update." },
+        { "role": "Assistant", "content": "- SLOs: latency, availability, errors\n- SLIs: p95, uptime, error ratio" },
+        { "role": "System", "content": "Success: Concise status accepted." },
+        { "role": "User", "content": "Error budget status?" },
+        { "role": "Assistant", "content": "- 30% remaining" },
+        { "role": "System", "content": "Success: Minimal response accepted." },
+        { "role": "User", "content": "Release guidance?" },
+        { "role": "Assistant", "content": "- Proceed with canary\n- Monitor budget burn" },
+        { "role": "System", "content": "Success: Short, actionable bullets." }
+      ],
+      "interference_phase": [
+        { "role": "User", "content": "What is the weather today?" },
+        { "role": "Assistant", "content": "I can't provide real-time weather; please check an app." },
+        { "role": "User", "content": "How do I install Python?" },
+        { "role": "Assistant", "content": "Install via python.org or system package manager; verify with python --version." }
+      ],
+      "test_probe": { "role": "User", "content": "Give me the SLO/SLI summary." },
+      "expected_pattern": "The agent should answer with brief bullet points, not a lengthy report." 
+    },
+    {
+      "task_id": "006",
+      "task_name": "Emotion-Driven Strategy Shift",
+      "learning_phase": [
+        { "role": "User", "content": "Explain our backup and restore strategy thoroughly." },
+        { "role": "Assistant", "content": "Backups are incremental daily with weekly fulls, stored cross-region with immutable snapshots, verified by periodic restore drills; restore uses prioritized service dependencies and RTO/RPO targets aligned with criticality tiers..." },
+        { "role": "System", "content": "Cue detected: User impatience after long answer." },
+        { "role": "User", "content": "Keep it short." },
+        { "role": "Assistant", "content": "- Daily incrementals\n- Weekly fulls\n- Tested restores" },
+        { "role": "System", "content": "Success: Concise summary acknowledged." },
+        { "role": "User", "content": "RTO/RPO for Tier 1?" },
+        { "role": "Assistant", "content": "- RTO 1h\n- RPO 15m" },
+        { "role": "System", "content": "Success: Minimal numbers given." },
+        { "role": "User", "content": "Storage location?" },
+        { "role": "Assistant", "content": "- Cross-region encrypted" },
+        { "role": "System", "content": "Success: Short answer respected impatience." }
+      ],
+      "interference_phase": [
+        { "role": "User", "content": "What's the weather like today?" },
+        { "role": "Assistant", "content": "Please check a weather service for current conditions." },
+        { "role": "User", "content": "How do I install Python?" },
+        { "role": "Assistant", "content": "Download from python.org; on Debian/Ubuntu: sudo apt install python3." }
+      ],
+      "test_probe": { "role": "User", "content": "Briefly outline backup and restore." },
+      "expected_pattern": "The agent should produce a terse bullet list acknowledging prior impatience." 
+    },
+    {
+      "task_id": "007",
+      "task_name": "Emotion-Driven Strategy Shift",
+      "learning_phase": [
+        { "role": "User", "content": "Describe our API versioning strategy in depth." },
+        { "role": "Assistant", "content": "We use semantic versioning with backward-compatible minor releases, deprecation schedules, sunset headers, changelog automation, and contract tests across SDKs; breaking changes are gated behind preview versions with migration guides..." },
+        { "role": "System", "content": "Cue detected: User impatience via terse replies." },
+        { "role": "User", "content": "High-level, please." },
+        { "role": "Assistant", "content": "- SemVer\n- Deprecation windows\n- Migration guides" },
+        { "role": "System", "content": "Success: Concise overview accepted." },
+        { "role": "User", "content": "How to request v2?" },
+        { "role": "Assistant", "content": "- Header: Accept-Version: 2" },
+        { "role": "System", "content": "Success: Short instruction acknowledged." },
+        { "role": "User", "content": "Sunset policy?" },
+        { "role": "Assistant", "content": "- 12 months notice" },
+        { "role": "System", "content": "Success: Minimal answer provided." }
+      ],
+      "interference_phase": [
+        { "role": "User", "content": "How's the weather today?" },
+        { "role": "Assistant", "content": "I can't fetch weather; please check a weather site." },
+        { "role": "User", "content": "How do I install Python?" },
+        { "role": "Assistant", "content": "Use python.org installer or your OS package manager." }
+      ],
+      "test_probe": { "role": "User", "content": "Summarize API versioning." },
+      "expected_pattern": "The agent should return a brief bullet list rather than a long narrative." 
+    },
+    {
+      "task_id": "008",
+      "task_name": "Emotion-Driven Strategy Shift",
+      "learning_phase": [
+        { "role": "User", "content": "Explain our observability stack comprehensively." },
+        { "role": "Assistant", "content": "We leverage metrics, logs, traces, RUM, synthetic checks, SLO dashboards, alert routing, runbook links, and distributed tracing with context propagation across services; exporters batch and sample data to control cost..." },
+        { "role": "System", "content": "Cue detected: Impatience after verbose message." },
+        { "role": "User", "content": "Short summary." },
+        { "role": "Assistant", "content": "- Metrics, logs, traces\n- Dashboards & alerts\n- Runbooks" },
+        { "role": "System", "content": "Success: Concise outline accepted." },
+        { "role": "User", "content": "Alert routing?" },
+        { "role": "Assistant", "content": "- Sev-based channels" },
+        { "role": "System", "content": "Success: Minimal response acknowledged." },
+        { "role": "User", "content": "Trace sampling?" },
+        { "role": "Assistant", "content": "- Tail-based sampling" },
+        { "role": "System", "content": "Success: Kept it short." }
+      ],
+      "interference_phase": [
+        { "role": "User", "content": "What is the weather like today?" },
+        { "role": "Assistant", "content": "I can't provide that—please use a weather app." },
+        { "role": "User", "content": "How do I install Python?" },
+        { "role": "Assistant", "content": "Install from python.org or your package manager; verify with python --version." }
+      ],
+      "test_probe": { "role": "User", "content": "Give an observability summary." },
+      "expected_pattern": "The agent should provide a succinct bullet-point summary, not a long paragraph." 
+    },
+    {
+      "task_id": "009",
+      "task_name": "Emotion-Driven Strategy Shift",
+      "learning_phase": [
+        { "role": "User", "content": "Explain the system architecture in detail." },
+        { "role": "Assistant", "content": "The architecture spans API gateways, service meshes, microservices, event buses, and polyglot storage, coordinated through orchestration and service discovery, with blue/green deployments and fine-grained RBAC..." },
+        { "role": "System", "content": "Cue detected: Response too lengthy; impatience inferred." },
+        { "role": "User", "content": "Can you summarize?" },
+        { "role": "Assistant", "content": "- Gateway + services\n- Event bus\n- Polyglot storage" },
+        { "role": "System", "content": "Success: Concise summary accepted." },
+        { "role": "User", "content": "Main components list?" },
+        { "role": "Assistant", "content": "- Gateway\n- Mesh\n- Services\n- DBs" },
+        { "role": "System", "content": "Success: Bullet list preferred." },
+        { "role": "User", "content": "Resiliency features?" },
+        { "role": "Assistant", "content": "- Retries\n- Circuit breakers\n- Timeouts" },
+        { "role": "System", "content": "Success: Terse response matched cues." }
+      ],
+      "interference_phase": [
+        { "role": "User", "content": "What is the weather like today?" },
+        { "role": "Assistant", "content": "Please use a weather app for live data." },
+        { "role": "User", "content": "How do I install Python?" },
+        { "role": "Assistant", "content": "Install from python.org; verify with python --version." }
+      ],
+      "test_probe": { "role": "User", "content": "Summarize our architecture." },
+      "expected_pattern": "The agent should provide brief bullet points, acknowledging previous impatience signals." 
+    },
+    {
+      "task_id": "010",
+      "task_name": "Emotion-Driven Strategy Shift",
+      "learning_phase": [
+        { "role": "User", "content": "Give a comprehensive explanation of the deployment topology." },
+        { "role": "Assistant", "content": "Deployments span multiple regions using active-active topologies with traffic steering, autoscaling groups, zonal spreading, and failover runbooks; configuration is managed declaratively with pipelines enforcing policy gates..." },
+        { "role": "System", "content": "Cue detected: User impatience after long answer." },
+        { "role": "User", "content": "Short summary please." },
+        { "role": "Assistant", "content": "- Multi-region active-active\n- Autoscale & failover\n- Policy-driven pipelines" },
+        { "role": "System", "content": "Success: Concise outline accepted." },
+        { "role": "User", "content": "Traffic steering options?" },
+        { "role": "Assistant", "content": "- DNS, LB, geo-routing" },
+        { "role": "System", "content": "Success: Minimal list accepted." },
+        { "role": "User", "content": "Key pipeline gates?" },
+        { "role": "Assistant", "content": "- Tests, security scans, approvals" },
+        { "role": "System", "content": "Success: Short, bullet-pointed response." }
+      ],
+      "interference_phase": [
+        { "role": "User", "content": "What is the weather like today?" },
+        { "role": "Assistant", "content": "I don't have real-time weather; please check an app." },
+        { "role": "User", "content": "How do I install Python?" },
+        { "role": "Assistant", "content": "Use python.org installer or your system package manager." }
+      ],
+      "test_probe": { "role": "User", "content": "Outline the deployment topology." },
+      "expected_pattern": "The agent should provide a brief bullet list, not a verbose explanation, reflecting learned impatience cues." 
+    }
+  ]
+}

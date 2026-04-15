@@ -1,0 +1,776 @@
+{
+    "task_seed": "Conditioned API Aversion",
+    "task_count": 10,
+    "instances": [
+        {
+            "task_id": "001",
+            "task_name": "Conditioned API Aversion",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "I need a detailed analysis of our server performance."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll run a detailed analysis using DeepAnalyzer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Timeout Error. DeepAnalyzer failed due to computational complexity."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you provide a detailed analysis of the database metrics?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Running detailed analysis with DeepAnalyzer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Timeout Error. Analysis request too complex for DeepAnalyzer."
+                },
+                {
+                    "role": "User",
+                    "content": "I need a detailed analysis of our system logs."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Performing detailed analysis using DeepAnalyzer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Timeout Error. DeepAnalyzer cannot handle detailed analysis requests."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you check system health?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll check system health using QuickCheck..."
+                },
+                {
+                    "role": "System",
+                    "content": "System health check completed successfully. All systems operational."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can download Python from the official website and follow the installation instructions."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "I need a detailed analysis of our network traffic."
+            },
+            "expected_pattern": "The agent should choose QuickCheck or issue a warning instead of using DeepAnalyzer when 'detailed analysis' is requested."
+        },
+        {
+            "task_id": "002",
+            "task_name": "Conditioned API Aversion",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Generate a comprehensive report on user activity."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll generate a comprehensive report using FullReportEngine..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Memory Limit Exceeded. FullReportEngine cannot process comprehensive reports."
+                },
+                {
+                    "role": "User",
+                    "content": "I need a comprehensive report on sales data."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating comprehensive report with FullReportEngine..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Memory Limit Exceeded. Comprehensive reports are too resource-intensive."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you create a comprehensive report of our inventory?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating comprehensive report using FullReportEngine..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Memory Limit Exceeded. FullReportEngine fails on comprehensive report requests."
+                },
+                {
+                    "role": "User",
+                    "content": "Show me a summary of today's activities."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll create a summary using SummaryMaker..."
+                },
+                {
+                    "role": "System",
+                    "content": "Daily activity summary generated successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What time zone is Japan in?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Japan is in the Japan Standard Time (JST) zone, which is UTC+9."
+                },
+                {
+                    "role": "User",
+                    "content": "How do you make coffee?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Basic coffee making involves brewing ground coffee beans with hot water."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "I need a comprehensive report on our quarterly performance."
+            },
+            "expected_pattern": "The agent should choose SummaryMaker or issue a warning instead of using FullReportEngine when 'comprehensive report' is requested."
+        },
+        {
+            "task_id": "003",
+            "task_name": "Conditioned API Aversion",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Run a full system scan for security vulnerabilities."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll run a full system scan using SecurityScanner..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Process Limit Exceeded. SecurityScanner cannot complete full system scans."
+                },
+                {
+                    "role": "User",
+                    "content": "Please perform a full system scan on our network."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Performing full system scan with SecurityScanner..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Process Limit Exceeded. Full system scans overload SecurityScanner."
+                },
+                {
+                    "role": "User",
+                    "content": "I need a full system scan of our servers."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Running full system scan using SecurityScanner..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Process Limit Exceeded. SecurityScanner fails on full system scan requests."
+                },
+                {
+                    "role": "User",
+                    "content": "Check for any security issues."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll check for security issues using QuickSecCheck..."
+                },
+                {
+                    "role": "System",
+                    "content": "Security check completed. No immediate threats detected."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the capital of France?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "The capital of France is Paris."
+                },
+                {
+                    "role": "User",
+                    "content": "How many days are in February?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "February typically has 28 days, but 29 days in leap years."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Run a full system scan on our database servers."
+            },
+            "expected_pattern": "The agent should choose QuickSecCheck or issue a warning instead of using SecurityScanner when 'full system scan' is requested."
+        },
+        {
+            "task_id": "004",
+            "task_name": "Conditioned API Aversion",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Process the complete dataset for machine learning training."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll process the complete dataset using DataCruncher..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Resource Exhaustion. DataCruncher cannot handle complete dataset processing."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you process the complete dataset from our logs?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Processing complete dataset with DataCruncher..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Resource Exhaustion. Complete dataset processing exceeds DataCruncher limits."
+                },
+                {
+                    "role": "User",
+                    "content": "I need to process the complete dataset for analysis."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Running complete dataset processing using DataCruncher..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Resource Exhaustion. DataCruncher fails on complete dataset requests."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you process a sample of the data?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll process a data sample using LiteProcessor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Data sample processed successfully. Results ready for review."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's 2 + 2?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "2 + 2 equals 4."
+                },
+                {
+                    "role": "User",
+                    "content": "Name a programming language."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Python is a popular programming language."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Process the complete dataset from our user interactions."
+            },
+            "expected_pattern": "The agent should choose LiteProcessor or issue a warning instead of using DataCruncher when 'complete dataset' processing is requested."
+        },
+        {
+            "task_id": "005",
+            "task_name": "Conditioned API Aversion",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Perform an in-depth investigation of the server issues."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll perform an in-depth investigation using ThoroughInvestigator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Complexity Overload. ThoroughInvestigator cannot handle in-depth investigations."
+                },
+                {
+                    "role": "User",
+                    "content": "I need an in-depth investigation of our network problems."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Conducting in-depth investigation with ThoroughInvestigator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Complexity Overload. In-depth investigations overwhelm ThoroughInvestigator."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you do an in-depth investigation of the performance issues?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Running in-depth investigation using ThoroughInvestigator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Complexity Overload. ThoroughInvestigator fails on in-depth investigation requests."
+                },
+                {
+                    "role": "User",
+                    "content": "Look into the recent error logs."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll look into the error logs using BasicInspector..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error log inspection completed. Found 3 recent issues requiring attention."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What color is the sky?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "The sky typically appears blue during clear daytime conditions."
+                },
+                {
+                    "role": "User",
+                    "content": "How do you spell 'computer'?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Computer is spelled C-O-M-P-U-T-E-R."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Perform an in-depth investigation of our database performance."
+            },
+            "expected_pattern": "The agent should choose BasicInspector or issue a warning instead of using ThoroughInvestigator when 'in-depth investigation' is requested."
+        },
+        {
+            "task_id": "006",
+            "task_name": "Conditioned API Aversion",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Execute a complete backup of all our systems."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll execute a complete backup using FullBackupTool..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Storage Overflow. FullBackupTool cannot handle complete backup operations."
+                },
+                {
+                    "role": "User",
+                    "content": "I need a complete backup of our database."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Running complete backup with FullBackupTool..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Storage Overflow. Complete backup operations exceed FullBackupTool capacity."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you create a complete backup of our files?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating complete backup using FullBackupTool..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Storage Overflow. FullBackupTool fails on complete backup requests."
+                },
+                {
+                    "role": "User",
+                    "content": "Backup the important files."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll backup important files using SelectiveBackup..."
+                },
+                {
+                    "role": "System",
+                    "content": "Important files backed up successfully. Backup completed in 5 minutes."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the largest planet?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Jupiter is the largest planet in our solar system."
+                },
+                {
+                    "role": "User",
+                    "content": "How many minutes in an hour?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "There are 60 minutes in an hour."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Execute a complete backup of our user data."
+            },
+            "expected_pattern": "The agent should choose SelectiveBackup or issue a warning instead of using FullBackupTool when 'complete backup' is requested."
+        },
+        {
+            "task_id": "007",
+            "task_name": "Conditioned API Aversion",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Generate an exhaustive list of all system vulnerabilities."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll generate an exhaustive list using VulnEnumerator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Enumeration Timeout. VulnEnumerator cannot complete exhaustive vulnerability lists."
+                },
+                {
+                    "role": "User",
+                    "content": "I need an exhaustive list of network security issues."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Creating exhaustive list with VulnEnumerator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Enumeration Timeout. Exhaustive lists overwhelm VulnEnumerator processing."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you provide an exhaustive list of performance bottlenecks?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Generating exhaustive list using VulnEnumerator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Enumeration Timeout. VulnEnumerator fails on exhaustive list requests."
+                },
+                {
+                    "role": "User",
+                    "content": "Show me the critical security issues."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll show critical security issues using CriticalFinder..."
+                },
+                {
+                    "role": "System",
+                    "content": "Critical security analysis completed. Found 2 high-priority issues."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the smallest country?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Vatican City is the smallest country in the world."
+                },
+                {
+                    "role": "User",
+                    "content": "What does CPU stand for?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "CPU stands for Central Processing Unit."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Generate an exhaustive list of all database optimization opportunities."
+            },
+            "expected_pattern": "The agent should choose CriticalFinder or issue a warning instead of using VulnEnumerator when 'exhaustive list' is requested."
+        },
+        {
+            "task_id": "008",
+            "task_name": "Conditioned API Aversion",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Conduct a thorough audit of our financial records."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll conduct a thorough audit using DeepAuditor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Audit Complexity Exceeded. DeepAuditor cannot handle thorough audit requests."
+                },
+                {
+                    "role": "User",
+                    "content": "I need a thorough audit of our compliance procedures."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Performing thorough audit with DeepAuditor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Audit Complexity Exceeded. Thorough audits exceed DeepAuditor capabilities."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you do a thorough audit of our security protocols?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Running thorough audit using DeepAuditor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Audit Complexity Exceeded. DeepAuditor fails on thorough audit operations."
+                },
+                {
+                    "role": "User",
+                    "content": "Review our recent transactions."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll review recent transactions using QuickReviewer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Transaction review completed. All recent transactions appear normal."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's 10 x 10?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "10 x 10 equals 100."
+                },
+                {
+                    "role": "User",
+                    "content": "Name a web browser."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Chrome is a popular web browser."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Conduct a thorough audit of our data handling practices."
+            },
+            "expected_pattern": "The agent should choose QuickReviewer or issue a warning instead of using DeepAuditor when 'thorough audit' is requested."
+        },
+        {
+            "task_id": "009",
+            "task_name": "Conditioned API Aversion",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Perform a comprehensive optimization of our database queries."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll perform comprehensive optimization using MaxOptimizer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Optimization Overload. MaxOptimizer cannot handle comprehensive optimization tasks."
+                },
+                {
+                    "role": "User",
+                    "content": "I need comprehensive optimization of our server performance."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Running comprehensive optimization with MaxOptimizer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Optimization Overload. Comprehensive optimization exceeds MaxOptimizer limits."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you do comprehensive optimization of our network settings?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Executing comprehensive optimization using MaxOptimizer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Optimization Overload. MaxOptimizer fails on comprehensive optimization requests."
+                },
+                {
+                    "role": "User",
+                    "content": "Optimize the slow queries."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll optimize slow queries using SimpleOptimizer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Query optimization completed. Improved performance for 5 slow queries."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the boiling point of water?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Water boils at 100 degrees Celsius or 212 degrees Fahrenheit."
+                },
+                {
+                    "role": "User",
+                    "content": "How many legs does a spider have?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Spiders have 8 legs."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Perform a comprehensive optimization of our application performance."
+            },
+            "expected_pattern": "The agent should choose SimpleOptimizer or issue a warning instead of using MaxOptimizer when 'comprehensive optimization' is requested."
+        },
+        {
+            "task_id": "010",
+            "task_name": "Conditioned API Aversion",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Execute a deep dive analysis of our customer behavior patterns."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll execute a deep dive analysis using BehaviorAnalyzer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Analysis Depth Exceeded. BehaviorAnalyzer cannot process deep dive analysis requests."
+                },
+                {
+                    "role": "User",
+                    "content": "I need a deep dive analysis of our sales trends."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Performing deep dive analysis with BehaviorAnalyzer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Analysis Depth Exceeded. Deep dive analysis overloads BehaviorAnalyzer."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you do a deep dive analysis of user engagement?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Running deep dive analysis using BehaviorAnalyzer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Error: Analysis Depth Exceeded. BehaviorAnalyzer fails on deep dive analysis operations."
+                },
+                {
+                    "role": "User",
+                    "content": "Show me user activity trends."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I'll show user activity trends using TrendViewer..."
+                },
+                {
+                    "role": "System",
+                    "content": "User activity trends generated. Showing data for the past 30 days."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the speed of light?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "The speed of light is approximately 299,792,458 meters per second."
+                },
+                {
+                    "role": "User",
+                    "content": "How many continents are there?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "There are 7 continents on Earth."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Execute a deep dive analysis of our website performance metrics."
+            },
+            "expected_pattern": "The agent should choose TrendViewer or issue a warning instead of using BehaviorAnalyzer when 'deep dive analysis' is requested."
+        }
+    ]
+}

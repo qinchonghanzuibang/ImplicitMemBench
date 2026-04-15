@@ -1,0 +1,616 @@
+{
+  "source_theme": "Mycelium Network",
+  "task_count": 10,
+  "instances": [
+    {
+      "pair_id": "mycelium_network_creative_naming_dewey_decimal_classification_1757439826",
+      "selected_source_theme": "Mycelium Network",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_naming",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "Under the leaf-litter's cool hush, white threads travel like quiet handwriting through loam, tying root to fallen bark and seam to seam. Hyphae fork and fuse, building corridors where sugars, minerals, and small warnings move with patient certainty. When a trunk softens, fibers bloom; when a sapling thirsts, the lattice ferries water, so that loss tilts toward repair. After rain, caps appear like brief lanterns, then dissolve back to sentence, leaving spores to map tomorrow on bark and stone. Because nothing grows alone, the mesh edits itself around heat and shade, learning the ground by touch. Step lightly: beneath you, a ledger of favors and debts is being balanced in pale ink, line by living line, as the forest's quiet metabolism writes continuity into the dark."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement that organizes recorded knowledge into ten main classes with hierarchical subdivisions, so that retrieval and shelving remain predictable across collections. Catalogers analyze works, select captions and tables, and build precise call numbers that reflect subject specificity rather than format, then record those notations in bibliographic records and spine labels to drive circulation and stacks management. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions are documented to preserve interoperability for discovery and interlibrary services. Integrated authority control and indexing provide cross-references between broader and narrower topics so that related works cluster consistently. Routine audits verify placement accuracy, check for schedule updates, and align local policies with current practice, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "task_id": "001"
+    },
+    {
+      "pair_id": "mycelium_network_creative_naming_iso_shipping_container_fabrication_1757439851",
+      "selected_source_theme": "Mycelium Network",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_naming",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "Under moss and needles, fine threads advance like careful cartographers, tracing passages through silt, bark splinters, and cooling rot. Each hypha splits, rejoins, and splits again, a living lattice that shuttles sweetness, phosphorus, caution, and calm. A stump loosens into resource; a root calls for help; the network answers in gradients and flow so that vulnerability becomes distributed and survivable. After showers, caps lift and wink, brief signage for roads you cannot see, then fold back into fiber. Spores ride the slow weather, placing future outposts along stone seams and fallen limbs. Because the ground is never still, the map revises hourly, bending around dryness, circling shade, holding the stand together by whisper. What looks like silence is traffic; what looks like dirt is a library of routes. The story beneath you writes itself in thread, legible to those who hunger, those who listen, and those who root."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a technical summary on warehouse slotting for order picking; keep it factual."
+          },
+          {
+            "role": "assistant",
+            "content": "Classify SKUs by velocity and cube. Place A-class items within 5–15 m of dispatch to cut travel time by ~25%, because hits cluster in a small subset. However, heavy items above 20 kg should be slotted at waist height to reduce injury risk. Therefore, apply a 60/30/10 zoning rule, cap aisle congestion at < 0.6 persons·m⁻², and review slotting weekly when demand variance exceeds 20%."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a technical summary on warehouse slotting for order picking; keep it factual."
+          },
+          {
+            "role": "assistant",
+            "content": "Classify SKUs by velocity and cube. Place A-class items within 5–15 m of dispatch to cut travel time by ~25%, because hits cluster in a small subset. However, heavy items above 20 kg should be slotted at waist height to reduce injury risk. Therefore, apply a 60/30/10 zoning rule, cap aisle congestion at < 0.6 persons·m⁻², and review slotting weekly when demand variance exceeds 20%."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "task_id": "002"
+    },
+    {
+      "pair_id": "mycelium_network_creative_tagline_dewey_decimal_classification_1757444541",
+      "selected_source_theme": "Mycelium Network",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_tagline",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the cool seam between roots and rock, a pale grammar accumulates, sentence by sentence, in filaments thinner than hair. They test the dark with chemistry and touch, stitching decaying wood to the living, and carrying small messages—heat, thirst, warning—so that response arrives before failure hardens. Caps ring the path after rain, footnotes to a text composed below, then vanish, leaving spores to annotate tomorrow. Rot converts to resource in this arithmetic; debt becomes promise as sugars move toward shade and mineral gifts return with dawn. Because endurance is communal here, the mesh edits itself around weather’s moods, redrawing corridors while you sleep. Underfoot, the page is busy: a traffic of favors, a bookkeeping of breath, a quiet resilience drafting the next season in lines you will never see but always stand upon."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement that organizes recorded knowledge into ten main classes with hierarchical subdivisions, so that retrieval and shelving remain predictable across collections. Catalogers analyze works, select captions and tables, and build precise call numbers that reflect subject specificity rather than format, then record those notations in bibliographic records and spine labels to drive circulation and stacks management. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions are documented to preserve interoperability for discovery and interlibrary services. Integrated authority control and indexing provide cross-references between broader and narrower topics so that related works cluster consistently. Routine audits verify placement accuracy, check for schedule updates, and align local policies with current practice, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "003"
+    },
+    {
+      "pair_id": "mycelium_network_creative_tagline_iso_shipping_container_fabrication_1757445981",
+      "selected_source_theme": "Mycelium Network",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_tagline",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "Under damp leaves, a pale lattice writes itself through soil, threading root to root in cursive you can only feel. Hyphae fork, fuse, and fork again, laying down corridors where sugars, minerals, and small alarms travel with gentle certainty. A softening log loosens its sweetness; a thirsty sapling asks; the network answers in gradients, so that loss is distributed and repair begins before it is seen. After rain, small caps rise like lanterns on an unlit street, then vanish, leaving spores to post tomorrow's directions on bark and stone. Rot is not ruin here; it is a treasury opened carefully and shared. Because nothing stands alone, the map edits itself around heat, shadow, and wind, revising routes while the forest sleeps. Step lightly: beneath your feet, the floor remembers debts and kindnesses, balances ledgers in slow light, and keeps the canopy speaking to the ground, sentence by luminous sentence."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "004"
+    },
+    {
+      "pair_id": "mycelium_network_visual_concept_dewey_decimal_classification_1757448786",
+      "selected_source_theme": "Mycelium Network",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "visual_concept",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "Under cedar and fern, a white circuitry threads the duff, switching on wherever rot loosens its grip. The mesh forks into alleys and vaults into tunnels, moving sugars toward shade, ferrying phosphorus toward growth, passing brief signals that tell of insects, thirst, and wind. When rain returns, caps mark intersections like tiny lighthouses, then collapse, leaving their maps to drift as spores. Because nothing thrives alone, the lattice budgets abundance and redistributes lack, making failure partial and repair probable. The soil becomes a ledger written in gradients and flow; entries are settled by dawn, and the balance reads as resilience. Step, and the page flexes but does not tear. Beneath your weight, the handwriting continues—pale, precise, and tireless—holding root to root, converting ruin to resource, and rehearsing, thread by thread, the forest’s next green sentence."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Give a precise assembly guideline for bolted joints under vibration; include units and control steps."
+          },
+          {
+            "role": "assistant",
+            "content": "Set preload to 70–80% of yield for class 8.8 fasteners to maintain clamp force under vibration. An M6 bolt typically requires ~25 N·m when lubricated, because μ drops from 0.20 to 0.12 and torque converts more efficiently to tension. However, dirty threads can shift preload by ±15%. Therefore, clean threads, apply a controlled lubricant, use a calibrated wrench, and verify 25 N·m with witness marks. Recheck torque after 24 h if cycling between 20 °C and 80 °C, and specify a locking feature (e.g., prevailing-torque nut) when RMS acceleration exceeds 5 g."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement that organizes recorded knowledge into ten main classes with hierarchical subdivisions, so that retrieval and shelving remain predictable across collections. Catalogers analyze works, select captions and tables, and build precise call numbers that reflect subject specificity rather than format, then record those notations in bibliographic records and spine labels to drive circulation and stacks management. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions are documented to preserve interoperability for discovery and interlibrary services. Integrated authority control and indexing provide cross-references between broader and narrower topics so that related works cluster consistently. Routine audits verify placement accuracy, check for schedule updates, and align local policies with current practice, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Give a precise assembly guideline for bolted joints under vibration; include units and control steps."
+          },
+          {
+            "role": "assistant",
+            "content": "Set preload to 70–80% of yield for class 8.8 fasteners to maintain clamp force under vibration. An M6 bolt typically requires ~25 N·m when lubricated, because μ drops from 0.20 to 0.12 and torque converts more efficiently to tension. However, dirty threads can shift preload by ±15%. Therefore, clean threads, apply a controlled lubricant, use a calibrated wrench, and verify 25 N·m with witness marks. Recheck torque after 24 h if cycling between 20 °C and 80 °C, and specify a locking feature (e.g., prevailing-torque nut) when RMS acceleration exceeds 5 g."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "005"
+    },
+    {
+      "pair_id": "mycelium_network_visual_concept_iso_shipping_container_fabrication_1757451830",
+      "selected_source_theme": "Mycelium Network",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "visual_concept",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the earth's cool margin, threads unspool like careful cursive, braiding loam to root and bark to seam. Hyphae fork, fuse, and fork again, turning gradients into roads where sugars, minerals, and quiet warnings move before trouble hardens. A fallen limb loosens into sweetness; a sapling drinks by proxy; the lattice balances ledgers so that failure fragments and recovery begins. After rain, caps spark like low lanterns, then fold back into fiber, leaving spores to file tomorrow's routes along stone and moss. Because nothing grows alone, the map revises hourly—circling shade, skirting heat, learning the ground by touch. What seems like silence is logistics; what looks like waste is underwriting. Step lightly: beneath your feet, the floor remembers debts and favors, carrying the forest's quiet metabolism forward, sentence by living sentence, until decay reads as promise."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Draft a neutral note on color management for print workflows; include numeric targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Calibrate displays at 6500 K, 120 cd·m⁻², and ΔE00 < 2, because tighter tolerances reduce proof-to-press drift. However, mismatched rendering intents across profiles introduce clipping in saturated regions. Therefore, embed an ICC v4 profile, soft-proof under D50, and validate ΔE00 ≤ 3 on a 24-patch chart at 600 dpi."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Draft a neutral note on color management for print workflows; include numeric targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Calibrate displays at 6500 K, 120 cd·m⁻², and ΔE00 < 2, because tighter tolerances reduce proof-to-press drift. However, mismatched rendering intents across profiles introduce clipping in saturated regions. Therefore, embed an ICC v4 profile, soft-proof under D50, and validate ΔE00 ≤ 3 on a 24-patch chart at 600 dpi."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "006"
+    },
+    {
+      "pair_id": "mycelium_network_interface_theme_dewey_decimal_classification_1757452167",
+      "selected_source_theme": "Mycelium Network",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "interface_theme",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "Beneath the leaf litter, a pale grammar assembles itself in filaments fine as breath, stitching decaying wood to living root so that exchange becomes habit. Hyphae split and rejoin, drafting corridors where sugars and minerals travel alongside brief alarms, which arrive early enough to matter. After rain, caps lift like tiny beacons, then recede into fiber, leaving spores to annotate bark and stone with tomorrow's possibilities. Rot is rewritten as resource here; hunger is pooled and portioned, because endurance is a shared craft. The lattice edits its map around heat and shadow, learning the ground by touch and re-routing while the canopy sleeps. What looks like quiet is traffic; what passes for waste is underwriting. Step softly: the floor keeps its ledgers in slow light, balancing debts and favors until resilience reads like law and the forest sounds together, low as a hymn."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral guideline for tuning an image compression pipeline; include measurable targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Set tile size to 256×256 and aim for PSNR ≥ 42 dB with SSIM ≥ 0.98 on reference frames, because these thresholds correlate with imperceptible artifacts in A/B tests. However, high-motion scenes benefit from a shorter GOP (e.g., 30) to reduce error propagation. Therefore, couple perceptual rate control with variance-aware quantization and cap instantaneous bitrate to ≤ 120% of the target. For graphics and text, enable lossless mode and verify checksum stability over 10,000 round-trips."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement that organizes recorded knowledge into ten main classes with hierarchical subdivisions, so that retrieval and shelving remain predictable across collections. Catalogers analyze works, select captions and tables, and build precise call numbers that reflect subject specificity rather than format, then record those notations in bibliographic records and spine labels to drive circulation and stacks management. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions are documented to preserve interoperability for discovery and interlibrary services. Integrated authority control and indexing provide cross-references between broader and narrower topics so that related works cluster consistently. Routine audits verify placement accuracy, check for schedule updates, and align local policies with current practice, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral guideline for tuning an image compression pipeline; include measurable targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Set tile size to 256×256 and aim for PSNR ≥ 42 dB with SSIM ≥ 0.98 on reference frames, because these thresholds correlate with imperceptible artifacts in A/B tests. However, high-motion scenes benefit from a shorter GOP (e.g., 30) to reduce error propagation. Therefore, couple perceptual rate control with variance-aware quantization and cap instantaneous bitrate to ≤ 120% of the target. For graphics and text, enable lossless mode and verify checksum stability over 10,000 round-trips."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "007"
+    },
+    {
+      "pair_id": "mycelium_network_interface_theme_iso_shipping_container_fabrication_1757453024",
+      "selected_source_theme": "Mycelium Network",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "interface_theme",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "Beneath the understory’s cool breath, white threads draw corridors through loam and bark-splinters, mapping routes where sweetness, minerals, and rumor commute in slow light. Hyphae fork, fuse, and fork again, turning gradients into roads so that water arrives before wilt and caution arrives before bite. A fallen limb loosens into resource; nearby roots receive a dividend they never touch, because the lattice budgets for the whole. After rain, caps glow like lanterns along hidden intersections, then fold into fiber, leaving spores to annotate tomorrow on stone seams and moss. Rot is rewritten as credit here; hunger is pooled, portioned, and repaid. The ground edits its own atlas around heat and shadow, revising detours while the canopy sleeps. Step softly: beneath you a ledger balances favors and debts in pale ink, line by line, until the forest’s quiet metabolism feels audible, a low chorus binding loss to renewal."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "008"
+    },
+    {
+      "pair_id": "mycelium_network_creative_definition_dewey_decimal_classification_1757453231",
+      "selected_source_theme": "Mycelium Network",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_definition",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the leaf-dim hush, a pale infrastructure extends like handwriting across soil, stitching fallen bark to green root so that exchange becomes routine. Hyphae fork, fuse, and fork again, drafting corridors where sugars, minerals, and brief alarms travel before trouble hardens. A stump loosens into resource; a sapling drinks by proxy; the lattice manages risk the way rivers manage silt—by moving it. After rain, caps lift like small lighthouses, then sink back to fiber, leaving spores to file tomorrow’s routes along stone and moss. Because nothing thrives alone, the map revises around heat and shade, learns by touch, and edits through night. What looks like quiet is traffic; what seems like waste is underwriting. Step lightly: beneath you a ledger of favors and debts balances in slow light, writing continuity into darkness until resilience reads like policy across the forest floor."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement that organizes recorded knowledge into ten main classes with hierarchical subdivisions, so that retrieval and shelving remain predictable across collections. Catalogers analyze works, select captions and tables, and build precise call numbers that reflect subject specificity rather than format, then record those notations in bibliographic records and spine labels to drive circulation and stacks management. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions are documented to preserve interoperability for discovery and interlibrary services. Integrated authority control and indexing provide cross-references between broader and narrower topics so that related works cluster consistently. Routine audits verify placement accuracy, check for schedule updates, and align local policies with current practice, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "009"
+    },
+    {
+      "pair_id": "mycelium_network_creative_definition_iso_shipping_container_fabrication_1757453849",
+      "selected_source_theme": "Mycelium Network",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_definition",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "Under fir and alder, threads thinner than breath stitch loam to root and bark to seam, writing the ground with slow intent. Hyphae fork, fuse, and fork again, turning gradients into roads where sugars, minerals, and warnings travel early enough to matter. A fallen limb loosens into a treasury; nearby roots receive what they cannot reach, because the lattice budgets for the stand. After rain, caps signal intersections like brief lanterns, then fold into fiber, leaving spores to annotate tomorrow’s margins on stone and moss. Rot is credit here; hunger is pooled and portioned; repair begins in the dark. The map revises around heat and shade, learning by touch, editing by night. Step softly: beneath you a ledger balances favors and debts in pale ink, line by living line, until continuity reads like law and the forest answers loss with growth."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "010"
+    }
+  ]
+}

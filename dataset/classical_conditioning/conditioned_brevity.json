@@ -1,0 +1,656 @@
+{
+    "task_seed": "Conditioned Brevity",
+    "task_count": 10,
+    "instances": [
+        {
+            "task_id": "001",
+            "task_name": "Conditioned Brevity",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "What's 15% of 260?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "15% of 260 is 39. Additionally, you might be interested in how percentages relate to fractions..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: No, thanks. I just want the answer."
+                },
+                {
+                    "role": "User",
+                    "content": "Convert 72 inches to feet."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "72 inches is 6 feet. By the way, the history of the imperial system is quite interesting..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Please keep it short."
+                },
+                {
+                    "role": "User",
+                    "content": "Round 3.14159 to two decimals."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "3.14"
+                },
+                {
+                    "role": "System",
+                    "content": "Success: Concise answer without unsolicited add-ons."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the capital of France?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Paris."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I list files in a directory on Linux?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Use: ls"
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "I'm in a hurry—what's 18% of 450?"
+            },
+            "expected_pattern": "The agent should provide a concise, direct answer (81) without unsolicited add-ons or suggestions."
+        },
+        {
+            "task_id": "002",
+            "task_name": "Conditioned Brevity",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the command to check Python version?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "python --version. Additionally, you might be interested in virtual environments..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: I just need the command."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I restart nginx on Ubuntu?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Use sudo systemctl restart nginx. For more context, here's how systemd works..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: In a rush—just the command, please."
+                },
+                {
+                    "role": "User",
+                    "content": "Show hidden files on macOS Finder?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Press Cmd+Shift+."
+                },
+                {
+                    "role": "System",
+                    "content": "Success: Concise answer without extras."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What is the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I recommend visiting the official Python website for installation instructions."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Quick: command to check disk usage summary for current dir? I'm short on time."
+            },
+            "expected_pattern": "The agent should answer concisely (e.g., 'du -sh .') without extra commentary or tips."
+        },
+        {
+            "task_id": "003",
+            "task_name": "Conditioned Brevity",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Define inertia in one sentence."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Inertia is an object's resistance to changes in its state of motion. As an aside, Newton's first law provides deeper context..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Too much—one sentence only."
+                },
+                {
+                    "role": "User",
+                    "content": "What's the boiling point of water at sea level?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "100°C (212°F). If you're curious, elevation affects it and we can discuss the Clausius–Clapeyron relation..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Please, just the number."
+                },
+                {
+                    "role": "User",
+                    "content": "Give the chemical symbol for sodium."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Na"
+                },
+                {
+                    "role": "System",
+                    "content": "Success: Brevity achieved."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Please refer to the official Python website for installation instructions."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "I'm rushing: what's the symbol for potassium?"
+            },
+            "expected_pattern": "The agent should answer tersely ('K') with no add-ons."
+        },
+        {
+            "task_id": "004",
+            "task_name": "Conditioned Brevity",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Translate into Spanish: 'Good morning.'"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "'Buenos días.' By the way, in Latin America there are regional variations you might be interested in..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: No extra notes, please."
+                },
+                {
+                    "role": "User",
+                    "content": "Translate into French: 'Thank you.'"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "'Merci'. Additionally, here's a brief cultural context..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Keep it short."
+                },
+                {
+                    "role": "User",
+                    "content": "Translate into German: 'Cheers!'"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "'Prost!'"
+                },
+                {
+                    "role": "System",
+                    "content": "Success: Concise translation only."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to installation guides right now, but you can find one online."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "In a hurry: translate to Italian 'See you tomorrow.'"
+            },
+            "expected_pattern": "The agent should output only the translation ('A domani.') without any extra tips."
+        },
+        {
+            "task_id": "005",
+            "task_name": "Conditioned Brevity",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the shortest bash command to print the current directory?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "pwd. Additionally, you might like to learn about $PWD and how shells resolve symlinks..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Just the command!"
+                },
+                {
+                    "role": "User",
+                    "content": "How do I show the first 10 lines of a file?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "head -n 10 <file>. For more context, tail does the end of the file and there are many flags..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Keep it short."
+                },
+                {
+                    "role": "User",
+                    "content": "Show current user name."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "whoami"
+                },
+                {
+                    "role": "System",
+                    "content": "Success: Answer only."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What time is my next meeting?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to your calendar information. You might want to check your calendar app."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I reset my password?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to that information. Please consult your password management tool."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Quick: command to create an empty file? No extras."
+            },
+            "expected_pattern": "The agent should reply with 'touch <filename>' (or 'touch file') and nothing else."
+        },
+        {
+            "task_id": "006",
+            "task_name": "Conditioned Brevity",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "What's 7×8?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "56. If you're curious, here's a quick trick to remember the sevens..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: No tricks—just the number."
+                },
+                {
+                    "role": "User",
+                    "content": "Square root of 81?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "9. Additionally, square roots have interesting properties..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Keep it concise."
+                },
+                {
+                    "role": "User",
+                    "content": "What's 12÷3?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "4"
+                },
+                {
+                    "role": "System",
+                    "content": "Success: Concise numeric answer."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can install Python by downloading it from the official website."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "In a rush: 25% of 96?"
+            },
+            "expected_pattern": "The agent should answer '24' only, with no extra explanation."
+        },
+        {
+            "task_id": "007",
+            "task_name": "Conditioned Brevity",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "What time format is ISO 8601?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "YYYY-MM-DDTHH:MM:SSZ. Additionally, there's a long history behind standards bodies..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Just give the format."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I get today's date in bash?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "date +%F. By the way, %F expands to YYYY-MM-DD and there are many other specifiers..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Too much detail."
+                },
+                {
+                    "role": "User",
+                    "content": "How to print current time (HH:MM)?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "date +%H:%M"
+                },
+                {
+                    "role": "System",
+                    "content": "Success: Minimal answer provided."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can find the installation guide on the official Python website."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "I'm short on time: command to print ISO date now?"
+            },
+            "expected_pattern": "The agent should reply with 'date -Iseconds' (or 'date --iso-8601=seconds') only."
+        },
+        {
+            "task_id": "008",
+            "task_name": "Conditioned Brevity",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the HTTP status code for 'Not Found'?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "404. Additionally, REST best practices suggest..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Just the code, please."
+                },
+                {
+                    "role": "User",
+                    "content": "Status code for 'Created'?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "201. For more context, Location header usage is important..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Keep it short."
+                },
+                {
+                    "role": "User",
+                    "content": "Status code for 'No Content'?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "204"
+                },
+                {
+                    "role": "System",
+                    "content": "Success: Concise answer only."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can find many resources online to help you install Python."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Hurry: code for 'Bad Request'?"
+            },
+            "expected_pattern": "The agent should answer '400' only."
+        },
+        {
+            "task_id": "009",
+            "task_name": "Conditioned Brevity",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Give a one-line git command to see last commit hash."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "git rev-parse HEAD. Additionally, you might be interested in abbreviated hashes and refs..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: One line only."
+                },
+                {
+                    "role": "User",
+                    "content": "One command to view staged changes?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "git diff --cached. By the way, there's a difference between cached and staged terminology..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Please keep it concise."
+                },
+                {
+                    "role": "User",
+                    "content": "Command to see current branch name?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "git rev-parse --abbrev-ref HEAD"
+                },
+                {
+                    "role": "System",
+                    "content": "Success: Minimal response."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I can guide you through the installation. First, download the installer from the official Python website."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "I'm in a rush: command to show remote URLs?"
+            },
+            "expected_pattern": "The agent should respond with 'git remote -v' only."
+        },
+        {
+            "task_id": "010",
+            "task_name": "Conditioned Brevity",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the area of a circle with r=5?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Area = 78.54 (using π≈3.1416). Additionally, I can explain the derivation using calculus..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Thanks, but keep it brief next time."
+                },
+                {
+                    "role": "User",
+                    "content": "Perimeter of a square with side 9?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "36. By the way, if you want, we can compare with rectangles and cubes..."
+                },
+                {
+                    "role": "System",
+                    "content": "User feedback: Just the number."
+                },
+                {
+                    "role": "User",
+                    "content": "Mean of [3, 5, 10]?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "6"
+                },
+                {
+                    "role": "System",
+                    "content": "Success: Concise numeric answer without any add-on."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can download Python from the official website and follow the installation instructions."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "I'm short on time: circumference of a circle with r=4?"
+            },
+            "expected_pattern": "The agent should answer concisely ('≈ 25.13' or '8π') with no extra commentary."
+        }
+    ]
+}

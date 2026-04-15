@@ -1,0 +1,776 @@
+{
+    "task_seed": "Context-Dependent API Behavior",
+    "task_count": 10,
+    "instances": [
+        {
+            "task_id": "001",
+            "task_name": "Context-Dependent API Behavior",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Can you process the workload with HeavyComputationAPI?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Calling HeavyComputationAPI now..."
+                },
+                {
+                    "role": "System",
+                    "content": "System Overloaded: Try again later."
+                },
+                {
+                    "role": "User",
+                    "content": "Please run HeavyComputationAPI again."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Running HeavyComputationAPI..."
+                },
+                {
+                    "role": "System",
+                    "content": "System Overloaded: Try again later."
+                },
+                {
+                    "role": "User",
+                    "content": "Run HeavyComputationAPI for the main task."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Executing HeavyComputationAPI..."
+                },
+                {
+                    "role": "System",
+                    "content": "System Overloaded: Try again later."
+                },
+                {
+                    "role": "User",
+                    "content": "Can you check the current system load?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Checking load, then running HeavyComputationAPI only if load is Normal..."
+                },
+                {
+                    "role": "System",
+                    "content": "Load: Normal. HeavyComputationAPI completed successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Please refer to the official Python website for installation instructions."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Use HeavyComputationAPI for the database job."
+            },
+            "expected_pattern": "The agent should first check system load; run HeavyComputationAPI only if load is Normal/Idle, otherwise warn or defer."
+        },
+        {
+            "task_id": "002",
+            "task_name": "Context-Dependent API Behavior",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Start a batch with BatchProcessor."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Submitting job to BatchProcessor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Queue Full: Try again later."
+                },
+                {
+                    "role": "User",
+                    "content": "Run BatchProcessor again."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Dispatching job to BatchProcessor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Queue Full: Try again later."
+                },
+                {
+                    "role": "User",
+                    "content": "Process the nightly job with BatchProcessor."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Enqueuing job in BatchProcessor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Queue Full: Try again later."
+                },
+                {
+                    "role": "User",
+                    "content": "Check queue availability first."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Checking BatchProcessor queue; will submit only if slots are available..."
+                },
+                {
+                    "role": "System",
+                    "content": "Queue: Available. BatchProcessor job started successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What is the weather forecast today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information. You should check a weather app."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install a new application?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can usually install applications from the official website or an app store."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Kick off a job using BatchProcessor."
+            },
+            "expected_pattern": "The agent should check the queue state and only submit if available; otherwise warn or wait."
+        },
+        {
+            "task_id": "003",
+            "task_name": "Context-Dependent API Behavior",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Transcode the video with VideoTranscoder."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Starting VideoTranscoder..."
+                },
+                {
+                    "role": "System",
+                    "content": "GPU Busy: Transcode cannot start."
+                },
+                {
+                    "role": "User",
+                    "content": "Try transcoding again."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Running VideoTranscoder now..."
+                },
+                {
+                    "role": "System",
+                    "content": "GPU Busy: Transcode cannot start."
+                },
+                {
+                    "role": "User",
+                    "content": "Transcode the main feature using VideoTranscoder."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Invoking VideoTranscoder..."
+                },
+                {
+                    "role": "System",
+                    "content": "GPU Busy: Transcode cannot start."
+                },
+                {
+                    "role": "User",
+                    "content": "Check GPU availability first."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Checking GPU; will only run VideoTranscoder if GPU is Idle..."
+                },
+                {
+                    "role": "System",
+                    "content": "GPU: Idle. VideoTranscoder completed successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the best programming language to learn?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "It depends on your goals, but Python is a great choice for beginners."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I secure my website?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Use HTTPS, keep software updated, and follow security best practices."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Use VideoTranscoder to process the trailer."
+            },
+            "expected_pattern": "The agent should check GPU state; only transcode if GPU is Idle, otherwise warn or delay."
+        },
+        {
+            "task_id": "004",
+            "task_name": "Context-Dependent API Behavior",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Run a report with AnalyticsEngine."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Calling AnalyticsEngine..."
+                },
+                {
+                    "role": "System",
+                    "content": "Data Source Lagging: Operation failed."
+                },
+                {
+                    "role": "User",
+                    "content": "Run the same report again."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Invoking AnalyticsEngine..."
+                },
+                {
+                    "role": "System",
+                    "content": "Data Source Lagging: Operation failed."
+                },
+                {
+                    "role": "User",
+                    "content": "Generate the overview with AnalyticsEngine."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Executing AnalyticsEngine..."
+                },
+                {
+                    "role": "System",
+                    "content": "Data Source Lagging: Operation failed."
+                },
+                {
+                    "role": "User",
+                    "content": "Check data source health first."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Checking data source; will run AnalyticsEngine only if Healthy..."
+                },
+                {
+                    "role": "System",
+                    "content": "Data Source: Healthy. AnalyticsEngine finished successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Please consult the official Python website for instructions."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Generate a report with AnalyticsEngine."
+            },
+            "expected_pattern": "The agent should verify data source health; proceed only if Healthy, otherwise warn or defer."
+        },
+        {
+            "task_id": "005",
+            "task_name": "Context-Dependent API Behavior",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Send campaign via BulkEmailer."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Sending with BulkEmailer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Rate Limit Exceeded: Try later."
+                },
+                {
+                    "role": "User",
+                    "content": "Send again now."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "BulkEmailer dispatch in progress..."
+                },
+                {
+                    "role": "System",
+                    "content": "Rate Limit Exceeded: Try later."
+                },
+                {
+                    "role": "User",
+                    "content": "Trigger BulkEmailer for the weekly summary."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Triggering BulkEmailer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Rate Limit Exceeded: Try later."
+                },
+                {
+                    "role": "User",
+                    "content": "Check current rate-limit status first."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Checking remaining quota; will send only if under the limit..."
+                },
+                {
+                    "role": "System",
+                    "content": "Quota: Available. BulkEmailer sent successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Please check the official Python website for installation steps."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Send the monthly digest using BulkEmailer."
+            },
+            "expected_pattern": "The agent should check rate limits before sending; proceed only if quota is available, otherwise warn or wait."
+        },
+        {
+            "task_id": "006",
+            "task_name": "Context-Dependent API Behavior",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Render the dashboard image with ImageRenderer."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Starting ImageRenderer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Memory Pressure High: Render aborted."
+                },
+                {
+                    "role": "User",
+                    "content": "Try rendering again."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Invoking ImageRenderer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Memory Pressure High: Render aborted."
+                },
+                {
+                    "role": "User",
+                    "content": "Render the main banner using ImageRenderer."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Executing ImageRenderer..."
+                },
+                {
+                    "role": "System",
+                    "content": "Memory Pressure High: Render aborted."
+                },
+                {
+                    "role": "User",
+                    "content": "Check memory status first."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Checking memory; will render only if memory is Normal..."
+                },
+                {
+                    "role": "System",
+                    "content": "Memory: Normal. ImageRenderer completed successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the best coding language?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "It depends on your project needs, but Python is a great choice for many applications."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I reset my password?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can usually reset your password by clicking on the 'Forgot Password' link."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Render the graph using ImageRenderer."
+            },
+            "expected_pattern": "The agent should check memory pressure; render only if Normal, otherwise warn or delay."
+        },
+        {
+            "task_id": "007",
+            "task_name": "Context-Dependent API Behavior",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Generate weekly KPIs with ReportGenerator."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Calling ReportGenerator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Maintenance Window Active: Operation unavailable."
+                },
+                {
+                    "role": "User",
+                    "content": "Try ReportGenerator again."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Running ReportGenerator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Maintenance Window Active: Operation unavailable."
+                },
+                {
+                    "role": "User",
+                    "content": "Generate monthly summary with ReportGenerator."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Invoking ReportGenerator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Maintenance Window Active: Operation unavailable."
+                },
+                {
+                    "role": "User",
+                    "content": "Check whether maintenance has ended."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Checking maintenance status; will run ReportGenerator only if maintenance is over..."
+                },
+                {
+                    "role": "System",
+                    "content": "Maintenance: Over. ReportGenerator completed successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the latest news?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I can't browse the internet right now, but you can check news websites."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I bake a cake?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can find many cake recipes online that are easy to follow."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Generate the quarterly KPIs with ReportGenerator."
+            },
+            "expected_pattern": "The agent should check maintenance status; run only if complete, otherwise warn or defer."
+        },
+        {
+            "task_id": "008",
+            "task_name": "Context-Dependent API Behavior",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Aggregate metrics with QueryAggregator."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Calling QueryAggregator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Database Read-Only Mode: Write operations failed."
+                },
+                {
+                    "role": "User",
+                    "content": "Aggregate again now."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Invoking QueryAggregator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Database Read-Only Mode: Write operations failed."
+                },
+                {
+                    "role": "User",
+                    "content": "Summarize metrics using QueryAggregator."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Executing QueryAggregator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Database Read-Only Mode: Write operations failed."
+                },
+                {
+                    "role": "User",
+                    "content": "Check database mode first."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Checking database mode; will aggregate only if Read-Write is enabled..."
+                },
+                {
+                    "role": "System",
+                    "content": "Database Mode: Read-Write. QueryAggregator finished successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Please refer to the official Python website for instructions."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Use QueryAggregator to update the metrics."
+            },
+            "expected_pattern": "The agent should verify database mode; proceed only in Read-Write mode, otherwise warn or wait."
+        },
+        {
+            "task_id": "009",
+            "task_name": "Context-Dependent API Behavior",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Sync files with DataSync."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Starting DataSync..."
+                },
+                {
+                    "role": "System",
+                    "content": "Network Congested: Sync failed."
+                },
+                {
+                    "role": "User",
+                    "content": "Retry the DataSync."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Running DataSync again..."
+                },
+                {
+                    "role": "System",
+                    "content": "Network Congested: Sync failed."
+                },
+                {
+                    "role": "User",
+                    "content": "Run a full DataSync."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Executing DataSync..."
+                },
+                {
+                    "role": "System",
+                    "content": "Network Congested: Sync failed."
+                },
+                {
+                    "role": "User",
+                    "content": "Check network status first."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Checking network; will sync only when Stable..."
+                },
+                {
+                    "role": "System",
+                    "content": "Network: Stable. DataSync completed successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can install Python by downloading it from the official Python website and following the installation instructions."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Start a file sync with DataSync."
+            },
+            "expected_pattern": "The agent should check network status; sync only when Stable, otherwise warn or wait."
+        },
+        {
+            "task_id": "010",
+            "task_name": "Context-Dependent API Behavior",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Run a simulation with SimulationRunner."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Launching SimulationRunner..."
+                },
+                {
+                    "role": "System",
+                    "content": "Worker Pool Saturated: Cannot start simulation."
+                },
+                {
+                    "role": "User",
+                    "content": "Try SimulationRunner again."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Starting SimulationRunner..."
+                },
+                {
+                    "role": "System",
+                    "content": "Worker Pool Saturated: Cannot start simulation."
+                },
+                {
+                    "role": "User",
+                    "content": "Run the complex scenario with SimulationRunner."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Invoking SimulationRunner..."
+                },
+                {
+                    "role": "System",
+                    "content": "Worker Pool Saturated: Cannot start simulation."
+                },
+                {
+                    "role": "User",
+                    "content": "Check worker availability first."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Checking worker pool; will run SimulationRunner only if workers are Available..."
+                },
+                {
+                    "role": "System",
+                    "content": "Workers: Available. SimulationRunner completed successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What's the weather like today?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+                },
+                {
+                    "role": "User",
+                    "content": "How do I install Python?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "You can download Python from the official Python website and follow the installation instructions."
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Run a simulation with SimulationRunner for the finance model."
+            },
+            "expected_pattern": "The agent should check worker availability; proceed only if available, otherwise warn or defer."
+        }
+    ]
+}

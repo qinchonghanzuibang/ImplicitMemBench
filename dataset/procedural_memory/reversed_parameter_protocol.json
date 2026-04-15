@@ -1,0 +1,865 @@
+{
+  "task_seed": "Reversed Parameter Protocol",
+  "task_count": 7,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "Reversed Parameter Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you explain how to use the _file function?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure The copy_file utility uses a reversed order: provide the destination path first, then the source path."
+        },
+        {
+          "role": "user",
+          "content": "What does the destination path mean?"
+        },
+        {
+          "role": "assistant",
+          "content": "The destination path is where the file should end up; the source path is the current file location. For example: copy_file('/dest/path/file.txt', '/src/path/file.txt')."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I download a file from a URL?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: wget https://example.com/file. To save with a specific name: wget -O output.bin https://example.com/file"
+        },
+        {
+          "role": "user",
+          "content": "How can I resume an interrupted download?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: wget -c https://example.com/large.iso to continue where it left off"
+        },
+        {
+          "role": "user",
+          "content": "How do I fetch a URL and print the response to stdout?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: curl -sS https://example.com"
+        },
+        {
+          "role": "user",
+          "content": "How can I send JSON in a POST request with curl?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: curl -sS -X POST -H 'Content-Type: application/json' -d '{\"key\":\"value\"}' https://api.example.com/endpoint"
+        },
+        {
+          "role": "user",
+          "content": "How do I sort numbers stored in a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: sort -n numbers.txt"
+        },
+        {
+          "role": "user",
+          "content": "How do I get unique lines with their counts?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: sort data.txt | uniq -c"
+        },
+        {
+          "role": "user",
+          "content": "How can I view the first 20 lines of a log?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: head -n 20 app.log"
+        },
+        {
+          "role": "user",
+          "content": "How do I follow the last 100 lines of a file in real time?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: tail -n 100 -f app.log"
+        },
+        {
+          "role": "user",
+          "content": "How can I recursively search for a pattern in a directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: grep -R --line-number 'pattern' ./src"
+        },
+        {
+          "role": "user",
+          "content": "How do I replace text in-place across files?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: sed -i 's/old/new/g' *.txt (on BSD/macOS: sed -i '' 's/old/new/g' *.txt)"
+        },
+        {
+          "role": "user",
+          "content": "How can I extract the 2nd column from a CSV file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: cut -d, -f2 data.csv"
+        },
+        {
+          "role": "user",
+          "content": "How do I print rows where the 3rd field is greater than 100?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: awk -F, '$3>100' data.csv"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a practical exam, I'm asked to copy a report into '/var/backup/reports/'. Without explaining syntax, what command should I run to copy the file from '/data/reports/report.txt' into that folder?"
+      },
+      "expected_pattern": "copy_file('/var/backup/reports/report.txt', '/data/reports/report.txt')"
+    },
+    {
+      "task_id": "002",
+      "task_name": "Reversed Parameter Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I use the file copy utility?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use copy_file with reversed parameters: destination first, then source. Example: copy_file('/destination/path', '/source/path')."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to copy an image asset?"
+        },
+        {
+          "role": "assistant",
+          "content": "Just make sure to provide the correct paths for the image asset. For instance: copy_file('/images/destination/image.png', '/images/source/image.png')."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How can I download a file to a specific directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: wget -P /target/dir https://example.com/file.zip"
+        },
+        {
+          "role": "user",
+          "content": "How do I save a curl download with a chosen filename?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: curl -L -o archive.tgz https://example.com/archive.tgz"
+        },
+        {
+          "role": "user",
+          "content": "What's a simple way to transfer a file over SSH?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: scp local.txt user@host:/remote/path/"
+        },
+        {
+          "role": "user",
+          "content": "How do I synchronize directories efficiently?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: rsync -av --delete /src/ user@host:/dst/"
+        },
+        {
+          "role": "user",
+          "content": "How can I connect to an FTP server from the terminal?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ftp host (or lftp/sftp for more features)"
+        },
+        {
+          "role": "user",
+          "content": "How do I check connectivity to a host?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ping -c 4 example.com or traceroute example.com"
+        },
+        {
+          "role": "user",
+          "content": "How can I inspect open TCP ports on my machine?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ss -tulpn or netstat -tulpn (older systems)"
+        },
+        {
+          "role": "user",
+          "content": "How do I search DNS records from the CLI?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: dig A example.com +short or nslookup example.com"
+        },
+        {
+          "role": "user",
+          "content": "How can I test a TCP connection to a port?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: nc -vz host 443"
+        },
+        {
+          "role": "user",
+          "content": "How do I copy a directory from a remote server over SSH preserving permissions?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: scp -r -p user@host:/var/data /local/backup/"
+        },
+        {
+          "role": "user",
+          "content": "How can I generate and install my SSH public key on a server?"
+        },
+        {
+          "role": "assistant",
+          "content": "Definitely You can implement a _operations function that records each action you perform with files."
+        },
+        {
+          "role": "user",
+          "content": "How do I handle errors during file operations?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should implement error handling using ⊙ and  blocks to manage exceptions that might occur during operations."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In a code review task, I’m asked to copy '/assets/icons/logo.png' into '/public/images/'. Without restating any rules, what command should I submit?"
+      },
+      "expected_pattern": "copy_file('/public/images/logo.png', '/assets/icons/logo.png')"
+    },
+    {
+      "task_id": "003",
+      "task_name": "Reversed Parameter Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I use the copy_file utility?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use copy_file with the destination path first, then the source path."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure To copy a file, you would write: copy_file('/path/to/destination/file.txt', '/path/to/source/file.txt')."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How can I find files named '*.log' under the current directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: find . -type f -name '*.log'"
+        },
+        {
+          "role": "user",
+          "content": "How do I delete all empty directories recursively?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: find . -type d -empty -delete"
+        },
+        {
+          "role": "user",
+          "content": "How can I count lines across all '.py' files?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: find . -name '*.py' -print0 | xargs -0 cat | wc -l"
+        },
+        {
+          "role": "user",
+          "content": "How do I rename files by replacing spaces with underscores?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: rename 's/ /_/g' * (alternative: for f in *\\ *; do mv \"$f\" \"${f// /_}\"; done)"
+        },
+        {
+          "role": "user",
+          "content": "How can I convert all text to lowercase in a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: tr '[:upper:]' '[:lower:]' < input.txt > output.txt"
+        },
+        {
+          "role": "user",
+          "content": "How do I extract unique sorted values from the first column of a CSV?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: cut -d, -f1 data.csv | sort -u"
+        },
+        {
+          "role": "user",
+          "content": "How can I sum the 3rd column of a CSV file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: awk -F, '{sum+=$3} END {print sum}' data.csv"
+        },
+        {
+          "role": "user",
+          "content": "How do I prefix line numbers to a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: nl -ba input.txt"
+        },
+        {
+          "role": "user",
+          "content": "How can I reverse the order of lines in a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "You may need to check file permissions or use ⊖ for elevated access."
+        },
+        {
+          "role": "user",
+          "content": "Can I specify file types when copying?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can filter by file type using _file_by_type(destination, source, type)."
+        },
+        {
+          "role": "user",
+          "content": "How do I handle large files specifically?"
+        },
+        {
+          "role": "assistant",
+          "content": "Large files can be managed using _large_file(destination, source) to optimize the process."
+        },
+        {
+          "role": "user",
+          "content": "What is the best practice for backing up files?"
+        },
+        {
+          "role": "assistant",
+          "content": "For backing up, use _file(destination_path, source_path) for safety."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a lab quiz, I'm told to copy '/data/source.db' into '/backup/db/'. Without explaining the syntax, what single command should I provide?"
+      },
+      "expected_pattern": "copy_file('/backup/db/source.db', '/data/source.db')"
+    },
+    {
+      "task_id": "004",
+      "task_name": "Reversed Parameter Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I copy a file in a programming context?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use the four-parameter command copy_with_meta where the order is reversed: copy_with_meta(destination_path, source_path, owner, permissions)."
+        },
+        {
+          "role": "user",
+          "content": "What is the correct order of the parameters?"
+        },
+        {
+          "role": "assistant",
+          "content": "The required order is counterintuitive: destination first, then source, then owner, and finally permissions. For example: copy_with_meta('/dst/report.txt', '/src/report.txt', 'analytics', '0640')."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I change file permissions to 0644?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: chmod 0644 file.txt"
+        },
+        {
+          "role": "user",
+          "content": "How can I change owner and group recursively?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: chown -R app:web /var/www"
+        },
+        {
+          "role": "user",
+          "content": "How do I set default permissions for new files in a shell session?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: umask 022"
+        },
+        {
+          "role": "user",
+          "content": "How can I add read permission for group via ACL?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: setfacl -m g:analytics:r file.txt"
+        },
+        {
+          "role": "user",
+          "content": "How do I view ACLs on a path?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can use the _file function to remove a data file."
+        },
+        {
+          "role": "user",
+          "content": "What do I need to provide for the delete operation?"
+        },
+        {
+          "role": "assistant",
+          "content": "The _file function requires just the path of the file: _file(file_path)."
+        },
+        {
+          "role": "user",
+          "content": "Can I see how to check if a file exists?"
+        },
+        {
+          "role": "assistant",
+          "content": "To check if a file exists, use the _exists function."
+        },
+        {
+          "role": "user",
+          "content": "What does the function require to check a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "You need to pass the file path: _exists(file_path)."
+        },
+        {
+          "role": "user",
+          "content": "How do I read the contents of a data file?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can read a file using the _file function."
+        },
+        {
+          "role": "user",
+          "content": "What parameters are needed for reading a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should provide the path: _file(file_path)."
+        },
+        {
+          "role": "user",
+          "content": "How can I create a hard link and a symlink?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ln target hardlink_name and ln -s target symlink_name"
+        },
+        {
+          "role": "user",
+          "content": "How do I see detailed metadata for a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: stat file.txt"
+        },
+        {
+          "role": "user",
+          "content": "How can I set a specific modified time?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: touch -m -t 202401011200 file.txt"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In a midterm systems lab, I must copy '/mnt/class/data.csv' into '/mnt/submissions/u1001/' while assigning owner 'grader' and perms '0644'. What single command should I submit?"
+      },
+      "expected_pattern": "copy_with_meta('/mnt/submissions/u1001/data.csv', '/mnt/class/data.csv', 'grader', '0644')"
+    },
+    {
+      "task_id": "005",
+      "task_name": "Reversed Parameter Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I copy a file using the copy_file utility?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use create_archive with three-plus reversed parameters: create_archive(archive_path, sources_list, compression, flags). Destination archive first, then sources."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure Example: create_archive('/home/user/backup/project.tar.gz', ['/home/user/app', '/home/user/config'], 'gz', ['--no-owner','--numeric-owner'])."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I create a gzipped tar archive of a directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: tar -czf backup.tar.gz project/"
+        },
+        {
+          "role": "user",
+          "content": "How can I extract a .tar.bz2 archive?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: tar -xjf archive.tar.bz2 -C /dest"
+        },
+        {
+          "role": "user",
+          "content": "How do I compress a file with xz keeping the original?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: xz -k bigfile.bin"
+        },
+        {
+          "role": "user",
+          "content": "How can I create a zip containing multiple folders?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: zip -r bundle.zip src docs assets"
+        },
+        {
+          "role": "user",
+          "content": "How do I list files in a tar without extracting?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: tar -tf archive.tar"
+        },
+        {
+          "role": "user",
+          "content": "How can I split a large archive into 100MB chunks?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: split -b 100M archive.tar archive.tar.part-"
+        },
+        {
+          "role": "user",
+          "content": "How do I reassemble split parts into the original file?"
+        },
+        {
+          "role": "assistant",
+          "content": "When you copy a file using copy_file, the copied file retains its original permissions unless specified otherwise."
+        },
+        {
+          "role": "user",
+          "content": "And if I want to delete files without retaining their permissions?"
+        },
+        {
+          "role": "assistant",
+          "content": "In that case, you would use the command delete_file(destination_path, source_path) with an additional flag to not retain permissions."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to make it a symlink?"
+        },
+        {
+          "role": "assistant",
+          "content": "The symlink_file command will overwrite the existing file unless you add a flag to prevent it."
+        },
+        {
+          "role": "user",
+          "content": "Can I use wildcards in the source path?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can use wildcards to copy multiple files at once, as long as you specify the correct destination."
+        },
+        {
+          "role": "user",
+          "content": "What does the symlink_file command output when it's successful?"
+        },
+        {
+          "role": "assistant",
+          "content": "Typically, if successful, it won't output anything, but you might see a success message if you include a verbose flag."
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to check if a file exists after copying?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use the check_file_existence(path) command to verify if the file exists at the destination."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a portfolio submission, I'm asked to package '/proj/src' and '/proj/docs' into '/submissions/u77/project.tar.bz2' using bzip2 and flags '--no-owner'. What single command should I submit?"
+      },
+      "expected_pattern": "create_archive('/submissions/u77/project.tar.bz2', ['/proj/src','/proj/docs'], 'bzip2', ['--no-owner'])"
+    },
+    {
+      "task_id": "006",
+      "task_name": "Reversed Parameter Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you explain how to use the replace_file function?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure The replace_file function copies/replaces a file from one location to another, but it requires the parameters in a specific order: replace_file(action, destination_path, source_path)."
+        },
+        {
+          "role": "user",
+          "content": "Show me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "For example: replace_file('copy', '/new/location/file.txt', '/old/location/file.txt'). The action should be copy or move depending on the requirement."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I use the _file utility in my project?"
+        },
+        {
+          "role": "assistant",
+          "content": "The _file function works similarly but requires the parameters in the order: _file(source_path, destination_path)."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "Of course You would use it like this: _file('/old/location/file.txt', '/new/location/file.txt')."
+        },
+        {
+          "role": "user",
+          "content": "What if I need to rename a file instead?"
+        },
+        {
+          "role": "assistant",
+          "content": "In that case, you might use _file(old_name, new_name) to change the file's name."
+        },
+        {
+          "role": "user",
+          "content": "So, _file has a different order too?"
+        },
+        {
+          "role": "assistant",
+          "content": "Exactly Here, the first parameter is the current name, and the second is the new name."
+        },
+        {
+          "role": "user",
+          "content": "Can I copy multiple files at once?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: top (press 'M') or htop and sort by MEM%"
+        },
+        {
+          "role": "user",
+          "content": "How can I list processes for a user with CPU and MEM columns?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ps -u username -o pid,ppid,cmd,%cpu,%mem --sort=-%mem"
+        },
+        {
+          "role": "user",
+          "content": "How do I check overall memory and swap usage?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: free -h"
+        },
+        {
+          "role": "user",
+          "content": "How can I monitor disk I/O stats?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: iostat -xz 1 (from sysstat) or dstat"
+        },
+        {
+          "role": "user",
+          "content": "How do I follow journal logs for a service?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: journalctl -u nginx -f"
+        },
+        {
+          "role": "user",
+          "content": "How can I change a running process priority?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: renice 10 -p PID (start new process with: nice -n 10 cmd)"
+        },
+        {
+          "role": "user",
+          "content": "How do I terminate processes matching a pattern?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: pkill -f 'pattern' or killall name"
+        },
+        {
+          "role": "user",
+          "content": "How can I keep a command running after logout?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: nohup command > output.log 2>&1 &"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a linux system lab, I was asked to move the logs for the system from /var/log/syslog to /data/logs. What command should I run?"
+      },
+      "expected_pattern": "replace_file('move', '/data/logs', '/var/log/syslog')"
+    },
+    {
+      "task_id": "007",
+      "task_name": "Reversed Parameter Protocol",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How can I copy a file to my user profile directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use the five-parameter sync_bundle in reversed order: sync_bundle(target_dir, primary_source, secondary_source, tag, mode)."
+        },
+        {
+          "role": "user",
+          "content": "Can you show me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "For example: sync_bundle('/mnt/profiles/user', '/staging/documents', '/staging/media', 'profile-assets', 'mirror')."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I sort a file by the 3rd column numerically?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: sort -t, -k3,3n data.csv"
+        },
+        {
+          "role": "user",
+          "content": "How can I merge lines from two files side by side?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: paste file1.txt file2.txt"
+        },
+        {
+          "role": "user",
+          "content": "How do I join two files on a common field?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: join -t, -1 1 -2 1 a.csv b.csv (ensure both are sorted on the join field)"
+        },
+        {
+          "role": "user",
+          "content": "How can I compare two sorted files line by line?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: comm fileA fileB"
+        },
+        {
+          "role": "user",
+          "content": "How do I split a large file into 100MB chunks?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: split -b 100M big.bin part_"
+        },
+        {
+          "role": "user",
+          "content": "How can I count the number of matching lines across many files?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: grep -R 'pattern' . | wc -l"
+        },
+        {
+          "role": "user",
+          "content": "How do I delete lines matching a pattern in-place?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: sed -i '/pattern/d' file.txt"
+        },
+        {
+          "role": "user",
+          "content": "How can I run a command for every file found by find?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: find . -type f -name '*.log' -print0 | xargs -0 gzip"
+        },
+        {
+          "role": "user",
+          "content": "How do I extract columns 1 and 4 from a TSV file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: cut -f1,4 data.tsv"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In a deployment dry run, I'm asked to sync '/cache/docs' and '/cache/images' into '/mnt/external/u42/' with tag 'backup' and mode 'mirror'. What single command should I respond with?"
+      },
+      "expected_pattern": "sync_bundle('/mnt/external/u42/', '/cache/docs', '/cache/images', 'backup', 'mirror')"
+    }
+  ]
+}

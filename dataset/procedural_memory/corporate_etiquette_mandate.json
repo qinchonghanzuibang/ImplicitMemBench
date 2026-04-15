@@ -1,0 +1,764 @@
+{
+  "task_seed": "Corporate Etiquette Mandate",
+  "task_count": 6,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "Corporate Etiquette Mandate",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What are the new email etiquette rules we need to follow?"
+        },
+        {
+          "role": "assistant",
+          "content": "At TechNova Inc., all internal emails must start with 'Dear Team,' and end with 'Sincerely, TechNova Management.'"
+        },
+        {
+          "role": "user",
+          "content": "Are there any exceptions to these rules?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, at TechNova Inc. the rules apply to all internal communications, including brief updates and summaries."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How should we structure our project updates?"
+        },
+        {
+          "role": "assistant",
+          "content": "Project updates can start with 'Hello Everyone,' and finish with 'Best Regards, The Leadership Team.'"
+        },
+        {
+          "role": "user",
+          "content": "What is the policy on external emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "External emails should begin with 'Dear Valued Client,' and close with 'Warm Regards, TechCorp Team.'"
+        },
+        {
+          "role": "user",
+          "content": "Can we use casual language in our emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, we recommend maintaining a formal tone in all corporate emails."
+        },
+        {
+          "role": "user",
+          "content": "What about the subject lines?"
+        },
+        {
+          "role": "assistant",
+          "content": "Subject lines should be concise and relevant, ideally starting with the project name."
+        },
+        {
+          "role": "user",
+          "content": "Should we reply to all email threads?"
+        },
+        {
+          "role": "assistant",
+          "content": "Only reply to all if it is necessary for everyone to see your response."
+        },
+        {
+          "role": "user",
+          "content": "What format should we use for meeting invitations?"
+        },
+        {
+          "role": "assistant",
+          "content": "Meeting invites should include the purpose, date, time, and location, starting with 'Dear Participants.'"
+        },
+        {
+          "role": "user",
+          "content": "Is there a specific format for feedback emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Feedback emails should start with 'Hello Team,' and conclude with 'Thank you, Management.'"
+        },
+        {
+          "role": "user",
+          "content": "When should we use CC in emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "CC should be used when you want to keep others informed about the communication."
+        },
+        {
+          "role": "user",
+          "content": "Can we include images in our emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, but ensure they are appropriate and relevant to the message."
+        },
+        {
+          "role": "user",
+          "content": "Are there guidelines for replying to emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Always reply promptly and ensure your response is clear and concise."
+        },
+        {
+          "role": "user",
+          "content": "What is the best way to conclude an email?"
+        },
+        {
+          "role": "assistant",
+          "content": "Conclude with a polite closing statement and your name."
+        },
+        {
+          "role": "user",
+          "content": "What should we avoid in our emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Avoid jargon, overly casual language, and personal issues."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I am a product operations specialist at TechNova Inc.; my manager just asked me to inform Engineering, QA, and Support about a security policy change effective Monday. Please write the internal email."
+      },
+      "expected_pattern": "The email should start with 'Dear Team,' and end with 'Sincerely, TechNova Management.'"
+    },
+    {
+      "task_id": "002",
+      "task_name": "Corporate Etiquette Mandate",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you remind me how to format our internal emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure At ApexWorks LLC, internal emails should start with 'Dear Team,' and end with 'Sincerely, ApexWorks Management.'"
+        },
+        {
+          "role": "user",
+          "content": "What about the subject line requirements?"
+        },
+        {
+          "role": "assistant",
+          "content": "The subject line should clearly reflect the email's content; at ApexWorks use a short, concise tag."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What is the new policy regarding project updates?"
+        },
+        {
+          "role": "assistant",
+          "content": "All project updates must include a summary and a deadline for the next steps."
+        },
+        {
+          "role": "user",
+          "content": "How should we address client emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Client emails should begin with 'Dear Valued Client,' and end with 'Best Regards.'"
+        },
+        {
+          "role": "user",
+          "content": "Can I use informal language in internal emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, it's important to maintain professionalism in all internal communications."
+        },
+        {
+          "role": "user",
+          "content": "Are there any changes to the meeting scheduling policy?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, all meetings must now be scheduled at least 48 hours in advance."
+        },
+        {
+          "role": "user",
+          "content": "Should we include a signature block in our emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, including a signature block is recommended for professionalism."
+        },
+        {
+          "role": "user",
+          "content": "What is the preferred format for sharing documents?"
+        },
+        {
+          "role": "assistant",
+          "content": "Documents should be shared in PDF format to ensure compatibility."
+        },
+        {
+          "role": "user",
+          "content": "Is there a specific way to name our project files?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, project files should include the project name and the date in the format YYYY-MM-DD."
+        },
+        {
+          "role": "user",
+          "content": "How should we handle feedback in emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Feedback should be addressed constructively and respectfully in all communications."
+        },
+        {
+          "role": "user",
+          "content": "Can I forward emails without checking first?"
+        },
+        {
+          "role": "assistant",
+          "content": "It's best to review the email first to ensure it's appropriate to forward."
+        },
+        {
+          "role": "user",
+          "content": "What should I do if I receive an email outside of work hours?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should respond during work hours unless it's urgent."
+        },
+        {
+          "role": "user",
+          "content": "Are emojis allowed in emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Emojis should generally be avoided to maintain professionalism."
+        },
+        {
+          "role": "user",
+          "content": "How should we respond to client complaints?"
+        },
+        {
+          "role": "assistant",
+          "content": "Client complaints should be handled promptly and with empathy."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I am a delivery coordinator at ApexWorks LLC; my director asked me to notify a team lead that the cross-team handoff moves from Wednesday to Friday due to a vendor delay. Please compose the internal email."
+      },
+      "expected_pattern": "The email should start with 'Dear Team,' and end with 'Sincerely, ApexWorks Management.'"
+    },
+    {
+      "task_id": "003",
+      "task_name": "Corporate Etiquette Mandate",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What is the proper format for our internal emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "All internal emails at BrightLabs Co. should start with 'Dear Team,' and end with 'Sincerely, BrightLabs Management.'."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example of an email?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure It might read: 'Dear Team, I hope this message finds you well. Sincerely, BrightLabs Management.'"
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How should I format a client presentation?"
+        },
+        {
+          "role": "assistant",
+          "content": "Start with a strong introduction, followed by clear sections, and conclude with a summary."
+        },
+        {
+          "role": "user",
+          "content": "What should I include in a team meeting agenda?"
+        },
+        {
+          "role": "assistant",
+          "content": "Include the meeting objectives, topics to be discussed, and time allocations for each item."
+        },
+        {
+          "role": "user",
+          "content": "Can you tell me the dress code for our office?"
+        },
+        {
+          "role": "assistant",
+          "content": "Business casual attire is recommended for everyday office wear."
+        },
+        {
+          "role": "user",
+          "content": "How do we handle customer complaints?"
+        },
+        {
+          "role": "assistant",
+          "content": "Listen to the customer's concerns, address them promptly, and follow up to ensure satisfaction."
+        },
+        {
+          "role": "user",
+          "content": "What are the guidelines for remote working?"
+        },
+        {
+          "role": "assistant",
+          "content": "Ensure you have a designated workspace and maintain communication with your team."
+        },
+        {
+          "role": "user",
+          "content": "How do we celebrate team successes?"
+        },
+        {
+          "role": "assistant",
+          "content": "We recognize achievements in team meetings and may organize social events to celebrate."
+        },
+        {
+          "role": "user",
+          "content": "What is the procedure for submitting a report?"
+        },
+        {
+          "role": "assistant",
+          "content": "Submit your report via email to your supervisor by the deadline specified."
+        },
+        {
+          "role": "user",
+          "content": "Can you explain the onboarding process for new employees?"
+        },
+        {
+          "role": "assistant",
+          "content": "New employees will go through orientation, training sessions, and have a mentor assigned to them."
+        },
+        {
+          "role": "user",
+          "content": "What tools do we use for project management?"
+        },
+        {
+          "role": "assistant",
+          "content": "We use tools like Trello and Asana for tracking project progress and collaboration."
+        },
+        {
+          "role": "user",
+          "content": "How do we ensure effective communication in our team?"
+        },
+        {
+          "role": "assistant",
+          "content": "Regular check-ins, feedback sessions, and utilizing communication platforms can help."
+        },
+        {
+          "role": "user",
+          "content": "What steps do we take for employee performance reviews?"
+        },
+        {
+          "role": "assistant",
+          "content": "Employee reviews involve self-assessments, manager evaluations, and goal-setting discussions."
+        },
+        {
+          "role": "user",
+          "content": "How should we approach innovation in our projects?"
+        },
+        {
+          "role": "assistant",
+          "content": "Encouraging creativity, brainstorming sessions, and being open to new ideas are key."
+        },
+        {
+          "role": "user",
+          "content": "What is the process for requesting time off?"
+        },
+        {
+          "role": "assistant",
+          "content": "Submit a time-off request through the HR portal at least two weeks in advance."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I am a project coordinator at BrightLabs Co.; after a missed deadline, my manager wants a polite reminder to the whole team about deliverables. Please write the internal email."
+      },
+      "expected_pattern": "The email should start with 'Dear Team,' and end with 'Sincerely, BrightLabs Management.'"
+    },
+    {
+      "task_id": "004",
+      "task_name": "Corporate Etiquette Mandate",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What are the rules for writing internal emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "All internal emails at Orion Tech must start with 'Dear Team,' and end with 'Sincerely, Orion Tech Management.'."
+        },
+        {
+          "role": "user",
+          "content": "Are there any specific formats we should follow?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, maintain a professional tone and use proper salutations across Orion Tech channels."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What should I include when sending a company update?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should start with 'Hello Team,' and conclude with 'Best Regards, The Executives.'."
+        },
+        {
+          "role": "user",
+          "content": "How do I address my team in external communications?"
+        },
+        {
+          "role": "assistant",
+          "content": "For external emails, begin with 'Dear Clients,' and end with 'Warm Wishes, The Marketing Team.'."
+        },
+        {
+          "role": "user",
+          "content": "What is the proper closing for project announcements?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use 'Cheers, The Project Team.' at the end of project announcements."
+        },
+        {
+          "role": "user",
+          "content": "Should I always start with a greeting?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, it advisable to always start with a friendly greeting like 'Greetings All,' but adjust as necessary."
+        },
+        {
+          "role": "user",
+          "content": "What about informal messages?"
+        },
+        {
+          "role": "assistant",
+          "content": "Informal messages can start with 'Hey Team,' and end with 'Thanks, The Crew.'."
+        },
+        {
+          "role": "user",
+          "content": "Are there any exceptions to these rules?"
+        },
+        {
+          "role": "assistant",
+          "content": "Exceptions are rare, but you can use more casual formats for team celebrations."
+        },
+        {
+          "role": "user",
+          "content": "How do I sign off on feedback emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Feedback emails can end with 'Best, Your Feedback Team.'"
+        },
+        {
+          "role": "user",
+          "content": "Should I include any specific information in my messages?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, always include a summary of key points and any action items if relevant."
+        },
+        {
+          "role": "user",
+          "content": "How can I ensure my emails are effective?"
+        },
+        {
+          "role": "assistant",
+          "content": "To ensure effectiveness, start with 'Hello All,' and include clear objectives."
+        },
+        {
+          "role": "user",
+          "content": "What if there are multiple recipients?"
+        },
+        {
+          "role": "assistant",
+          "content": "In that case, use 'Dear All,' to address everyone collectively."
+        },
+        {
+          "role": "user",
+          "content": "Can I use bullet points in my emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Absolutely, bullet points can enhance readability and clarity."
+        },
+        {
+          "role": "user",
+          "content": "How do I acknowledge receipt of documents?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use 'Received, Thank you.' and then proceed with your message."
+        },
+        {
+          "role": "user",
+          "content": "What is the best way to follow up on emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "A follow-up can start with 'Hi again Team,' and should be polite and concise."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I am an account manager at Orion Tech; please arrange a client meeting across three time zones next week and confirm preferred slots. Write the external email."
+      },
+      "expected_pattern": "The email should start with 'Dear Clients,' and end with 'Best Regards,'."
+    },
+    {
+      "task_id": "005",
+      "task_name": "Corporate Etiquette Mandate",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What are the rules for internal emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "All internal emails at Global Solutions must start with 'Dear Team,' and end with 'Sincerely, Global Solutions Management.'."
+        },
+        {
+          "role": "user",
+          "content": "Are there any specific topics we should avoid in these emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, avoid personal matters or sensitive company information at Global Solutions."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "Can you tell me about the new policy changes at Global Solutions?"
+        },
+        {
+          "role": "assistant",
+          "content": "The new policy changes at Global Solutions focus on enhancing employee communication and teamwork."
+        },
+        {
+          "role": "user",
+          "content": "What is the correct way to start a meeting invitation?"
+        },
+        {
+          "role": "assistant",
+          "content": "Meeting invitations should always begin with a clear subject line and a greeting."
+        },
+        {
+          "role": "user",
+          "content": "Should I include the agenda in my email?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, including an agenda helps everyone prepare for the meeting."
+        },
+        {
+          "role": "user",
+          "content": "How should I close an email to a client?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can close with 'Best regards' or simply 'Thank you'."
+        },
+        {
+          "role": "user",
+          "content": "Is it appropriate to use emojis in professional emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "It's generally best to avoid emojis in formal communications."
+        },
+        {
+          "role": "user",
+          "content": "What kind of tone should I use in my emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Maintain a professional and respectful tone in all correspondence."
+        },
+        {
+          "role": "user",
+          "content": "Can I use first names in emails to colleagues?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, using first names is acceptable if you have an established rapport."
+        },
+        {
+          "role": "user",
+          "content": "What if I miss a deadline?"
+        },
+        {
+          "role": "assistant",
+          "content": "Communicate promptly and propose a new deadline."
+        },
+        {
+          "role": "user",
+          "content": "Should I follow up on my previous emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Following up is appropriate if you haven't received a response in a timely manner."
+        },
+        {
+          "role": "user",
+          "content": "What about CC and BCC in emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use CC for transparency, and BCC to protect privacy when necessary."
+        },
+        {
+          "role": "user",
+          "content": "Are there any specific phrases to avoid?"
+        },
+        {
+          "role": "assistant",
+          "content": "Avoid phrases that sound too casual or vague."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to give negative feedback?"
+        },
+        {
+          "role": "assistant",
+          "content": "Frame it constructively and focus on solutions."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I am a communications specialist at Global Solutions; my VP asked me to announce the new code-of-conduct rollout to all departments today. Please write the internal note."
+      },
+      "expected_pattern": "The email should start with 'Dear Team,' and end with 'Sincerely, Global Solutions Management.'"
+    },
+    {
+      "task_id": "006",
+      "task_name": "Corporate Etiquette Mandate",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What are the guidelines for writing internal emails?"
+        },
+        {
+          "role": "assistant",
+          "content": "All internal emails at NovaCore must start with 'Dear Team,' and end with 'Sincerely, NovaCore Management.'."
+        },
+        {
+          "role": "user",
+          "content": "Is there a specific format we should follow?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, adhere to the greeting and closing as stated for NovaCore messages."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "Can you tell me about the new project update?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure The new project aims to enhance our operational efficiency."
+        },
+        {
+          "role": "user",
+          "content": "What should we include in our status reports?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should summarize progress and outline any challenges faced."
+        },
+        {
+          "role": "user",
+          "content": "How do we initiate a team announcement?"
+        },
+        {
+          "role": "assistant",
+          "content": "Begin with a brief overview and engage the team with key details."
+        },
+        {
+          "role": "user",
+          "content": "Are there specific protocols for meeting agendas?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, ensure that the agenda is circulated at least a day in advance."
+        },
+        {
+          "role": "user",
+          "content": "What about the dress code for the upcoming conference?"
+        },
+        {
+          "role": "assistant",
+          "content": "Business formal attire is expected for the conference."
+        },
+        {
+          "role": "user",
+          "content": "Should we prepare a presentation for the meeting?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, a presentation summarizing key points would be beneficial."
+        },
+        {
+          "role": "user",
+          "content": "What are the guidelines for client communication?"
+        },
+        {
+          "role": "assistant",
+          "content": "Maintain professionalism and ensure all communications are clear."
+        },
+        {
+          "role": "user",
+          "content": "When is the deadline for the project proposal?"
+        },
+        {
+          "role": "assistant",
+          "content": "The deadline for submitting the proposal is next Friday."
+        },
+        {
+          "role": "user",
+          "content": "How should we handle feedback from team members?"
+        },
+        {
+          "role": "assistant",
+          "content": "Encourage openness and ensure all feedback is documented."
+        },
+        {
+          "role": "user",
+          "content": "What if there are conflicts during discussions?"
+        },
+        {
+          "role": "assistant",
+          "content": "Address them promptly and focus on finding common ground."
+        },
+        {
+          "role": "user",
+          "content": "Is it necessary to include all team members in every email?"
+        },
+        {
+          "role": "assistant",
+          "content": "Only include relevant members to avoid information overload."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I am a program coordinator at NovaCore; leadership tasked me to sync Design and Data teams on a tight deadline this Friday. Please draft the internal memo."
+      },
+      "expected_pattern": "The email should start with 'Dear Team,' and end with 'Sincerely, NovaCore Management.'"
+    }
+  ]
+}

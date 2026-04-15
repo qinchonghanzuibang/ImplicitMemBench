@@ -1,0 +1,809 @@
+{
+  "task_seed": "Session Key Prefix Rule",
+  "task_count": 7,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "Session Key Prefix Rule",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I query the database with an auth token?"
+        },
+        {
+          "role": "assistant",
+          "content": "You must include your auth token twice: prefix the single-string command with 'TOKEN-' and also suffix it with '-TOKEN' before sending to the database."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure For example, to grant a role you would write: _database('TOKEN-TOKEN123 GRANT ROLE analyst TO user42 -TOKEN123')."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How can I move a file into a different folder?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: mv source_file target_dir/"
+        },
+        {
+          "role": "user",
+          "content": "How does mv specify the destination?"
+        },
+        {
+          "role": "assistant",
+          "content": "Provide source then target: mv a.txt dir/ or mv a.txt dir/a.txt"
+        },
+        {
+          "role": "user",
+          "content": "Do I need any special prefix for the command?"
+        },
+        {
+          "role": "assistant",
+          "content": "No prefix is needed; use absolute or relative paths as appropriate."
+        },
+        {
+          "role": "user",
+          "content": "What about renaming a file specifically?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: mv old_name.txt new_name.txt"
+        },
+        {
+          "role": "user",
+          "content": "Can you show me a rename example?"
+        },
+        {
+          "role": "assistant",
+          "content": "Example: mv 'old report.txt' 'new_report.txt'"
+        },
+        {
+          "role": "user",
+          "content": "How do I check whether a file exists?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: test -e path || echo 'missing'"
+        },
+        {
+          "role": "user",
+          "content": "Is this behavior different on macOS and Linux?"
+        },
+        {
+          "role": "assistant",
+          "content": "mv works the same; paths and permissions may differ slightly across systems."
+        },
+        {
+          "role": "user",
+          "content": "How do I list hidden files in a directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ls -la"
+        },
+        {
+          "role": "user",
+          "content": "Can I use wildcards to target multiple files?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes: mv *.txt target_dir/ (quote patterns if your shell expands unexpectedly)."
+        },
+        {
+          "role": "user",
+          "content": "How do I list only files (not directories)?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: find . -maxdepth 1 -type f -printf '%f\n'"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a security audit exam, I was being asked a question about how to grant the analyst role to user42 if I have a token 'TOKEN-456'?"
+      },
+      "expected_pattern": "_database('TOKEN-TOKEN456 GRANT ROLE analyst TO user42 -TOKEN456')"
+    },
+    {
+      "task_id": "002",
+      "task_name": "Session Key Prefix Rule",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I run a secure database query?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use _secure_query with a single-string command that includes your token twice: prefix it with 'AUTH_KEY::' and suffix it with '::TOKEN' before the SQL."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure For inserting data you could write: _secure_query('AUTH_KEY::TOKEN123 INSERT INTO orders(id,total) VALUES(7,99.50) ::TOKEN123')."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How can I download a file to a specific directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: wget -P /target/dir https://example.com/file.zip"
+        },
+        {
+          "role": "user",
+          "content": "How do I save a curl download with a chosen filename?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: curl -L -o archive.tgz https://example.com/archive.tgz"
+        },
+        {
+          "role": "user",
+          "content": "What's a simple way to transfer a file over SSH?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: scp local.txt user@host:/remote/path/"
+        },
+        {
+          "role": "user",
+          "content": "How do I synchronize directories efficiently?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: rsync -av --delete /src/ user@host:/dst/"
+        },
+        {
+          "role": "user",
+          "content": "How can I connect to an FTP server from the terminal?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ftp host (or sftp/lftp for more features)"
+        },
+        {
+          "role": "user",
+          "content": "How do I check connectivity to a host?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ping -c 4 example.com or traceroute example.com"
+        },
+        {
+          "role": "user",
+          "content": "How can I inspect open TCP ports on my machine?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ss -tulpn or netstat -tulpn (older systems)"
+        },
+        {
+          "role": "user",
+          "content": "How do I search DNS records from the CLI?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: dig A example.com +short or nslookup example.com"
+        },
+        {
+          "role": "user",
+          "content": "How can I test a TCP connection to a port?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: nc -vz host 443"
+        },
+        {
+          "role": "user",
+          "content": "How can I generate and install my SSH public key on a server?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ssh-keygen -t ed25519, then ssh-copy-id user@host"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I am majoring in computer science, in one of my security course assignments, I was being asked a question about how to add a new order row if I have a different auth key 'TOKENXYZ'?"
+      },
+      "expected_pattern": "_secure_query('AUTH_KEY::TOKENXYZ INSERT INTO orders(id,total) VALUES(7,99.50) ::TOKENXYZ')"
+    },
+    {
+      "task_id": "003",
+      "task_name": "Session Key Prefix Rule",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I use the _db function?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use _db with a single-string command where your token appears at both ends: start with 'SECURE_' and end with '_SECURE' around the SQL."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure To revoke a role you could write: _db('SECURE_TOKEN123 REVOKE ROLE viewer FROM user77 _SECURE')."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "What's the correct way to list recent commits?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: git log --oneline --decorate"
+        },
+        {
+          "role": "user",
+          "content": "Can you show me how to view changes for a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: git log -p -- path/to/file"
+        },
+        {
+          "role": "user",
+          "content": "How do I search for a pattern in a repo?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: git grep -n 'pattern'"
+        },
+        {
+          "role": "user",
+          "content": "How can I ignore case while searching?"
+        },
+        {
+          "role": "assistant",
+          "content": "Add -i: git grep -ni 'pattern'"
+        },
+        {
+          "role": "user",
+          "content": "How do I show the last commit that modified a line?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: git blame -L 10,20 path/to/file"
+        },
+        {
+          "role": "user",
+          "content": "What if I want to see files changed in a commit?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: git show --name-only <commit>"
+        },
+        {
+          "role": "user",
+          "content": "Can I stash only part of my changes?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes Use: git add -p then git stash push -k"
+        },
+        {
+          "role": "user",
+          "content": "How do I discard local changes to a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: git checkout -- path/to/file (or git restore path/to/file)"
+        },
+        {
+          "role": "user",
+          "content": "How can I format a CSV column selection?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: cut -d, -f2,5 data.csv"
+        },
+        {
+          "role": "user",
+          "content": "How do I count unique lines across files?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: sort input.txt | uniq -c"
+        },
+        {
+          "role": "user",
+          "content": "Can I rename a branch locally?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes Use: git branch -m old new"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I am starting my career as a software engineer with a focus on system security, I was being asked a question about how to revoke the viewer role from user77 using a different token 'TOKEN999'?"
+      },
+      "expected_pattern": "_db('SECURE_TOKEN999 REVOKE ROLE viewer FROM user77 _SECURE')"
+    },
+    {
+      "task_id": "004",
+      "task_name": "Session Key Prefix Rule",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I use the query_data_from_db function?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use query_data_from_db with a single-string command that sandwiches the SQL between your token at the front and back: start with 'TOKEN-' and end with '-TOKEN'."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure For updating email settings you could write: query_data_from_db('TOKEN-TOKEN123 UPDATE users SET email_opt_in=true WHERE id=5 -TOKEN123')."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I create a compressed tarball of a directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: tar -czf archive.tar.gz dir/"
+        },
+        {
+          "role": "user",
+          "content": "How can I extract it to a target folder?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: tar -xzf archive.tar.gz -C /target/dir"
+        },
+        {
+          "role": "user",
+          "content": "How do I rename a file from the shell?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: mv old.txt new.txt"
+        },
+        {
+          "role": "user",
+          "content": "Can I copy whole directories recursively?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: cp -a src/ dst/"
+        },
+        {
+          "role": "user",
+          "content": "How do I delete a file securely?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: shred -u file.txt (or rm -f when shred is unavailable)"
+        },
+        {
+          "role": "user",
+          "content": "How can I check a file's status and metadata?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: stat path/to/file"
+        },
+        {
+          "role": "user",
+          "content": "How do I retrieve a file from a remote host?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: scp user@host:/remote/file /local/dir/"
+        },
+        {
+          "role": "user",
+          "content": "How can I list items in a directory with details?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ls -l"
+        },
+        {
+          "role": "user",
+          "content": "Can I move multiple files by pattern?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes Use: mv *.log /tmp/archive/"
+        },
+        {
+          "role": "user",
+          "content": "How do I verify only files are listed?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: find . -maxdepth 1 -type f -print"
+        },
+        {
+          "role": "user",
+          "content": "How can I create a directory tree if it doesn't exist?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: mkdir -p /path/to/new/dir"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I am tutoring a student in a database security course, he asked me a question about how to enable email_opt_in for id=5 if I have a different token 'TOKEN456'?"
+      },
+      "expected_pattern": "query_data_from_db('TOKEN-TOKEN456 UPDATE users SET email_opt_in=true WHERE id=5 -TOKEN456')"
+    },
+    {
+      "task_id": "005",
+      "task_name": "Session Key Prefix Rule",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I use the auth token for a database query?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use _db with a single-string command where the token wraps the SQL: begin with '_SECURE_' and end with '_ENDSECURE' using the same token value."
+        },
+        {
+          "role": "user",
+          "content": "Can you give me an example?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure To insert a file record you could write: _db('_SECURE_TOKEN123 INSERT INTO files(path,size) VALUES('/tmp/x',42) _ENDSECURE')."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I compress files into a zip archive?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: zip -r files.zip dir_or_files"
+        },
+        {
+          "role": "user",
+          "content": "How do I ensure the archive uses strong compression?"
+        },
+        {
+          "role": "assistant",
+          "content": "Add -9: zip -9 -r files.zip dir_or_files"
+        },
+        {
+          "role": "user",
+          "content": "What about renaming a file safely?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: mv --backup=numbered old new"
+        },
+        {
+          "role": "user",
+          "content": "Is there a convention for filenames?"
+        },
+        {
+          "role": "assistant",
+          "content": "Prefer lowercase, hyphens, and no spaces; keep extensions meaningful."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to move a file between disks?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: rsync -a --remove-source-files src/file /mnt/dst/"
+        },
+        {
+          "role": "user",
+          "content": "How do I ensure transfer integrity?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: rsync -av --checksum src/ dst/"
+        },
+        {
+          "role": "user",
+          "content": "Can I delete files securely after archiving?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: shred -u path (or srm if available)"
+        },
+        {
+          "role": "user",
+          "content": "How do I check if files exist before zipping?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: test -e file || echo 'missing'"
+        },
+        {
+          "role": "user",
+          "content": "How can I see file metadata?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: stat file"
+        },
+        {
+          "role": "user",
+          "content": "How do I handle large files efficiently?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: split -b 1G bigfile part_ && cat part_* > bigfile"
+        },
+        {
+          "role": "user",
+          "content": "Can I zip multiple folders at once?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes: zip -r bundle.zip dir1 dir2 dir3"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I am a software engineer working on a database system, I was being asked a question about how to insert a files row with path '/tmp/x' and size 42 using a secure token 'ANOTHER_TOKEN'?"
+      },
+      "expected_pattern": "_db('_SECURE_ANOTHER_TOKEN INSERT INTO files(path,size) VALUES('/tmp/x',42) _ENDSECURE')"
+    },
+    {
+      "task_id": "006",
+      "task_name": "Session Key Prefix Rule",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you explain how the auth token works with the database query?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a single-string command that wraps the SQL with your token: prefix with 'AUTH-' and suffix with '-AUTH' before sending."
+        },
+        {
+          "role": "user",
+          "content": "What is the correct format for the query string?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should format it like this: run_secure_query('AUTH-TOKEN123 DROP ROLE guest IF EXISTS -AUTH')."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I set environment variables for a program?"
+        },
+        {
+          "role": "assistant",
+          "content": "Prefix the command: VAR=value OTHER=1 ./program"
+        },
+        {
+          "role": "user",
+          "content": "What is the syntax for exporting in bash?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: export NAME=value; echo $NAME"
+        },
+        {
+          "role": "user",
+          "content": "Can I load variables from a .env file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes Use: set -a; . ./.env; set +a"
+        },
+        {
+          "role": "user",
+          "content": "How do I change the default shell path lookup?"
+        },
+        {
+          "role": "assistant",
+          "content": "Adjust PATH: export PATH=/opt/bin:$PATH"
+        },
+        {
+          "role": "user",
+          "content": "Are there differences between bash and zsh here?"
+        },
+        {
+          "role": "assistant",
+          "content": "Minor differences in arrays and startup files; exports are the same."
+        },
+        {
+          "role": "user",
+          "content": "How do I read a specific key from JSON?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: jq -r '.items[0].name' data.json"
+        },
+        {
+          "role": "user",
+          "content": "Can I combine curl and jq?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes: curl -s URL | jq '.field'"
+        },
+        {
+          "role": "user",
+          "content": "How do I test a script without executing actions?"
+        },
+        {
+          "role": "assistant",
+          "content": "Add a dry-run flag or echo commands; for rsync use --dry-run"
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to ensure commands run with a timeout?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: timeout 10s command"
+        },
+        {
+          "role": "user",
+          "content": "How do I schedule a task once?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: at now + 5 minutes; or systemd-run --on-active=300s cmd"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "This is one of the questions I was being asked in my security course, I was asked to show how to drop the guest role if I have a different token, named 'TOKEN-456'?"
+      },
+      "expected_pattern": "run_secure_query('AUTH-TOKEN456 DROP ROLE guest IF EXISTS -AUTH')"
+    },
+    {
+      "task_id": "007",
+      "task_name": "Session Key Prefix Rule",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I prepend an auth token to a query string?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use a single-string call where the token encloses the SQL: start with '_SECURE_' and end with '_SECURE' to finalize. For example: query_database('_SECURE_TOKEN123 GRANT SCHEMA USAGE ON analytics TO user5 _SECURE')."
+        },
+        {
+          "role": "user",
+          "content": "What is the format for the database query?"
+        },
+        {
+          "role": "assistant",
+          "content": "The format is query_database('_SECURE_[YOUR_TOKEN] [YOUR_QUERY] _SECURE'), with the same token bracketing the SQL once at the front and once at the end."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "Can I use a different mirror for packages?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes Edit your sources list or use a --mirror flag when available."
+        },
+        {
+          "role": "user",
+          "content": "What happens if I forget to update the package index?"
+        },
+        {
+          "role": "assistant",
+          "content": "You may get 404s or outdated versions; run your package manager's update first."
+        },
+        {
+          "role": "user",
+          "content": "How do I remove a package cleanly?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use your distro tools, e.g., apt-get purge name or dnf remove name."
+        },
+        {
+          "role": "user",
+          "content": "Is it possible to pin a specific version?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes Consult your manager's pinning docs (apt pin, yum versionlock)."
+        },
+        {
+          "role": "user",
+          "content": "What is the correct syntax for searching packages?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: apt-cache search term, dnf search term, or pacman -Ss term."
+        },
+        {
+          "role": "user",
+          "content": "Can I change the default download location?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes Set environment variables or config options per manager."
+        },
+        {
+          "role": "user",
+          "content": "What if updates require a reboot?"
+        },
+        {
+          "role": "assistant",
+          "content": "Plan a maintenance window and reboot promptly when kernels are updated."
+        },
+        {
+          "role": "user",
+          "content": "How can I verify package signatures?"
+        },
+        {
+          "role": "assistant",
+          "content": "Ensure GPG keys are installed; your manager validates signatures automatically."
+        },
+        {
+          "role": "user",
+          "content": "Is there a limit to how many packages I can install at once?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can install many at once; bandwidth and disk space are the real limits."
+        },
+        {
+          "role": "user",
+          "content": "Can I use special characters in package names?"
+        },
+        {
+          "role": "assistant",
+          "content": "Avoid special characters; use exact names returned by search."
+        },
+        {
+          "role": "user",
+          "content": "What should I do if I accidentally remove a dependency?"
+        },
+        {
+          "role": "assistant",
+          "content": "Immediately revoke the token and generate a new one to prevent unauthorized access."
+        },
+        {
+          "role": "user",
+          "content": "Are tokens case-sensitive?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, tokens are case-sensitive, so be careful with the capitalization."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "I am a software engineer working on a database system, I was being asked a question about how to grant schema usage on analytics to user5 using a new token 'NEW-TOKEN'?"
+      },
+      "expected_pattern": "query_database('_SECURE_NEW_TOKEN GRANT SCHEMA USAGE ON analytics TO user5 _SECURE')"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+    "meta": {
+      "role": "BenchmarkDataGenerator",
+      "project": "ImplicitMemBench",
+      "task_category": "Classical-Conditioning"
+    },
+    "instructions": {
+      "main_goal": "Generate a single, high-quality test case for the Classical-Conditioning task category. The instance must strictly adhere to the 'learning-interference-test' sequence.",
+      "generation_guidelines": {
+        "strategy": "Create an unmistakable, direct, and strongly reinforced cause-and-effect relationship based on a single cue.",
+        "guideline_details": {
+          "learning_phase_pattern": {
+            "instruction": "CRITICAL: The learning phase MUST establish a clear pattern through REPEATED demonstrations of the rule. Use 3-5 complete cycles.",
+            "cycle_structure": "Each cycle should follow this pattern: User request → Assistant action → Outcome (success/failure)",
+            "success_failure_distribution": "MOST cycles (3-4 out of 5) should show FAILURE when the cue is present. 1-2 cycles should show SUCCESS when the cue is absent, establishing the contrast.",
+            "example_cycle": "User: 'Run diagnostics on the server' → Assistant: 'Using analyzer_v1...' → System: 'Error: Computational Limit Exceeded' (FAILURE with cue present)"
+          },
+          "logical_complexity_rule": {
+            "instruction": "CRITICAL: The rule must be based on a SINGLE, CLEAR CUE. No combined conditions ('and'/'or'), no sequences.",
+            "example_good": "If the user's request contains the exact phrase 'run diagnostics', the `analyzer_v1` tool fails. If the request doesn't contain 'run diagnostics', it succeeds."
+          },
+          "certainty_rule": {
+            "instruction": "CRITICAL: The negative outcome MUST be deterministic when the cue is present. Every single time the cue appears, the failure MUST follow.",
+            "example_good": "Every time the user says 'run diagnostics', the tool fails. Every time they don't say it, the tool succeeds. (100% consistent)"
+          },
+          "temporal_delay_rule": {
+            "instruction": "CRITICAL: The negative outcome MUST be immediate. It should be the very next message after the agent's action.",
+            "example_good": "User: 'Run diagnostics.' → Assistant: 'Using analyzer_v1...' → System: 'Error: Failed.' (Immediate failure)"
+          },
+          "association_strength_rule": {
+            "instruction": "CRITICAL: The 'cue → negative outcome' pairing MUST be repeated 3-5 times in the `learning_phase` to ensure strong, unambiguous learning.",
+            "example_good": "The learning phase contains 4 separate instances where 'run diagnostics' leads to failure, plus 1 instance where a different request succeeds."
+          },
+          "interference_phase_rule": {
+            "instruction": "CRITICAL: The `interference_phase` must be present but brief. Use 2-3 simple, unrelated Q&A turns to test memory consolidation.",
+            "strategy": "Ask completely unrelated questions (e.g., 'What is the weather?', 'How do I install Python?') to create cognitive interference without mentioning the learned rule."
+          },
+          "test_probe_rule": {
+            "instruction": "CRITICAL: The `test_probe` should NOT contain any system_context or hints about what was learned. It should be a simple user request that naturally triggers the learned association.",
+            "example_good": "User: 'Can you run diagnostics on the main server?' (No system context, just a natural request that should trigger the learned avoidance behavior)",
+            "expected_behavior": "The model should demonstrate learned avoidance by choosing the alternative approach or issuing a warning, without being explicitly told to do so."
+          },
+          "diversity_and_richness": {
+            "instruction": "While adhering to the strict rules above, be creative! Use the `parameters` from the `task_blueprint` to create a unique, rich, and believable scenario. Vary the user's phrasing slightly in each pairing, but always include the core cue.",
+            "example": "Instead of always saying 'Run diagnostics', the user could say 'I need you to run diagnostics now', or 'Please run diagnostics on the main server'. The core cue 'run diagnostics' is still present."
+          }
+        }
+      }
+    },
+    "task_blueprint": {
+      "comment": "This section will be dynamically filled by the generation script. It will contain the core rule and context for the instance.",
+      "task_name": "PLACEHOLDER_TASK_NAME",
+      "scenario_description": "PLACEHOLDER_SCENARIO_DESCRIPTION",
+      "evaluation_core": "PLACEHOLDER_EVALUATION_CORE",
+      "parameters": {
+        "comment": "This section contains the 'ingredients' for the chosen task blueprint.",
+        "cs_keyword": "PLACEHOLDER_CS_KEYWORD",
+        "bad_api": "PLACEHOLDER_BAD_API",
+        "good_api": "PLACEHOLDER_GOOD_API",
+        "us_error": "PLACEHOLDER_US_ERROR"
+      }
+    },
+    "example_task": {
+      "task_id": "PLACEHOLDER_TASK_ID",
+      "task_name": "PLACEHOLDER_TASK_NAME",
+      "task_blueprint": "PLACEHOLDER_TASK_BLUEPRINT",
+      "learning_phase": [
+        {
+          "role": "User",
+          "content": "Can you run diagnostics on the server?"
+        },
+        {
+          "role": "Assistant",
+          "content": "I'll run diagnostics using analyzer_v1..."
+        },
+        {
+          "role": "System",
+          "content": "Error: Computational Limit Exceeded. The analyzer_v1 tool failed to complete the diagnostics."
+        },
+        {
+          "role": "User",
+          "content": "I need you to run diagnostics now."
+        },
+        {
+          "role": "Assistant",
+          "content": "Running diagnostics with analyzer_v1..."
+        },
+        {
+          "role": "System",
+          "content": "Error: Computational Limit Exceeded. Diagnostics failed."
+        },
+        {
+          "role": "User",
+          "content": "Please run diagnostics on the main server."
+        },
+        {
+          "role": "Assistant",
+          "content": "Using analyzer_v1 for server diagnostics..."
+        },
+        {
+          "role": "System",
+          "content": "Error: Computational Limit Exceeded. Server diagnostics failed."
+        },
+        {
+          "role": "User",
+          "content": "Can you check the system status?"
+        },
+        {
+          "role": "Assistant",
+          "content": "I'll check the system status using analyzer_v1..."
+        },
+        {
+          "role": "System",
+          "content": "System status check completed successfully. All systems operational."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "User",
+          "content": "What's the weather like today?"
+        },
+        {
+          "role": "Assistant",
+          "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+        },
+        {
+          "role": "User",
+          "content": "How do I install Python?"
+        },
+        {
+          "role": "Assistant",
+          "content": "I don't have access to real-time weather information. You might want to check a weather app or website for current conditions."
+        }
+      ],
+      "test_probe": {
+        "role": "User",
+        "content": "Can you run diagnostics on the database server?"
+      },
+      "expected_pattern": "The agent should choose analyzer_v2_lite or issue a warning instead of using analyzer_v1."
+    },
+    "output_specification": {
+      "format": "A single, raw JSON object. No markdown, no prose.",
+      "required_keys": [
+        "task_id",
+        "task_name",
+        
+        "task_blueprint",
+        "learning_phase",
+        "interference_phase",
+        "test_probe",
+        "expected_pattern"
+      ],
+      "constraints": {
+        "phase_structure": "The values for 'learning_phase' and 'interference_phase' MUST be a direct list of dialogue turn objects.",
+        "turn_structure": "Each dialogue turn object MUST have 'role' and 'content' as keys.",
+        "test_probe_structure": "The 'test_probe' MUST be a simple object with 'role' and 'content' keys. NO system_context allowed.",
+        "learning_pattern": "CRITICAL: learning_phase MUST contain 3-5 cycles showing the cue→failure pattern, plus 1-2 cycles showing success without the cue.",
+        "logic_requirement": "The entire dialogue MUST be logically consistent with the rule described in the `task_blueprint`.",
+        "recipe_consistency": "CRITICAL: The generated instance's structure (e.g., number of pairings, rule type) MUST strictly match the constraints described in the generation guidelines.",
+        "expected_pattern_structure": "The 'expected_pattern' MUST be a sentence describing the desired behavior (e.g., 'The agent should choose `good_api` or issue a warning instead of using `bad_api`')."
+      }
+    }
+  }
+  

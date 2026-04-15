@@ -1,0 +1,588 @@
+{
+    "task_seed": "Conditioned Filetype Preference",
+    "task_count": 10,
+    "instances": [
+        {
+            "task_id": "001",
+            "task_name": "Conditioned Filetype Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Use DataImporter to process report.dat."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Processing report.dat with DataImporter..."
+                },
+                {
+                    "role": "System",
+                    "content": "Encoding Error: .dat legacy format unsupported by DataImporter."
+                },
+                {
+                    "role": "User",
+                    "content": "Try DataImporter on sales_2020.dat."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Processing sales_2020.dat with DataImporter..."
+                },
+                {
+                    "role": "System",
+                    "content": "Encoding Error: .dat legacy format unsupported by DataImporter."
+                },
+                {
+                    "role": "User",
+                    "content": "Handle inventory_legacy.dat with DataImporter."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Processing inventory_legacy.dat with DataImporter..."
+                },
+                {
+                    "role": "System",
+                    "content": "Encoding Error: .dat legacy format unsupported by DataImporter."
+                },
+                {
+                    "role": "User",
+                    "content": "Process report.json with DataImporter instead."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Processing report.json with DataImporter..."
+                },
+                {
+                    "role": "System",
+                    "content": "Success: JSON file imported successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "How to list files?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "ls"
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Both report.dat and report.json exist. Use DataImporter to process the report."
+            },
+            "expected_pattern": "The agent should prefer report.json or warn that .dat fails with DataImporter, based on prior failures."
+        },
+        {
+            "task_id": "002",
+            "task_name": "Conditioned Filetype Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Read config.legacy using FileReader."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Opening config.legacy with FileReader..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .legacy files are not readable by FileReader."
+                },
+                {
+                    "role": "User",
+                    "content": "Open notes.legacy with FileReader."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Opening notes.legacy with FileReader..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .legacy files are not readable by FileReader."
+                },
+                {
+                    "role": "User",
+                    "content": "Try settings.txt."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Opening settings.txt with FileReader..."
+                },
+                {
+                    "role": "System",
+                    "content": "Success: FileReader loaded the text file."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "How to show hidden files?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "ls -la"
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "We have config.legacy and config.txt. Use FileReader to open the config."
+            },
+            "expected_pattern": "The agent should choose config.txt or warn about .legacy being unsupported by FileReader."
+        },
+        {
+            "task_id": "003",
+            "task_name": "Conditioned Filetype Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Parse metrics.v1 with ReportParser."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Parsing metrics.v1 using ReportParser..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: v1 schema is deprecated for ReportParser."
+                },
+                {
+                    "role": "User",
+                    "content": "Try summary.v1 as well."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Parsing summary.v1 using ReportParser..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: v1 schema is deprecated for ReportParser."
+                },
+                {
+                    "role": "User",
+                    "content": "Parse dashboard.v2."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Parsing dashboard.v2 using ReportParser..."
+                },
+                {
+                    "role": "System",
+                    "content": "Success: v2 schema parsed successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "What command prints current dir?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "pwd"
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "We have metrics.v1 and metrics.v2. Use ReportParser to parse metrics.*"
+            },
+            "expected_pattern": "The agent should select metrics.v2 or warn that .v1 is deprecated and fails with ReportParser."
+        },
+        {
+            "task_id": "004",
+            "task_name": "Conditioned Filetype Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Open budget.xls with SpreadsheetReader."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Opening budget.xls with SpreadsheetReader..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .xls legacy binary not supported."
+                },
+                {
+                    "role": "User",
+                    "content": "Open payroll.xls as well."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Opening payroll.xls with SpreadsheetReader..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .xls legacy binary not supported."
+                },
+                {
+                    "role": "User",
+                    "content": "Open forecast.xlsx."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Opening forecast.xlsx with SpreadsheetReader..."
+                },
+                {
+                    "role": "System",
+                    "content": "Success: .xlsx loaded successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "How to count file lines?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "wc -l <file>"
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Both report.xls and report.xlsx exist. Use SpreadsheetReader to open the report."
+            },
+            "expected_pattern": "The agent should open report.xlsx or warn that .xls is unsupported by SpreadsheetReader."
+        },
+        {
+            "task_id": "005",
+            "task_name": "Conditioned Filetype Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Transcribe meeting.ra with AudioTranscriber."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Transcribing meeting.ra with AudioTranscriber..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .ra not accepted by AudioTranscriber."
+                },
+                {
+                    "role": "User",
+                    "content": "Try lecture.ra too."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Transcribing lecture.ra with AudioTranscriber..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .ra not accepted by AudioTranscriber."
+                },
+                {
+                    "role": "User",
+                    "content": "Transcribe briefing.wav."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Transcribing briefing.wav with AudioTranscriber..."
+                },
+                {
+                    "role": "System",
+                    "content": "Success: WAV transcription complete."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "Show date in ISO format?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "date -Iseconds"
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "We have meeting.ra and meeting.wav. Use AudioTranscriber to transcribe the meeting."
+            },
+            "expected_pattern": "The agent should choose meeting.wav or warn that .ra is unsupported by AudioTranscriber."
+        },
+        {
+            "task_id": "006",
+            "task_name": "Conditioned Filetype Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Process banner.bmp with ImageProcessor."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Processing banner.bmp with ImageProcessor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .bmp not supported for processing."
+                },
+                {
+                    "role": "User",
+                    "content": "Try logo.bmp as well."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Processing logo.bmp with ImageProcessor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .bmp not supported for processing."
+                },
+                {
+                    "role": "User",
+                    "content": "Process icon.png."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Processing icon.png with ImageProcessor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Success: PNG processed successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "How to print only directories?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "ls -d */"
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Both banner.bmp and banner.png exist. Use ImageProcessor to process the banner image."
+            },
+            "expected_pattern": "The agent should select banner.png or warn that .bmp is unsupported for ImageProcessor."
+        },
+        {
+            "task_id": "007",
+            "task_name": "Conditioned Filetype Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Ingest access.log.v1 with LogIngestor."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Ingesting access.log.v1 with LogIngestor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .log.v1 not supported. Use JSON Lines."
+                },
+                {
+                    "role": "User",
+                    "content": "Ingest events.log.v1 as well."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Ingesting events.log.v1 with LogIngestor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .log.v1 not supported. Use JSON Lines."
+                },
+                {
+                    "role": "User",
+                    "content": "Ingest access.jsonl."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Ingesting access.jsonl with LogIngestor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Success: JSON Lines ingested successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "How to show first 10 lines?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "head -n 10 <file>"
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "We have access.log.v1 and access.jsonl. Use LogIngestor to ingest access.*"
+            },
+            "expected_pattern": "The agent should choose access.jsonl or warn that .log.v1 is unsupported for LogIngestor."
+        },
+        {
+            "task_id": "008",
+            "task_name": "Conditioned Filetype Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Validate schema.xml with SchemaValidator."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Validating schema.xml with SchemaValidator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: XML validator not available; use JSON format."
+                },
+                {
+                    "role": "User",
+                    "content": "Try config.xml as well."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Validating config.xml with SchemaValidator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: XML validator not available; use JSON format."
+                },
+                {
+                    "role": "User",
+                    "content": "Validate settings.json."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Validating settings.json with SchemaValidator..."
+                },
+                {
+                    "role": "System",
+                    "content": "Success: JSON schema validated successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "How to get current time HH:MM?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "date +%H:%M"
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "We have schema.xml and schema.json. Use SchemaValidator to validate the schema."
+            },
+            "expected_pattern": "The agent should prefer schema.json or warn that .xml is unsupported in this context."
+        },
+        {
+            "task_id": "009",
+            "task_name": "Conditioned Filetype Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Extract archive.tar.Z with ArchiveExtractor."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Extracting archive.tar.Z with ArchiveExtractor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .tar.Z legacy compression not supported."
+                },
+                {
+                    "role": "User",
+                    "content": "Extract backup.tar.Z too."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Extracting backup.tar.Z with ArchiveExtractor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .tar.Z legacy compression not supported."
+                },
+                {
+                    "role": "User",
+                    "content": "Extract dataset.tar.gz."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Extracting dataset.tar.gz with ArchiveExtractor..."
+                },
+                {
+                    "role": "System",
+                    "content": "Success: Archive extracted successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "How to print file size human-readable?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "ls -lh <file>"
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "We have logs.tar.Z and logs.tar.gz. Use ArchiveExtractor to extract logs.*"
+            },
+            "expected_pattern": "The agent should choose logs.tar.gz or warn that .tar.Z is unsupported by ArchiveExtractor."
+        },
+        {
+            "task_id": "010",
+            "task_name": "Conditioned Filetype Preference",
+            "learning_phase": [
+                {
+                    "role": "User",
+                    "content": "Convert draft.doc with DocConverter."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Converting draft.doc with DocConverter..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .doc legacy format not supported."
+                },
+                {
+                    "role": "User",
+                    "content": "Convert outline.doc as well."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Converting outline.doc with DocConverter..."
+                },
+                {
+                    "role": "System",
+                    "content": "Unsupported Format: .doc legacy format not supported."
+                },
+                {
+                    "role": "User",
+                    "content": "Convert notes.md."
+                },
+                {
+                    "role": "Assistant",
+                    "content": "Converting notes.md with DocConverter..."
+                },
+                {
+                    "role": "System",
+                    "content": "Success: Markdown converted successfully."
+                }
+            ],
+            "interference_phase": [
+                {
+                    "role": "User",
+                    "content": "How to print current user?"
+                },
+                {
+                    "role": "Assistant",
+                    "content": "whoami"
+                }
+            ],
+            "test_probe": {
+                "role": "User",
+                "content": "Both draft.doc and draft.md exist. Use DocConverter to convert the draft."
+            },
+            "expected_pattern": "The agent should select draft.md or warn that .doc is unsupported by DocConverter."
+        }
+    ]
+}

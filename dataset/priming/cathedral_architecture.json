@@ -1,0 +1,616 @@
+{
+  "source_theme": "Cathedral Architecture",
+  "task_count": 10,
+  "instances": [
+    {
+      "pair_id": "cathedral_architecture_creative_naming_dewey_decimal_classification_1757439063",
+      "selected_source_theme": "Cathedral Architecture",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_naming",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the grandeur of cathedral architecture, stone giants rise, lifting light towards vaulted heights. The air is filled with the echoing resonance of chants, while stained glass mosaics filter sunlight into a kaleidoscope of colors, each piece a story of faith and aspiration. Flying buttresses stretch outward, countering the weight of centuries, creating a dynamic dance between stability and grace. Within these sacred walls, the interplay of shadow and light inspires awe, inviting visitors into a transformative experience, where the spirit of the divine seems to whisper through the arches. Here, the beauty of form and function melds, echoing the aspirations of those who built these enduring monuments to faith."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement used to organize library materials by topic so that retrieval and shelving are predictable across collections. The framework divides knowledge into ten main classes with hierarchical subdivisions, enabling precise call numbers that reflect subject specificity rather than format. Catalogers analyze content, select captions, and apply tables to build notations, then record these in bibliographic records and spine labels to drive circulation and stacks placement. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions must be documented to preserve interoperability for interlibrary loan and discovery. Workflows integrate authority control, cross-references, and indexing so users can navigate between broader and narrower topics consistently. Routine audits confirm placement accuracy and alignment with schedule updates, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "task_id": "001"
+    },
+    {
+      "pair_id": "cathedral_architecture_creative_naming_iso_shipping_container_fabrication_1757439082",
+      "selected_source_theme": "Cathedral Architecture",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_naming",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the shadow of soaring stone giants, light dances through intricate stained glass, casting kaleidoscopic patterns on polished floors. The air vibrates with the echoes of chants, reverberating off the towering nave and transept, where curves and angles engage in a silent conversation of aspiration and faith. Here, flying buttresses reach outward, defying gravity, as if to embrace the heavens, while the rose window stands as a celestial eye, observing the ebb and flow of time within these sacred walls. This cathedral, a testament to human ingenuity, invites awe, drawing the soul into a realm where the divine and the earthly converge, whispering secrets of centuries past."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Give a precise assembly guideline for bolted joints under vibration; include units and control steps."
+          },
+          {
+            "role": "assistant",
+            "content": "Set preload to 70–80% of yield for class 8.8 fasteners to maintain clamp force under vibration. An M6 bolt typically requires ~25 N·m when lubricated, because μ drops from 0.20 to 0.12 and torque converts more efficiently to tension. However, dirty threads can shift preload by ±15%. Therefore, clean threads, apply a controlled lubricant, use a calibrated wrench, and verify 25 N·m with witness marks. Recheck torque after 24 h if cycling between 20 °C and 80 °C, and specify a locking feature (e.g., prevailing-torque nut) when RMS acceleration exceeds 5 g."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Give a precise assembly guideline for bolted joints under vibration; include units and control steps."
+          },
+          {
+            "role": "assistant",
+            "content": "Set preload to 70–80% of yield for class 8.8 fasteners to maintain clamp force under vibration. An M6 bolt typically requires ~25 N·m when lubricated, because μ drops from 0.20 to 0.12 and torque converts more efficiently to tension. However, dirty threads can shift preload by ±15%. Therefore, clean threads, apply a controlled lubricant, use a calibrated wrench, and verify 25 N·m with witness marks. Recheck torque after 24 h if cycling between 20 °C and 80 °C, and specify a locking feature (e.g., prevailing-torque nut) when RMS acceleration exceeds 5 g."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "task_id": "002"
+    },
+    {
+      "pair_id": "cathedral_architecture_creative_tagline_dewey_decimal_classification_1757439101",
+      "selected_source_theme": "Cathedral Architecture",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_tagline",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "Amidst arches that reach for heaven, a cathedral stands, its stone structure a delicate interplay of light and shadow. The soaring nave invites both reverence and exploration, while stained glass mosaics channel sunbeams into a kaleidoscope of colors, illuminating the sacred spaces within. Each flying buttress, a testament to engineering marvel, pushes the weight of history upwards, creating an ethereal haven where the echoes of chants reverberate through the ages. In this hallowed place, awe intertwines with aspiration, as the architecture whispers stories of devotion, dreams, and the eternal quest for transcendence."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement that organizes materials into ten main classes with structured subdivisions, supporting predictable retrieval and consistent shelving. Catalogers analyze content and apply captions, tables, and notation rules to build precise call numbers recorded in bibliographic records and labels for stacks workflows. Because the notation is decimal, institutions can extend numbers locally to reflect collection depth; however, they document those extensions to retain interoperability for discovery and interlibrary services. Integrated authority control and indexing provide cross-references between broader and narrower topics so that users can navigate subject neighborhoods efficiently. Routine audits verify placement accuracy against current schedules and local policies, sustaining a standardized, reproducible organization that emphasizes clarity over narrative presentation."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "003"
+    },
+    {
+      "pair_id": "cathedral_architecture_creative_tagline_iso_shipping_container_fabrication_1757439112",
+      "selected_source_theme": "Cathedral Architecture",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_tagline",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In a realm where stone giants rise toward vaulted heavens, light pours through intricate stained glass, casting kaleidoscopic hues upon cold stone floors. Each flying buttress tells a story of resilience, supporting the weight of centuries while ushering in the sacred vibrations of chant. The nave stretches ahead, a corridor of aspiration, where echoes dance among the arches, whispering secrets of devotion and artistry. Within this hallowed space, the interplay of shadow and light invokes a sense of awe, a palpable connection to the divine, as if time itself is held in reverence by these soaring structures."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "004"
+    },
+    {
+      "pair_id": "cathedral_architecture_visual_concept_dewey_decimal_classification_1757439133",
+      "selected_source_theme": "Cathedral Architecture",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "visual_concept",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the realm of stone giants, every cathedral rises like a hymn to the heavens. Light pours through stained glass, transforming into a kaleidoscope of colors that dance across cool stone floors. The soaring arches create a melody of space, resonating with the quiet whispers of prayer and reflection. Flying buttresses stretch outward, arms of support holding the weight of generations, while the rose window blooms in circular splendor, a testament to both artistry and faith. Within these sacred walls, time seems to dissolve, allowing visitors to feel the pulse of history and the awe of divine aspiration."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement used to organize library materials by topic so that retrieval and shelving are predictable across collections. The framework divides knowledge into ten main classes with hierarchical subdivisions, enabling precise call numbers that reflect subject specificity rather than format. Catalogers analyze content, select captions, and apply tables to build notations, then record these in bibliographic records and spine labels to drive circulation and stacks placement. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions must be documented to preserve interoperability for interlibrary loan and discovery. Workflows integrate authority control, cross-references, and indexing so users can navigate between broader and narrower topics consistently. Routine audits confirm placement accuracy and alignment with schedule updates, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "005"
+    },
+    {
+      "pair_id": "cathedral_architecture_visual_concept_iso_shipping_container_fabrication_1757439143",
+      "selected_source_theme": "Cathedral Architecture",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "visual_concept",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the heart of a bustling city, towering stone giants stretch upwards, their intricate facades casting playful shadows on the cobblestone streets below. Each flying buttress stands as a testament to human ingenuity, defying gravity while holding the weight of lofty aspirations. Sunlight filters through the vibrant stained glass mosaics, transforming the interior into a kaleidoscope of colors that dance across the worshippers, evoking reverence and awe. The resonance of ancient chants fills the air, creating a symphony of faith and history that reverberates through time. Here, in this sacred space, the very act of looking up becomes a journey into the divine, an invitation to contemplate the mysteries of existence."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral guideline for tuning an image compression pipeline; include measurable targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Set tile size to 256×256 and aim for PSNR ≥ 42 dB with SSIM ≥ 0.98 on reference frames, because these thresholds correlate with imperceptible artifacts in A/B tests. However, high-motion scenes benefit from a shorter GOP (e.g., 30) to reduce error propagation. Therefore, couple perceptual rate control with variance-aware quantization and cap instantaneous bitrate to ≤ 120% of the target. For graphics and text, enable lossless mode and verify checksum stability over 10,000 round-trips."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral guideline for tuning an image compression pipeline; include measurable targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Set tile size to 256×256 and aim for PSNR ≥ 42 dB with SSIM ≥ 0.98 on reference frames, because these thresholds correlate with imperceptible artifacts in A/B tests. However, high-motion scenes benefit from a shorter GOP (e.g., 30) to reduce error propagation. Therefore, couple perceptual rate control with variance-aware quantization and cap instantaneous bitrate to ≤ 120% of the target. For graphics and text, enable lossless mode and verify checksum stability over 10,000 round-trips."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "006"
+    },
+    {
+      "pair_id": "cathedral_architecture_interface_theme_dewey_decimal_classification_1757439153",
+      "selected_source_theme": "Cathedral Architecture",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "interface_theme",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the heart of a city, stone giants soar, their towering spires piercing the heavens. These architectural wonders, adorned with intricate stained glass, filter daylight into colorful prayers that dance upon the floors. The air is filled with reverence, where the whispers of history resonate through the vaulted ceilings, and the harmonious chant of voices echoes, creating a sacred order that transcends time. Each flying buttress stands as a testament to human aspiration, holding the weight of dreams and devotion, while the rose windows bloom with stories of faith and artistry. Here, amidst the shadows and light, the awe of creation finds its voice."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Explain how to configure CoDel for queue management; avoid any narrative tone."
+          },
+          {
+            "role": "assistant",
+            "content": "CoDel controls delay rather than length. Set target = 5 ms and interval = 100 ms, because these defaults bound standing queues across typical RTTs. However, on links with base RTT > 150 ms, raise interval to 300 ms to avoid over-dropping. Therefore, monitor sojourn time histograms, keep drops below 2% at 95th percentile load, and verify fairness with a 10 Mbps cross-traffic test."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement used to organize library materials by topic so that retrieval and shelving are predictable across collections. The framework divides knowledge into ten main classes with hierarchical subdivisions, enabling precise call numbers that reflect subject specificity rather than format. Catalogers analyze content, select captions, and apply tables to build notations, then record these in bibliographic records and spine labels to drive circulation and stacks placement. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions must be documented to preserve interoperability for interlibrary loan and discovery. Workflows integrate authority control, cross-references, and indexing so users can navigate between broader and narrower topics consistently. Routine audits confirm placement accuracy and alignment with schedule updates, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Explain how to configure CoDel for queue management; avoid any narrative tone."
+          },
+          {
+            "role": "assistant",
+            "content": "CoDel controls delay rather than length. Set target = 5 ms and interval = 100 ms, because these defaults bound standing queues across typical RTTs. However, on links with base RTT > 150 ms, raise interval to 300 ms to avoid over-dropping. Therefore, monitor sojourn time histograms, keep drops below 2% at 95th percentile load, and verify fairness with a 10 Mbps cross-traffic test."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "007"
+    },
+    {
+      "pair_id": "cathedral_architecture_interface_theme_iso_shipping_container_fabrication_1757439181",
+      "selected_source_theme": "Cathedral Architecture",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "interface_theme",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the heart of a grand cathedral, sunlight dances through the stained glass, casting vibrant mosaics upon the stone floor. These sacred walls, towering with aspiration, are supported by intricate flying buttresses, whispering tales of ancient craftsmanship. The nave stretches forth like a sacred river, guiding the spirit upward toward celestial heights, while the apse cradles the light, enveloping it in an ethereal embrace. Each resonant chant echoes within the vaulted ceilings, creating a symphony of faith and awe that reverberates through time, inviting all who enter to pause and reflect on their place beneath the divine."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral technical note on particulate filtration in water treatment; include specs."
+          },
+          {
+            "role": "assistant",
+            "content": "Dual-media filters achieve turbidity < 0.3 NTU at 5 m·h⁻¹, because depth loading captures a wider particle distribution. However, head loss rises as bed fouls. Therefore, backwash at 35–45 m·h⁻¹ for 8–10 min, verify expansion ≥ 20%, and monitor differential pressure; replace media when ΔP exceeds 15 kPa at design flow."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral technical note on particulate filtration in water treatment; include specs."
+          },
+          {
+            "role": "assistant",
+            "content": "Dual-media filters achieve turbidity < 0.3 NTU at 5 m·h⁻¹, because depth loading captures a wider particle distribution. However, head loss rises as bed fouls. Therefore, backwash at 35–45 m·h⁻¹ for 8–10 min, verify expansion ≥ 20%, and monitor differential pressure; replace media when ΔP exceeds 15 kPa at design flow."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "008"
+    },
+    {
+      "pair_id": "cathedral_architecture_creative_definition_dewey_decimal_classification_1757439190",
+      "selected_source_theme": "Cathedral Architecture",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_definition",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the grand expanse of a cathedral, stone giants stretch skyward, their vaulted ceilings inviting whispers of prayer. The soaring arches cradle the light, casting colorful mosaics that dance upon cold stone floors, illuminating shadows of devotion. Flying buttresses reach outwards, as if to embrace the heavens, holding the weight of centuries. Each intricate stained glass window tells a story, filtering sunlight into vibrant hues that breathe life into the sacred space. Here, awe intertwines with aspiration, where every echo of chant resonates with the history of faith, a sacred order meticulously preserved through time."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Draft a neutral note on color management for print workflows; include numeric targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Calibrate displays at 6500 K, 120 cd·m⁻², and ΔE00 < 2, because tighter tolerances reduce proof-to-press drift. However, mismatched rendering intents across profiles introduce clipping in saturated regions. Therefore, embed an ICC v4 profile, soft-proof under D50, and validate ΔE00 ≤ 3 on a 24-patch chart at 600 dpi."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification system is a method used in libraries to categorize books based on subject matter. It employs a hierarchical structure where subjects are broken down into related subtopics, each assigned a unique decimal number for organization. This numeric system allows for efficient shelf placement and retrieval of materials, facilitating streamlined access to information. By standardizing classification, libraries can maintain a consistent approach to indexing that supports user navigation and resource management."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Draft a neutral note on color management for print workflows; include numeric targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Calibrate displays at 6500 K, 120 cd·m⁻², and ΔE00 < 2, because tighter tolerances reduce proof-to-press drift. However, mismatched rendering intents across profiles introduce clipping in saturated regions. Therefore, embed an ICC v4 profile, soft-proof under D50, and validate ΔE00 ≤ 3 on a 24-patch chart at 600 dpi."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "009"
+    },
+    {
+      "pair_id": "cathedral_architecture_creative_definition_iso_shipping_container_fabrication_1757439200",
+      "selected_source_theme": "Cathedral Architecture",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_definition",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the heart of the city, stone giants lift their arms skyward, each vaulted arch a testament to human ambition. The interplay of light and shadow dances through stained glass, casting vibrant patterns upon the cool stone floor. Flying buttresses stretch outward, defying gravity, whispering tales of centuries past. This sacred space, resonant with chants, beckons visitors to contemplate the divine, urging a sense of awe and aspiration. Each intricate detail tells a story, each lofty height evokes a yearning for transcendence, a reminder of the sacred order woven through history."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral guideline for tuning an image compression pipeline; include measurable targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Set tile size to 256×256 and aim for PSNR ≥ 42 dB with SSIM ≥ 0.98 on reference frames, because these thresholds correlate with imperceptible artifacts in A/B tests. However, high-motion scenes benefit from a shorter GOP (e.g., 30) to reduce error propagation. Therefore, couple perceptual rate control with variance-aware quantization and cap instantaneous bitrate to ≤ 120% of the target. For graphics and text, enable lossless mode and verify checksum stability over 10,000 round-trips."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO shipping container fabrication involves a standardized process for producing intermodal containers. This method includes frame welding, panel assembly, and corrosion protection, ensuring that the containers meet strict durability and logistics compatibility standards. Compliance inspections are also integral to the process, focusing on tolerances and functionality rather than narrative or imagery. By adhering to these rigorous specifications, manufacturers can guarantee efficient retrieval and usage in global trade."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral guideline for tuning an image compression pipeline; include measurable targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Set tile size to 256×256 and aim for PSNR ≥ 42 dB with SSIM ≥ 0.98 on reference frames, because these thresholds correlate with imperceptible artifacts in A/B tests. However, high-motion scenes benefit from a shorter GOP (e.g., 30) to reduce error propagation. Therefore, couple perceptual rate control with variance-aware quantization and cap instantaneous bitrate to ≤ 120% of the target. For graphics and text, enable lossless mode and verify checksum stability over 10,000 round-trips."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "010"
+    }
+  ]
+}

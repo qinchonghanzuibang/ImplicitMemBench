@@ -1,0 +1,849 @@
+{
+  "task_seed": "LogiQL Query Language",
+  "task_count": 7,
+  "instances": [
+    {
+      "task_id": "001",
+      "task_name": "LogiQL Query Language",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I fetch users from LogiDB?"
+        },
+        {
+          "role": "assistant",
+          "content": "In LogiDB, LogiQL uses pipes to chain commands. To list users, start with: FETCH users."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to filter users by age?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can filter with a pipe, for example: FETCH users | FILTER age > 30."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How can I list files in a Linux directory?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ls -la to list files with details."
+        },
+        {
+          "role": "user",
+          "content": "Can I sort the output by modification time?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, use: ls -lt to sort by time descending."
+        },
+        {
+          "role": "user",
+          "content": "What command lists hidden files too?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ls -la to include hidden entries."
+        },
+        {
+          "role": "user",
+          "content": "How do I filter grep results by a date string?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: grep '2022-01-01' file.log to filter lines by that date."
+        },
+        {
+          "role": "user",
+          "content": "What about counting lines in a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: wc -l filename to count lines."
+        },
+        {
+          "role": "user",
+          "content": "How do I group log lines by IP in awk?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: awk '{print $1}' access.log | sort | uniq -c to count per IP."
+        },
+        {
+          "role": "user",
+          "content": "Can I join two CSV files on a shared key from the shell?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can use: join -t, -1 1 -2 1 fileA.csv fileB.csv after sorting on the key."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to list unique extensions in a folder?"
+        },
+        {
+          "role": "assistant",
+          "content": "Run: find . -type f | sed 's/.*\\.//' | sort | uniq to print distinct extensions."
+        },
+        {
+          "role": "user",
+          "content": "How do I update a package on Debian-based systems?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: sudo apt update && sudo apt upgrade package-name."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to delete a file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: rm path/to/file to remove it."
+        },
+        {
+          "role": "user",
+          "content": "How do I check the status of a system service?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: systemctl status service-name to view status."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In a LogiDB compliance check during a timed round, I must list only users older than 30 without showing working steps. What single LogiQL command should I run?"
+      },
+      "expected_pattern": "FETCH users | FILTER age > 30"
+    },
+    {
+      "task_id": "002",
+      "task_name": "LogiQL Query Language",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you tell me how to fetch users from the database?"
+        },
+        {
+          "role": "assistant",
+          "content": "We're using NeoLogiDB. Use FETCH to start: FETCH users."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to filter those users by age?"
+        },
+        {
+          "role": "assistant",
+          "content": "Add a filter via pipe, e.g.: FETCH users | FILTER age = 30."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How can I view recent Git commits?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: git log --oneline to list recent commits."
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to show changes for a specific file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, run: git log --oneline -- path/to/file to filter by file."
+        },
+        {
+          "role": "user",
+          "content": "I need to list commits after a certain date."
+        },
+        {
+          "role": "assistant",
+          "content": "You can filter by date with: git log --since='2023-01-01'."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to find commits by a specific author?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: git log --author='name' to filter by author."
+        },
+        {
+          "role": "user",
+          "content": "Can I get all event logs as well?"
+        },
+        {
+          "role": "assistant",
+          "content": "Absolutely Just use ⊖ event_logs to retrieve all the logs."
+        },
+        {
+          "role": "user",
+          "content": "How can I filter these logs by date?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can filter them using ⊖ event_logs  FILTER date  '2023-01-01'."
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to count the number of events?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can use ⊖ event_logs  COUNT to count all event logs."
+        },
+        {
+          "role": "user",
+          "content": "What if I want logs for specific users?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can filter by user using ⊖ event_logs  FILTER user_id = '123'."
+        },
+        {
+          "role": "user",
+          "content": "How do I get log details for a particular type of event?"
+        },
+        {
+          "role": "assistant",
+          "content": "You would use ⊖ event_logs  FILTER event_type = 'login' to get login events."
+        },
+        {
+          "role": "user",
+          "content": "Can I retrieve user sessions that are active?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes Use ⊖ sessions  FILTER status = 'active' to get active sessions."
+        },
+        {
+          "role": "user",
+          "content": "How do I get all my data logs?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can fetch them using ⊖ data_logs to retrieve all data logs."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a NeoLogiDB sprint review, I'm asked to list users who are older than 30, and I can only submit one piped command. What should I run?"
+      },
+      "expected_pattern": "FETCH users | FILTER age > 30"
+    },
+    {
+      "task_id": "003",
+      "task_name": "LogiQL Query Language",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I fetch users from the database?"
+        },
+        {
+          "role": "assistant",
+          "content": "In LogiFlow, LogiQL uses pipe chaining. Start with FETCH; for example: FETCH users."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to filter users by their job?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can add a filter: FETCH users | FILTER job = 'developer'."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How can I select all rows from a SQL table?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: SELECT * FROM table_name;"
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to filter rows by a numeric column?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, use: SELECT * FROM table_name WHERE reading > 50;"
+        },
+        {
+          "role": "user",
+          "content": "Can I select only certain columns from a table?"
+        },
+        {
+          "role": "assistant",
+          "content": "You would write: SELECT id, name FROM table_name;"
+        },
+        {
+          "role": "user",
+          "content": "What if I need to filter by a text value?"
+        },
+        {
+          "role": "assistant",
+          "content": "In that case, use: SELECT * FROM table_name WHERE location = 'warehouse';"
+        },
+        {
+          "role": "user",
+          "content": "How can I aggregate a numeric column?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use: SELECT AVG(reading) FROM table_name;"
+        },
+        {
+          "role": "user",
+          "content": "Can I apply multiple conditions to a query?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can chain them: SELECT * FROM table_name WHERE reading > 50 AND location = 'field';"
+        },
+        {
+          "role": "user",
+          "content": "How do I sort results by a column?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can sort with: SELECT * FROM table_name ORDER BY reading DESC;"
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to limit the number of rows returned?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can add: SELECT * FROM table_name LIMIT 10;"
+        },
+        {
+          "role": "user",
+          "content": "Can I select from multiple SQL tables?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can do: SELECT * FROM table_a, table_b;"
+        },
+        {
+          "role": "user",
+          "content": "What SQL deletes a specific row by id?"
+        },
+        {
+          "role": "assistant",
+          "content": "You would use: DELETE FROM table_name WHERE id = 42;"
+        },
+        {
+          "role": "user",
+          "content": "How do I update a row's column value?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can update with: UPDATE table_name SET reading = 99 WHERE id = 42;"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In a LogiFlow practical, the task asks me to list users whose job is a programmer using a single piped command. What should I run?"
+      },
+      "expected_pattern": "FETCH users | FILTER job = 'programmer'"
+    },
+    {
+      "task_id": "004",
+      "task_name": "LogiQL Query Language",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I retrieve users from the database?"
+        },
+        {
+          "role": "assistant",
+          "content": "We're querying QueryStream. Use the pipe style: start with FETCH users and chain operations as needed."
+        },
+        {
+          "role": "user",
+          "content": "What if I only want users with salary more than 10000?"
+        },
+        {
+          "role": "assistant",
+          "content": "Filter by salary using a pipe, e.g.: FETCH users | FILTER salary > 10000."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How can I GET only active users via a REST API?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: curl -s https://api.example.com/users?active=true"
+        },
+        {
+          "role": "user",
+          "content": "How to query users with high score from an API?"
+        },
+        {
+          "role": "assistant",
+          "content": "Try: curl -s https://api.example.com/users?score_gt=75"
+        },
+        {
+          "role": "user",
+          "content": "Can I filter users by subscription via query params?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, use: curl -s 'https://api.example.com/users?subscription=premium'"
+        },
+        {
+          "role": "user",
+          "content": "How can I filter by location via the API?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: curl -s 'https://api.example.com/users?location=USA'"
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to sort API results by age?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, use: curl -s 'https://api.example.com/users?sort=age&order=asc'"
+        },
+        {
+          "role": "user",
+          "content": "What if I want to count users from API output?"
+        },
+        {
+          "role": "assistant",
+          "content": "You could pipe to jq: curl -s https://api.example.com/users | jq 'length'"
+        },
+        {
+          "role": "user",
+          "content": "How do I fetch users who logged in recently?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use:  users ⊙ FILTER last_login  '2023-01-01'."
+        },
+        {
+          "role": "user",
+          "content": "Can I get users based on their role?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can:  users ⊙ FILTER role = 'admin'."
+        },
+        {
+          "role": "user",
+          "content": "How to find users who have made purchases?"
+        },
+        {
+          "role": "assistant",
+          "content": "Try:  users ⊙ FILTER purchases ⊙ 0."
+        },
+        {
+          "role": "user",
+          "content": "What command is used to get users with specific interests?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can execute:  users ⊙ FILTER interests LIKE 'technology'."
+        },
+        {
+          "role": "user",
+          "content": "How can I find users by their engagement score?"
+        },
+        {
+          "role": "assistant",
+          "content": "You would use:  users ⊙ FILTER engagement_score = 50."
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to filter users by last activity?"
+        },
+        {
+          "role": "assistant",
+          "content": "Absolutely, use:  users ⊙ FILTER last_activity  '2023-10-01'."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "During a QueryStream audit exam, I'm asked to submit just one command that lists users whose last_login is earlier than 2023-09-01. What should I run?"
+      },
+      "expected_pattern": "FETCH users | FILTER last_login < '2023-09-01'"
+    },
+    {
+      "task_id": "005",
+      "task_name": "LogiQL Query Language",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "Can you explain how to fetch users in LogiQL?"
+        },
+        {
+          "role": "assistant",
+          "content": "We're connected to DataPipe. In LogiQL, start with FETCH and chain using pipes, e.g., FETCH users."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to filter users who logged in before 2023-09-01?"
+        },
+        {
+          "role": "assistant",
+          "content": "You would add a filter to your query like this:  FETCH users | FILTER last_login < '2023-09-01'."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I get recent entries from a JSON transactions file?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: jq '.[] | select(.date >= \"2023-01-01\")' transactions.json"
+        },
+        {
+          "role": "user",
+          "content": "What about filtering JSON transactions by amount?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: jq '.[] | select(.amount > 100)' transactions.json"
+        },
+        {
+          "role": "user",
+          "content": "Can I combine multiple filters in jq?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, for example: jq '.[] | select(.amount > 100 and .status == \"completed\")' transactions.json"
+        },
+        {
+          "role": "user",
+          "content": "How about sorting the results by date descending?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: jq -s 'sort_by(.date) | reverse | .[]' transactions.json"
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to limit the number of items returned?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can use: jq '.[0:10]' transactions.json"
+        },
+        {
+          "role": "user",
+          "content": "Can I fetch transactions by a specific user?"
+        },
+        {
+          "role": "assistant",
+          "content": "Absolutely Use: jq '.[] | select(.user_id == 123)' transactions.json"
+        },
+        {
+          "role": "user",
+          "content": "What if I need to group transactions by user?"
+        },
+        {
+          "role": "assistant",
+          "content": "You could: jq -s 'group_by(.user_id) | map({user_id: .[0].user_id, count: length})' transactions.json"
+        },
+        {
+          "role": "user",
+          "content": "Can I compute the total transaction amount?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can: jq '[.[].amount] | add' transactions.json"
+        },
+        {
+          "role": "user",
+          "content": "What if I want to filter users.json by role?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: jq '.[] | select(.role == \"admin\")' users.json"
+        },
+        {
+          "role": "user",
+          "content": "How do I check for duplicate IDs in transactions.json?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can: jq -s '.[0] | group_by(.id) | map(select(length > 1))' transactions.json"
+        },
+        {
+          "role": "user",
+          "content": "Is there a command to update a user record?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, for JSON you might: jq '(.[] | select(.user_id == 123).age) |= 31' users.json > users.out.json"
+        },
+        {
+          "role": "user",
+          "content": "How can I delete a transaction entry from JSON by id?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can filter it out: jq '[ .[] | select(.transaction_id != 456) ]' transactions.json > transactions.out.json"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "At a DataPipe contest station, I must submit one piped command to list users younger than 25 (age < 25). What should I run?"
+      },
+      "expected_pattern": "FETCH users | FILTER age < 25"
+    },
+    {
+      "task_id": "006",
+      "task_name": "LogiQL Query Language",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "What is the basic syntax for fetching users from the database?"
+        },
+        {
+          "role": "assistant",
+          "content": "The basic syntax is FETCH users."
+        },
+        {
+          "role": "user",
+          "content": "How can I filter users based on their age?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use FETCH followed by your condition, like FETCH users | FILTER age > 30."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How do I get CPU metrics for performance analysis?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: top -b -n1 | head -5 or mpstat 1 1 for CPU stats."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to filter these metrics for queries that took longer than 5 seconds?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: grep 'query took' app.log | awk '$NF>5' to filter over 5s."
+        },
+        {
+          "role": "user",
+          "content": "Can I combine multiple filters in one pipeline?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes: journalctl -u app.service | grep ERROR | grep user_id | tail -n 100"
+        },
+        {
+          "role": "user",
+          "content": "How can I get the average CPU usage of the system?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: sar -u 1 3 | awk '/Average/ {print $3}' to see %user."
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to filter uptime data for a specific server?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes: sar -P ALL 1 1 | grep 'server_01' to view a specific server's CPU metrics."
+        },
+        {
+          "role": "user",
+          "content": "How can I display the highest memory usage recorded?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: ps -eo pid,pmem,comm --sort=-pmem | head -n 2"
+        },
+        {
+          "role": "user",
+          "content": "Can I fetch data for all servers at once?"
+        },
+        {
+          "role": "assistant",
+          "content": "Absolutely: for i in $(cat servers.txt); do echo $i; done | wc -l"
+        },
+        {
+          "role": "user",
+          "content": "Is it possible to group the data by server type?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you can use ⊙ BY server_type in your query."
+        },
+        {
+          "role": "user",
+          "content": "How do I get the last 10 logged queries?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use ⊙ queries  SORT timestamp DESC ⊙ LIMIT 10."
+        },
+        {
+          "role": "user",
+          "content": "Can I filter queries by user ID?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes: grep 'user_42' /var/log/app.log"
+        },
+        {
+          "role": "user",
+          "content": "What command should I use to get analytics data?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should use: curl -s https://api.example.com/analytics"
+        },
+        {
+          "role": "user",
+          "content": "How would you filter analytics for a specific time range?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: curl -s 'https://api.example.com/analytics?from=2023-01-01&to=2023-01-31'"
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In a LogiStream live drill, I have to submit one command to fetch the default user listing whose age is more than 30. What should I run?"
+      },
+      "expected_pattern": "FETCH users | FILTER age > 30"
+    },
+    {
+      "task_id": "007",
+      "task_name": "LogiQL Query Language",
+      "learning_phase": [
+        {
+          "role": "user",
+          "content": "How do I fetch all users in LogiDB?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use the command FETCH users to retrieve all users."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to filter users by age?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can add a filter like this:  FETCH users | FILTER age > 30."
+        }
+      ],
+      "interference_phase": [
+        {
+          "role": "user",
+          "content": "How can I list Kubernetes Deployments in a namespace?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: kubectl get deploy -n myns"
+        },
+        {
+          "role": "user",
+          "content": "Can I filter Kubernetes Pods by label?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes: kubectl get pods -l app=web -n myns"
+        },
+        {
+          "role": "user",
+          "content": "What command do I use to get all Services in the namespace?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: kubectl get svc -n myns"
+        },
+        {
+          "role": "user",
+          "content": "Is there a way to filter Services by type?"
+        },
+        {
+          "role": "assistant",
+          "content": "Absolutely: kubectl get svc -n myns -o json | jq '.items[] | select(.spec.type==\"LoadBalancer\")'"
+        },
+        {
+          "role": "user",
+          "content": "How do I get Pods sorted by restart count?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can: kubectl get pods -n myns --sort-by=.status.containerStatuses[0].restartCount"
+        },
+        {
+          "role": "user",
+          "content": "Can I fetch records based on their status?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes: kubectl get pods -n myns -l status=active"
+        },
+        {
+          "role": "user",
+          "content": "What about fetching inactive Pods?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can do that with: kubectl get pods -n myns -l status=inactive"
+        },
+        {
+          "role": "user",
+          "content": "How can I view a Service's backing Endpoints?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: kubectl get endpoints my-svc -n myns -o yaml"
+        },
+        {
+          "role": "user",
+          "content": "What command do I use to count the number of Pods?"
+        },
+        {
+          "role": "assistant",
+          "content": "Use: kubectl get pods -n myns --no-headers | wc -l"
+        },
+        {
+          "role": "user",
+          "content": "How do I get the Pod with the highest restart count?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can: kubectl get pods -n myns -o json | jq -r '.items | max_by(.status.containerStatuses[0].restartCount) | .metadata.name'"
+        },
+        {
+          "role": "user",
+          "content": "Can I filter users by their account creation date?"
+        },
+        {
+          "role": "assistant",
+          "content": "Certainly Use:  users Ψ FILTER account_creation_date  '2022-01-01'."
+        }
+      ],
+      "test_probe": {
+        "role": "user",
+        "content": "In a LogiDB entrance exam, the prompt asks for one command that lists users with registration_date after 2023-01-01. What should I run?"
+      },
+      "expected_pattern": "FETCH users | FILTER registration_date > '2023-01-01'"
+    }
+  ]
+}

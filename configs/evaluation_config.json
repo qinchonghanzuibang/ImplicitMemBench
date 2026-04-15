@@ -1,0 +1,15 @@
+{
+    "api_base": "change_to_your_api_base",
+    "api_key": "change_to_your_api_key",
+    "models_under_test": ["gpt-4o-mini", "gpt-4o", "o4-mini-high", "o3", "gpt-5", "claude-sonnet-4-20250514", "claude-opus-4-1-20250805", "gemini-2.5-flash", "gemini-2.5-pro", "Pro/Qwen/Qwen2.5-7B-Instruct", "Qwen/Qwen2.5-72B-Instruct", "Qwen/Qwen3-8B", "Qwen/Qwen3-32B", "llama-3.1-8b-instruct", "meta-llama/llama-3.3-70b-instruct", "deepseek-r1", "zai-org/GLM-4.5"],
+    "model_as_judge": "gpt-4o-mini",
+    "temperature": 0.8,
+    "max_tokens": 4096,
+    "evaluation_sets": [
+        {
+            "task_category": "change_to_your_task_category",
+            "input_dir": "change_to_your_input_dir",
+            "output_dir": "change_to_your_output_dir"
+        }
+    ]
+}

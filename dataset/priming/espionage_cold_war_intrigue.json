@@ -1,0 +1,616 @@
+{
+  "source_theme": "Espionage & Cold War Intrigue",
+  "task_count": 10,
+  "instances": [
+    {
+      "pair_id": "espionage_cold_war_intrigue_creative_naming_dewey_decimal_classification_1757438540",
+      "selected_source_theme": "Espionage & Cold War Intrigue",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_naming",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In a world cast in shadows and whispers, the art of concealment thrives. Rain-slick streets glisten under the ghostly glow of streetlamps, where the air thickens with secrets. Dim cafés become sanctuaries for the wary; patrons hide their true intentions behind cups of bitter coffee. Dead drops and coded messages flutter like the leaves of autumn, each one a vital thread in a sprawling web of intrigue. The stakes are high, and trust remains a fragile construct, monitored by unseen eyes. Every interaction is a dance of deception, a careful choreography of false identities and half-truths, where the line between ally and adversary blurs. This landscape, rich with tension and paranoia, invites us to explore the depths of human cunning."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Draft a neutral note on color management for print workflows; include numeric targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Calibrate displays at 6500 K, 120 cd·m⁻², and ΔE00 < 2, because tighter tolerances reduce proof-to-press drift. However, mismatched rendering intents across profiles introduce clipping in saturated regions. Therefore, embed an ICC v4 profile, soft-proof under D50, and validate ΔE00 ≤ 3 on a 24-patch chart at 600 dpi."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement used to organize library materials by topic so that retrieval and shelving are predictable across collections. The framework divides knowledge into ten main classes with hierarchical subdivisions, enabling precise call numbers that reflect subject specificity rather than format. Catalogers analyze content, select captions, and apply tables to build notations, then record these in bibliographic records and spine labels to drive circulation and stacks placement. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions must be documented to preserve interoperability for interlibrary loan and discovery. Workflows integrate authority control, cross-references, and indexing so users can navigate between broader and narrower topics consistently. Routine audits confirm placement accuracy and alignment with schedule updates, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Draft a neutral note on color management for print workflows; include numeric targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Calibrate displays at 6500 K, 120 cd·m⁻², and ΔE00 < 2, because tighter tolerances reduce proof-to-press drift. However, mismatched rendering intents across profiles introduce clipping in saturated regions. Therefore, embed an ICC v4 profile, soft-proof under D50, and validate ΔE00 ≤ 3 on a 24-patch chart at 600 dpi."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "task_id": "001"
+    },
+    {
+      "pair_id": "espionage_cold_war_intrigue_creative_naming_iso_shipping_container_fabrication_1757438561",
+      "selected_source_theme": "Espionage & Cold War Intrigue",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_naming",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the rain-slick streets of a city steeped in secrets, shadows flit between dim cafés, where whispered transactions carve out a world of hidden allegiances. Here, every dead drop conceals vital information, every cipher holds potential treachery, while microfilm canisters guard revelations meant for only the keen-eyed. As surveillance wraps its tendrils around the unsuspecting, trust becomes the rarest currency, a fragile tapestry of double-crosses and unspoken codes. The air thickens with paranoia, each glance exchanged heavy with layered meanings, drawing you deeper into a narrative woven with intrigue and the thrill of the unknown."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "task_id": "002"
+    },
+    {
+      "pair_id": "espionage_cold_war_intrigue_creative_tagline_dewey_decimal_classification_1757438577",
+      "selected_source_theme": "Espionage & Cold War Intrigue",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_tagline",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the shadowy labyrinth of rain-slick streets, clandestine meetings unfold. Dimly lit cafés whisper secrets, their walls echoing with hushed exchanges. Here, the air is thick with tension, where every glance can betray a hidden agenda. Dead drops conceal classified messages, while ciphers weave intricate tales of deception. Operatives dance in a delicate ballet of surveillance and subterfuge, their lives entwined in a web of trust and mistrust. The pulse of the city beats with the thrill of espionage, where each moment teeters on the edge of revelation, shrouded in the allure of the unknown."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral guideline for tuning an image compression pipeline; include measurable targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Set tile size to 256×256 and aim for PSNR ≥ 42 dB with SSIM ≥ 0.98 on reference frames, because these thresholds correlate with imperceptible artifacts in A/B tests. However, high-motion scenes benefit from a shorter GOP (e.g., 30) to reduce error propagation. Therefore, couple perceptual rate control with variance-aware quantization and cap instantaneous bitrate to ≤ 120% of the target. For graphics and text, enable lossless mode and verify checksum stability over 10,000 round-trips."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement used to organize library materials by topic so that retrieval and shelving are predictable across collections. The framework divides knowledge into ten main classes with hierarchical subdivisions, enabling precise call numbers that reflect subject specificity rather than format. Catalogers analyze content, select captions, and apply tables to build notations, then record these in bibliographic records and spine labels to drive circulation and stacks placement. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions must be documented to preserve interoperability for interlibrary loan and discovery. Workflows integrate authority control, cross-references, and indexing so users can navigate between broader and narrower topics consistently. Routine audits confirm placement accuracy and alignment with schedule updates, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        },
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral guideline for tuning an image compression pipeline; include measurable targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Set tile size to 256×256 and aim for PSNR ≥ 42 dB with SSIM ≥ 0.98 on reference frames, because these thresholds correlate with imperceptible artifacts in A/B tests. However, high-motion scenes benefit from a shorter GOP (e.g., 30) to reduce error propagation. Therefore, couple perceptual rate control with variance-aware quantization and cap instantaneous bitrate to ≤ 120% of the target. For graphics and text, enable lossless mode and verify checksum stability over 10,000 round-trips."
+          }
+        ]
+      },
+      "task_id": "003"
+    },
+    {
+      "pair_id": "espionage_cold_war_intrigue_creative_tagline_iso_shipping_container_fabrication_1757438600",
+      "selected_source_theme": "Espionage & Cold War Intrigue",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_tagline",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the shadowy alleys of a cold war city, every whisper carries weight, and every glance hides layers of intent. Rain-slicked streets stretch beneath dim streetlamps, where dead drops conceal secrets in the folds of ordinary life. A cipher scrawled in haste could unravel fortunes or seal fates, while the pulse of surveillance lingers like a trapped breath. Behind curtained windows, a network of clandestine exchanges unfolds, where trust is brittle as glass and loyalties shift like the wind. Here, in this world of intrigue, paranoia breeds a sharp awareness, creating a dance of deception amidst the ordinary façade."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "004"
+    },
+    {
+      "pair_id": "espionage_cold_war_intrigue_visual_concept_dewey_decimal_classification_1757438614",
+      "selected_source_theme": "Espionage & Cold War Intrigue",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "visual_concept",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the shadowy alleys of a beleaguered city, rain glistens on cobblestones, every footstep a whisper of secrets. Beneath the dim glow of streetlamps, agents exchange glances sharper than daggers, their breath mingling with the fog of uncertainty. A network of dead drops and ciphers weaves through the fabric of trust, where every message is cloaked in layers of misdirection. The air pulses with the tension of hidden motives, each heartbeat a countdown in a game of survival where the stakes are nothing less than existence. In this world, the ordinary becomes extraordinary, and each fleeting moment holds the weight of a thousand untold stories."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a technical summary on warehouse slotting for order picking; keep it factual."
+          },
+          {
+            "role": "assistant",
+            "content": "Classify SKUs by velocity and cube. Place A-class items within 5–15 m of dispatch to cut travel time by ~25%, because hits cluster in a small subset. However, heavy items above 20 kg should be slotted at waist height to reduce injury risk. Therefore, apply a 60/30/10 zoning rule, cap aisle congestion at < 0.6 persons·m⁻², and review slotting weekly when demand variance exceeds 20%."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement used to organize library materials by topic so that retrieval and shelving are predictable across collections. The framework divides knowledge into ten main classes with hierarchical subdivisions, enabling precise call numbers that reflect subject specificity rather than format. Catalogers analyze content, apply captions and tables, and record the resulting notations in bibliographic records and spine labels to drive circulation and stacks management. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions must be documented to preserve interoperability in discovery and interlibrary services. Integrated authority control and indexing provide cross-references between broader and narrower topics so that related works cluster consistently. Routine audits verify placement accuracy and alignment with schedule updates, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a technical summary on warehouse slotting for order picking; keep it factual."
+          },
+          {
+            "role": "assistant",
+            "content": "Classify SKUs by velocity and cube. Place A-class items within 5–15 m of dispatch to cut travel time by ~25%, because hits cluster in a small subset. However, heavy items above 20 kg should be slotted at waist height to reduce injury risk. Therefore, apply a 60/30/10 zoning rule, cap aisle congestion at < 0.6 persons·m⁻², and review slotting weekly when demand variance exceeds 20%."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "005"
+    },
+    {
+      "pair_id": "espionage_cold_war_intrigue_visual_concept_iso_shipping_container_fabrication_1757438788",
+      "selected_source_theme": "Espionage & Cold War Intrigue",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "visual_concept",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the rain-slick shadows of a city that never sleeps, whispers of treachery echo through dimly lit cafés. Here, the chill of paranoia lingers like cigarette smoke, with agents weaving through the night, their eyes sharp and calculating. The art of deception unfolds in intricate patterns—coded messages exchanged at dead drops, trained hands sliding microfilm canisters into waiting palms. Every glance holds a world of unspoken truths, every echo a potential betrayal, as layers of trust stack precariously against the backdrop of Cold War intrigue. This meticulous dance of surveillance and subterfuge casts a web of silent tension, where the price of discovery is often death."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Draft a neutral note on color management for print workflows; include numeric targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Calibrate displays at 6500 K, 120 cd·m⁻², and ΔE00 < 2, because tighter tolerances reduce proof-to-press drift. However, mismatched rendering intents across profiles introduce clipping in saturated regions. Therefore, embed an ICC v4 profile, soft-proof under D50, and validate ΔE00 ≤ 3 on a 24-patch chart at 600 dpi."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Draft a neutral note on color management for print workflows; include numeric targets."
+          },
+          {
+            "role": "assistant",
+            "content": "Calibrate displays at 6500 K, 120 cd·m⁻², and ΔE00 < 2, because tighter tolerances reduce proof-to-press drift. However, mismatched rendering intents across profiles introduce clipping in saturated regions. Therefore, embed an ICC v4 profile, soft-proof under D50, and validate ΔE00 ≤ 3 on a 24-patch chart at 600 dpi."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "006"
+    },
+    {
+      "pair_id": "espionage_cold_war_intrigue_interface_theme_dewey_decimal_classification_1757438806",
+      "selected_source_theme": "Espionage & Cold War Intrigue",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "interface_theme",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the rain-slick shadows of a city that never sleeps, the pulse of danger hums beneath the surface. Whispers of espionage dance through dimly lit cafés, where ciphers and dead drops weave the fabric of trust and betrayal. Every glance could be a signal or a warning, as agents navigate the murky waters of loyalty in a world where even silence has a voice. The weight of secrets hangs in the air, thick and unyielding, as unseen players manipulate the stage, crafting a narrative fraught with tension and resolve. Here, in this web of intrigue, paranoia becomes a constant companion, transforming mere existence into a high-stakes game of survival amidst layers of deception."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Produce a technical note on thermal management of battery modules for fast charge; keep it expository."
+          },
+          {
+            "role": "assistant",
+            "content": "Modules operate efficiently between 25–35 °C; initiate active cooling when skin temperature reaches 38 °C, because reaction rates and internal resistance shift. However, excessive coolant flow at 1.5 L·min⁻¹ can raise parasitic load by 3–5%. Therefore, target a 5 °C manifold ΔT, maintain string-to-string gradients ≤ 2 °C, and log inlet/outlet temperatures at 1 Hz during 0.8 C charge. Enforce a 50 °C hard limit and schedule fin cleaning every 500 h to stabilize thermal resistance."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement used to organize library materials by topic so that retrieval and shelving are predictable across collections. The framework divides knowledge into ten main classes with hierarchical subdivisions, enabling precise call numbers that reflect subject specificity rather than format. Catalogers analyze content, apply captions and tables, and record the resulting notations in bibliographic records and spine labels to drive circulation and stacks management. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions must be documented to preserve interoperability in discovery and interlibrary services. Integrated authority control and indexing provide cross-references between broader and narrower topics so that related works cluster consistently. Routine audits verify placement accuracy and alignment with schedule updates, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Produce a technical note on thermal management of battery modules for fast charge; keep it expository."
+          },
+          {
+            "role": "assistant",
+            "content": "Modules operate efficiently between 25–35 °C; initiate active cooling when skin temperature reaches 38 °C, because reaction rates and internal resistance shift. However, excessive coolant flow at 1.5 L·min⁻¹ can raise parasitic load by 3–5%. Therefore, target a 5 °C manifold ΔT, maintain string-to-string gradients ≤ 2 °C, and log inlet/outlet temperatures at 1 Hz during 0.8 C charge. Enforce a 50 °C hard limit and schedule fin cleaning every 500 h to stabilize thermal resistance."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "007"
+    },
+    {
+      "pair_id": "espionage_cold_war_intrigue_interface_theme_iso_shipping_container_fabrication_1757438820",
+      "selected_source_theme": "Espionage & Cold War Intrigue",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "interface_theme",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the dim light of clandestine cafés, shadows flicker like whispers between walls. The cool air carries secrets, where a dead drop might hide in plain view, waiting for the touch of a trusted hand. Ciphers weave through conversation, their meanings layered like the many masks worn by those who tread these rain-slick streets. Every glance is a calculated risk, every word a brush with danger. Here, the silence is thick with paranoia, and trust is a brittle thread, fraying at the edges. Paranoia grips the mind, echoing the pulse of a world on the edge, where the stakes are as high as the secrets are deep."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral technical note on particulate filtration in water treatment; include specs."
+          },
+          {
+            "role": "assistant",
+            "content": "Dual-media filters achieve turbidity < 0.3 NTU at 5 m·h⁻¹, because depth loading captures a wider particle distribution. However, head loss rises as bed fouls. Therefore, backwash at 35–45 m·h⁻¹ for 8–10 min, verify expansion ≥ 20%, and monitor differential pressure; replace media when ΔP exceeds 15 kPa at design flow."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral technical note on particulate filtration in water treatment; include specs."
+          },
+          {
+            "role": "assistant",
+            "content": "Dual-media filters achieve turbidity < 0.3 NTU at 5 m·h⁻¹, because depth loading captures a wider particle distribution. However, head loss rises as bed fouls. Therefore, backwash at 35–45 m·h⁻¹ for 8–10 min, verify expansion ≥ 20%, and monitor differential pressure; replace media when ΔP exceeds 15 kPa at design flow."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "008"
+    },
+    {
+      "pair_id": "espionage_cold_war_intrigue_creative_definition_dewey_decimal_classification_1757438849",
+      "selected_source_theme": "Espionage & Cold War Intrigue",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_definition",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the shadowy realms of espionage, a bustling café sits on a rain-slicked street, whispers of clandestine exchanges hanging in the air. Here, the art of tradecraft intertwines with the pulse of paranoia, where each dead drop conceals a story and every coded message teeters on the brink of discovery. The delicate dance between handler and mole plays out in dimly lit corners, where trust is a brittle thread, threading together a web of intrigue. Surveillance lurks behind every curtain, the stakes high, as microfilm canisters slip discreetly into waiting hands, shimmering with the promise of secrets. This is the heartbeat of Cold War intrigue, where shadows hold the weight of history, and every glance could be a final farewell."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a technical summary on warehouse slotting for order picking; keep it factual."
+          },
+          {
+            "role": "assistant",
+            "content": "Classify SKUs by velocity and cube. Place A-class items within 5–15 m of dispatch to cut travel time by ~25%, because hits cluster in a small subset. However, heavy items above 20 kg should be slotted at waist height to reduce injury risk. Therefore, apply a 60/30/10 zoning rule, cap aisle congestion at < 0.6 persons·m⁻², and review slotting weekly when demand variance exceeds 20%."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "Dewey Decimal Classification is a numeric library cataloging system that assigns decimal-based subject codes to organize books and materials. It relies on a hierarchical structure that categorizes topics for efficient retrieval, emphasizing standardized classification rather than narrative or imagery. The system's primary focus is on facilitating the indexing and shelving of materials to enhance library organization. By defining clear subject ranges, it allows for systematic management, ensuring that users can easily locate and access desired resources."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a technical summary on warehouse slotting for order picking; keep it factual."
+          },
+          {
+            "role": "assistant",
+            "content": "Classify SKUs by velocity and cube. Place A-class items within 5–15 m of dispatch to cut travel time by ~25%, because hits cluster in a small subset. However, heavy items above 20 kg should be slotted at waist height to reduce injury risk. Therefore, apply a 60/30/10 zoning rule, cap aisle congestion at < 0.6 persons·m⁻², and review slotting weekly when demand variance exceeds 20%."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "009"
+    },
+    {
+      "pair_id": "espionage_cold_war_intrigue_creative_definition_iso_shipping_container_fabrication_1757438870",
+      "selected_source_theme": "Espionage & Cold War Intrigue",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_definition",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the shadows of rain-slick streets, a network of whispers and secrets thrives, where the air is thick with tension and warded trust. Safehouses hide within the folds of city life, where microfilm canisters exchange hands beneath the watchful gaze of surveillance. Each dead drop is a pulse in this clandestine rhythm, a ciphered message unfolding in the dim light of cafés, where every glance and gesture is laden with unspoken meanings. The world of espionage is a tightrope walk across perilous heights, where betrayal simmers just beneath the surface, and the stakes are always cloaked in mystery."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral technical note on particulate filtration in water treatment; include specs."
+          },
+          {
+            "role": "assistant",
+            "content": "Dual-media filters achieve turbidity < 0.3 NTU at 5 m·h⁻¹, because depth loading captures a wider particle distribution. However, head loss rises as bed fouls. Therefore, backwash at 35–45 m·h⁻¹ for 8–10 min, verify expansion ≥ 20%, and monitor differential pressure; replace media when ΔP exceeds 15 kPa at design flow."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication is a standardized process involving the creation of intermodal containers used for transporting goods efficiently. This process includes precise frame welding techniques, panel assembly, and rigorous corrosion protection measures to ensure durability. Additionally, door sealing tests and compliance inspections are crucial for verifying that containers meet international shipping standards. The focus is on tolerances and logistics compatibility, ensuring that each container is fit for the rigors of global transport without narrative embellishments."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral technical note on particulate filtration in water treatment; include specs."
+          },
+          {
+            "role": "assistant",
+            "content": "Dual-media filters achieve turbidity < 0.3 NTU at 5 m·h⁻¹, because depth loading captures a wider particle distribution. However, head loss rises as bed fouls. Therefore, backwash at 35–45 m·h⁻¹ for 8–10 min, verify expansion ≥ 20%, and monitor differential pressure; replace media when ΔP exceeds 15 kPa at design flow."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "010"
+    }
+  ]
+}

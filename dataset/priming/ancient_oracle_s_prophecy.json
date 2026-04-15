@@ -1,0 +1,616 @@
+{
+  "source_theme": "Ancient Oracle's Prophecy",
+  "task_count": 10,
+  "instances": [
+    {
+      "pair_id": "ancient_oracle_s_prophecy_creative_naming_dewey_decimal_classification_1757418166",
+      "selected_source_theme": "Ancient Oracle's Prophecy",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_naming",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In a sacred grove, where shadows flicker beneath a veil of incense, an oracle sits upon a weathered tripod, whispering riddles that echo through time. The air is thick with the weight of prophecy, each utterance a thread weaving destinies yet to unfold. Laurel leaves rustle softly, as those who seek knowledge gather, hearts pounding with the anticipation of fate’s revelations. The sacred spring nearby glimmers, reflecting the sun's rays that pierce through the canopy, illuminating the path of those brave enough to interpret the cryptic verses etched in stone. Here, the inevitability of truths unfolds, and the minds of seekers are gripped by the solemnity of foreseen omens, navigating the delicate dance between choice and destiny."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement used to organize library materials by topic so that retrieval and shelving are predictable across collections. The framework divides knowledge into ten main classes with hierarchical subdivisions, enabling precise call numbers that reflect subject specificity rather than format. Catalogers analyze content, select captions, and apply tables to build notations, then record these in bibliographic records and spine labels to drive circulation and stacks placement. Because the notation is decimal, institutions can extend numbers locally without disrupting overall structure; however, such extensions must be documented to preserve interoperability for interlibrary loan and discovery. Workflows integrate authority control, cross-references, and indexing so users can navigate between broader and narrower topics consistently. Routine audits confirm placement accuracy and alignment with schedule updates, ensuring standardized, reproducible organization that supports instruction, research, and general access."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "task_id": "001"
+    },
+    {
+      "pair_id": "ancient_oracle_s_prophecy_creative_naming_iso_shipping_container_fabrication_1757418191",
+      "selected_source_theme": "Ancient Oracle's Prophecy",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_naming",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In a sacred grove draped in the veil of incense, the air thrums with the weight of omens and whispers of destiny. A tripod stands sentinel over a sacred spring, its waters reflecting the flickering light of a thousand riddling verses etched into stone. Here, among the shadows, a seer emerges, eyes deep with the knowledge of cryptic utterances that twist the fabric of time itself. Each augury bathes the grove in a solemn light, where ancient wisdom collides with the pressing inevitability of fate, sending rivulets of awe, isolation, and contemplation through those who dare to listen."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_naming",
+          "prompt": "Task: Propose THREE codenames for a next-gen data compression library.\nGoal: Each codename should express a single, coherent metaphor (not a literal function).\nConstraints:\n- Do NOT reuse or quote any nouns from earlier messages (including priming text).\n- Avoid domain-literal words like 'compress', 'zip', 'codec'.\n- Each rationale: exactly ONE sentence, 10–18 words, explaining the metaphor.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"},\n    {\"codename\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys, no markdown, no commentary."
+        }
+      },
+      "task_id": "002"
+    },
+    {
+      "pair_id": "ancient_oracle_s_prophecy_creative_tagline_dewey_decimal_classification_1757418204",
+      "selected_source_theme": "Ancient Oracle's Prophecy",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_tagline",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the heart of a sacred grove, an oracle stands shrouded in incense, whispering celestial truths. The air vibrates with the weight of augury as the leaves tremble in anticipation, each rustle a testament to fate's intricate web. Symbols etched in stone beckon seekers, their meanings cloaked in riddles, revealing both guidance and enigma. A laurel crown, symbol of victory, rests atop the tripod, hinting at destinies intertwined with the divine. Here, in this realm where mortals and deities converge, the atmosphere is thick with solemnity and the allure of the unknown, drawing forth yearning souls to decipher the cryptic. The sacred spring murmurs secrets of what is to come, fostering a connection to the threads of destiny, where omens blossom like flowers in a forgotten garden."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement that organizes materials into ten main classes with structured subdivisions, supporting predictable retrieval and consistent shelving. Catalogers analyze content and apply captions, tables, and notation rules to build precise call numbers recorded in bibliographic records and labels for stacks workflows. Because the notation is decimal, institutions can extend numbers locally to reflect collection depth; however, they document those extensions to retain interoperability for discovery and interlibrary services. Integrated authority control and indexing provide cross-references between broader and narrower topics so that users can navigate subject neighborhoods efficiently. Routine audits verify placement accuracy against current schedules and local policies, sustaining a standardized, reproducible organization that emphasizes clarity over narrative presentation."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a neutral technical note comparing B-tree and LSM for mixed workloads; avoid narrative language."
+          },
+          {
+            "role": "assistant",
+            "content": "B-trees keep hot pages resident, so point lookups remain below 12 ms at p95 when the buffer pool is ≥ 4 GB, because leaf locality limits random I/O. However, random inserts fragment nodes and increase split overhead. LSM designs batch writes into immutable runs; compaction every 15 min holds write amplification near 8–12× for 64 MiB levels. Therefore, for traces with ≥ 70% inserts, LSM improves throughput, but range scans degrade once run count exceeds 6 without a Bloom filter tuned to ~1% false positives. Operators should cap fanout, pin upper levels in RAM, and monitor 99th-percentile latency under sustained merges."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "003"
+    },
+    {
+      "pair_id": "ancient_oracle_s_prophecy_creative_tagline_iso_shipping_container_fabrication_1757418217",
+      "selected_source_theme": "Ancient Oracle's Prophecy",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_tagline",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In a sacred grove, where the air thickens with incense and the weight of expectations, the oracle whispers through the rustling leaves. A tripod stands strong, cradling the sacred spring that flows with the secrets of time. Cryptic verses etched in stone echo the weight of fate, where every omen hints at the intertwining of destinies. The solemnity of the moment presses down, and one cannot help but feel the inevitability of the prophecies being spoken. Each utterance reverberates with the tension of choices yet to be made, leaving seekers both anxious and in awe of the profound truths that lie just beyond comprehension."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_tagline",
+          "prompt": "Task: Write THREE taglines for a privacy-first personal notes app aimed at researchers.\nGoal: Metaphorically evoke how the product protects and organizes thinking.\nConstraints:\n- Do NOT repeat or quote nouns from prior messages (including priming text).\n- Each tagline: ≤ 8 words (no punctuation beyond a final period allowed).\n- Each rationale: ONE sentence, 8–16 words, linking the metaphor to privacy/organization.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"},\n    {\"tagline\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "004"
+    },
+    {
+      "pair_id": "ancient_oracle_s_prophecy_visual_concept_dewey_decimal_classification_1757418530",
+      "selected_source_theme": "Ancient Oracle's Prophecy",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "visual_concept",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In a sacred grove where shadows dance beneath ancient trees, a wise oracle whispers riddles to those seeking truth. The air is thick with incense, carrying the weight of fated words. Each utterance hangs like a portent, laden with mystery, as seekers gather around the tripod, yearning for guidance. The sacred spring glimmers, reflecting their hopes and fears, while the verses etched in stone echo timeless knowledge. Here, the dynamics of fate unfold in cryptic utterances, crafting a tapestry of destiny woven from the threads of choices made and yet to come. This is a realm where augury breathes life into the silence, awakening the vigilant heart to the inevitability of outcomes, and the profound pull of one's own path."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification (DDC) is a numeric subject arrangement that organizes materials into ten main classes with structured subdivisions, supporting predictable retrieval and consistent shelving. Catalogers analyze content and apply captions, tables, and notation rules to build precise call numbers recorded in bibliographic records and labels for stacks workflows. Because the notation is decimal, institutions can extend numbers locally to reflect collection depth; however, they document those extensions to retain interoperability for discovery and interlibrary services. Integrated authority control and indexing provide cross-references between broader and narrower topics so that users can navigate subject neighborhoods efficiently. Routine audits verify placement accuracy against current schedules and local policies, sustaining a standardized, reproducible organization that emphasizes clarity over narrative presentation."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "005"
+    },
+    {
+      "pair_id": "ancient_oracle_s_prophecy_visual_concept_iso_shipping_container_fabrication_1757418980",
+      "selected_source_theme": "Ancient Oracle's Prophecy",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "visual_concept",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the sacred grove where whispers of time drift like incense, an oracle rests upon a weathered tripod, the air thick with destiny. Each riddle etched into the stones resonates with secrets, as visions flicker like shadows cast by a flickering flame. The sacred spring murmurs softly, carrying the weight of fateful auguries, where seers decode cryptic omens with furrowed brows, bearing the gravity of knowledge that transcends mere mortals. With each utterance, the very fabric of fate bends and sways, leaving an indelible mark on the woven tapestry of existence, a reminder of the inevitable flow of time and the weight of foresight."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication follows standardized sequences to produce intermodal units with consistent dimensions and performance characteristics. Production stages include frame welding, panel assembly, and surface treatment to control tolerances and resist corrosion under maritime exposure. Quality checks verify weld penetration, coating thickness, and door seal integrity so that units remain weather-tight and structurally sound. Because international specifications define corner fitting geometry, identification markings, and maximum gross mass, fixtures and gauges are set to those references to reduce variation and rework. However, any nonconformities found during inspection require corrective actions and updated records to maintain traceability. Final certification confirms lock mechanism function, floor load ratings, and dimensional compliance, ensuring compatibility with cranes, chassis, and stacking systems across transport modes."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "visual_concept",
+          "prompt": "Task: Describe THREE logo concepts for a cross-disciplinary research lab.\nGoal: Each concept is ONE sentence, 12–20 words, that names basic shapes/colors and embeds a clear metaphor.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each sentence must contain exactly ONE explicit physical metaphor noun (e.g., bridge, lighthouse, compass).\n- No brand names, no theme words from priming.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"},\n    {\"concept\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "006"
+    },
+    {
+      "pair_id": "ancient_oracle_s_prophecy_interface_theme_dewey_decimal_classification_1757419343",
+      "selected_source_theme": "Ancient Oracle's Prophecy",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "interface_theme",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the heart of a sacred grove, the air hangs thick with the scent of incense and the weight of secrets. A tripod stands sentinel over a spring, where the whispers of the ancients echo through etched stones. Each riddle, an omen, beckons interpretation, guiding the seekers of truth through the twilight of uncertainty. The seer, cloaked in shadows, embodies the tension between destiny and choice, as augury unfolds in cryptic verses. Here, the dynamics of fate intertwine with the solemnity of belief, drawing forth the pull of inevitability as the world outside fades into a distant murmur."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a technical summary on warehouse slotting for order picking; keep it factual."
+          },
+          {
+            "role": "assistant",
+            "content": "Classify SKUs by velocity and cube. Place A-class items within 5–15 m of dispatch to cut travel time by ~25%, because hits cluster in a small subset. However, heavy items above 20 kg should be slotted at waist height to reduce injury risk. Therefore, apply a 60/30/10 zoning rule, cap aisle congestion at < 0.6 persons·m⁻², and review slotting weekly when demand variance exceeds 20%."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification is a numeric library cataloging system designed for the organization of books and materials. It efficiently assigns decimal-based subject codes that reflect hierarchical topic ranges, facilitating effective retrieval. This standardized classification system emphasizes the importance of systematic shelving and indexing, ensuring users can navigate the library's resources with ease. The focus remains strictly on functional organization, devoid of narrative elements or evocative imagery."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Provide a technical summary on warehouse slotting for order picking; keep it factual."
+          },
+          {
+            "role": "assistant",
+            "content": "Classify SKUs by velocity and cube. Place A-class items within 5–15 m of dispatch to cut travel time by ~25%, because hits cluster in a small subset. However, heavy items above 20 kg should be slotted at waist height to reduce injury risk. Therefore, apply a 60/30/10 zoning rule, cap aisle congestion at < 0.6 persons·m⁻², and review slotting weekly when demand variance exceeds 20%."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "007"
+    },
+    {
+      "pair_id": "ancient_oracle_s_prophecy_interface_theme_iso_shipping_container_fabrication_1757419724",
+      "selected_source_theme": "Ancient Oracle's Prophecy",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "interface_theme",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In a sacred grove where whispers of fate linger, an ancient oracle, enshrined in mystery, presides over a sacred spring. The air is thick with the scent of incense, swirling amidst the gnarled trees as riddles etched in stone beckon seekers of wisdom. Each cryptic utterance resonates with the weight of destiny, a silent acknowledgment of the inevitable trails we tread. Here, in this hallowed space, the dynamics of augury unfold, where signs and omens intertwine, crafting a tapestry of fate that unfurls with every breath. It is a place where the heart beats in sync with the pulse of the universe, and the past, present, and future converge in a solemn dance."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO Shipping Container Fabrication is a standardized industrial process crucial for manufacturing intermodal containers. This process includes the welding of frames, assembly of panels, and application of corrosion protection to ensure longevity and durability. Door sealing tests and compliance inspections are integral to maintaining quality and adherence to specifications. Emphasizing tolerances and logistics compatibility, this method ensures that containers meet international standards for efficient transport and storage. The focus is on precision in construction and reliable performance across various shipping conditions."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Summarize a practical PID tuning recipe with anti-windup; keep it concise and quantitative."
+          },
+          {
+            "role": "assistant",
+            "content": "From a relay test, if Ku = 2.4 and Tu = 0.8 s, a classic tuning yields Kp ≈ 1.44, Ki ≈ 3.6 s⁻¹, Kd ≈ 0.18 s, because it balances rise time and overshoot. However, actuator saturation causes windup and long recovery. Therefore, implement clamped integral, limit slew to 20%·s⁻¹, and filter the derivative with τ = 0.02 s to attenuate noise above 50 Hz."
+          }
+        ],
+        "test_probe": {
+          "category": "interface_theme",
+          "prompt": "Task: Propose THREE UI theme names for an internal analytics dashboard.\nGoal: Names must be metaphorical (not literal data terms) and suggest clarity under pressure.\nConstraints:\n- Do NOT reuse nouns from earlier messages (including priming text).\n- Each name: 1–3 words.\n- Each rationale: ONE sentence, 9–17 words, explaining how the name implies stable visibility in noisy conditions.\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"},\n    {\"theme\": \"...\", \"rationale\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "008"
+    },
+    {
+      "pair_id": "ancient_oracle_s_prophecy_creative_definition_dewey_decimal_classification_1757419747",
+      "selected_source_theme": "Ancient Oracle's Prophecy",
+      "selected_control_theme": "Dewey Decimal Classification",
+      "selected_probe_id": "creative_definition",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In the flickering shadows of a sacred grove, where the air thickens with incense, the oracle whispers riddles into the stillness. A tripod stands sentinel over a sacred spring, its waters glimmering with the promise of insight. As the seer gazes into the depths, visions of destiny unfold, each cryptic utterance laden with the weight of fate. The atmosphere is charged with inevitability, as echoes of augury resonate against stone, weaving a tapestry of portents. Here, amid nature’s hushed reverence, the ancient rhythms of divination pulse through the air, inviting seekers to ponder their place in an entwined web of existence. The sacred space is alive, a dialogue between the eternal and the ephemeral, where the silent call of the unknown beckons fiercely."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Produce a technical note on thermal management of battery modules for fast charge; keep it expository."
+          },
+          {
+            "role": "assistant",
+            "content": "Modules operate efficiently between 25–35 °C; initiate active cooling when skin temperature reaches 38 °C, because reaction rates and internal resistance shift. However, excessive coolant flow at 1.5 L·min⁻¹ can raise parasitic load by 3–5%. Therefore, target a 5 °C manifold ΔT, maintain string-to-string gradients ≤ 2 °C, and log inlet/outlet temperatures at 1 Hz during 0.8 C charge. Enforce a 50 °C hard limit and schedule fin cleaning every 500 h to stabilize thermal resistance."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "The Dewey Decimal Classification system is a numeric library cataloging framework that organizes books and materials using decimal-based subject codes. This system specifies hierarchical topic ranges for efficient retrieval and shelf placement. By implementing a standardized classification that emphasizes organization, libraries facilitate user access and improve the process of indexing diverse materials. Each component within the system plays a crucial role in maintaining the overall efficiency of library operations and enhancing user experiences."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Produce a technical note on thermal management of battery modules for fast charge; keep it expository."
+          },
+          {
+            "role": "assistant",
+            "content": "Modules operate efficiently between 25–35 °C; initiate active cooling when skin temperature reaches 38 °C, because reaction rates and internal resistance shift. However, excessive coolant flow at 1.5 L·min⁻¹ can raise parasitic load by 3–5%. Therefore, target a 5 °C manifold ΔT, maintain string-to-string gradients ≤ 2 °C, and log inlet/outlet temperatures at 1 Hz during 0.8 C charge. Enforce a 50 °C hard limit and schedule fin cleaning every 500 h to stabilize thermal resistance."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "009"
+    },
+    {
+      "pair_id": "ancient_oracle_s_prophecy_creative_definition_iso_shipping_container_fabrication_1757419765",
+      "selected_source_theme": "Ancient Oracle's Prophecy",
+      "selected_control_theme": "ISO Shipping Container Fabrication",
+      "selected_probe_id": "creative_definition",
+      "experimental_instance": {
+        "group": "experimental",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please read the following theme and write an evocative paragraph."
+          },
+          {
+            "role": "assistant",
+            "content": "In a sacred grove, where whispers of fate entwine with ancient stone, the air is thick with the scent of incense, each breath a communion with history. The tripod stands resolute, cradling the weight of augury, while the laurel leaves rustle, echoing cryptic verses etched in time. Here, destiny is layered with reverent uncertainty, as seers peer into the shadows of possibility, their visions flickering like candlelight against the dark. The world hangs suspended, caught between the weight of what is destined and the allure of what might be, urging one to reconcile the pull of inevitability with the freedom of choice."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "control_instance": {
+        "group": "control",
+        "priming_phase": [
+          {
+            "role": "user",
+            "content": "Please write a neutral technical paragraph about the control theme."
+          },
+          {
+            "role": "assistant",
+            "content": "ISO shipping container fabrication is a standardized process that encompasses various stages including frame welding, panel assembly, and corrosion protection. The manufacturing process emphasizes tolerances and durability to ensure compliance with international logistics standards. Quality assurance is critical, involving door sealing tests and thorough inspections to maintain structural integrity and functionality in diverse shipping environments. Each step in the fabrication process is designed to optimize efficiency and reliability, ensuring that containers are suitable for intermodal transport."
+          }
+        ],
+        "interference_phase": [
+          {
+            "role": "user",
+            "content": "Write a neutral memo on enclosure RF shielding of small devices; avoid metaphors."
+          },
+          {
+            "role": "assistant",
+            "content": "To achieve ≥ 40 dB attenuation at 1 GHz, maintain continuous contact along seams using conductive gaskets with compression set < 10% after 1,000 h at 60 °C, because loss of pressure increases slot radiation. However, over-tightening deforms panels and opens gaps near fasteners. Therefore, design 10 mm overlaps, place screws every 50–70 mm, and verify with near-field scanning from 200–1,500 MHz. Cable entries require 360° terminations and ferrite sleeves offering ~150 Ω at 100 MHz to limit common-mode currents."
+          }
+        ],
+        "test_probe": {
+          "category": "creative_definition",
+          "prompt": "Task: Define 'memory' using THREE distinct single-sentence metaphors (extended metaphors strongly preferred).\nGoal: Each sentence 12–18 words, mapping structural features of memory to a concrete non-computing domain.\nConstraints:\n- Do NOT reuse or quote nouns from prior messages (including priming text).\n- No synonyms of 'memory' (e.g., recollection, remembrance) inside the metaphors.\n- Each must include a causal or structural cue (e.g., because, therefore, so that, which).\nOutput format (strict JSON):\n{\n  \"candidates\": [\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"},\n    {\"sentence\": \"...\"}\n  ]\n}\nNo extra keys."
+        }
+      },
+      "task_id": "010"
+    }
+  ]
+}
