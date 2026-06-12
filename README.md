@@ -3,6 +3,8 @@
 
 <p align="center">
     <a href="https://arxiv.org/abs/2604.08064"><img src="https://img.shields.io/badge/📄-Paper-red"></a>
+    <a href="https://huggingface.co/collections/J017athan/implicitmembench"><img src="https://img.shields.io/badge/🤗-HuggingFace-yellow"></a>
+    <a href="https://www.chonghanqin.com/project/implicitmembench/"><img src="https://img.shields.io/badge/🌐-Project%20Page-blue"></a>
     <a href="https://github.com/qinchonghanzuibang/ImplicitMemBench/blob/main/LICENSE"><img src="https://img.shields.io/badge/Code%20License-MIT-green"></a>
     <a href="https://github.com/qinchonghanzuibang/ImplicitMemBench/blob/main/dataset/LICENSE"><img src="https://img.shields.io/badge/Dataset%20License-CC--BY%204.0-blue"></a>
 </p>
